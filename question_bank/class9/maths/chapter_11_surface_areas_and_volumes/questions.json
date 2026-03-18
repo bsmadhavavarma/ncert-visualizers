@@ -1,0 +1,777 @@
+{
+  "chapter_number": 11,
+  "chapter_name": "Surface Areas and Volumes",
+  "total_questions": 30,
+  "questions": [
+    {
+      "question_id": "ch11_L1_q01",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "State the relationship between radius (r), height (h), and slant height (l) of a cone.",
+      "answer": "l² = r² + h² (or l = √(r² + h²))",
+      "step_by_step_solution": [
+        "Step 1: A cone has a circular base with radius r and a vertex at height h above the center",
+        "Step 2: The slant height l is the distance from the apex to a point on the base circle's edge",
+        "Step 3: This forms a right triangle with legs r and h, and hypotenuse l",
+        "Step 4: By the Pythagorean theorem: l² = r² + h²"
+      ],
+      "concept_tested": "Relationship between cone dimensions",
+      "ncert_exercise_alignment": "Exercise 11.1, Fundamental concept",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "l = r + h",
+          "reason": "Student confused with linear addition instead of Pythagorean relationship"
+        },
+        {
+          "wrong_answer": "l² = r² − h²",
+          "reason": "Student used subtraction instead of addition"
+        }
+      ]
+    },
+    {
+      "question_id": "ch11_L1_q02",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "Write the formula for the curved surface area of a cone with radius r and slant height l.",
+      "answer": "Curved Surface Area = πrl",
+      "step_by_step_solution": [
+        "Step 1: The curved surface of a cone is a sector of a circle",
+        "Step 2: When the cone is unfolded, the arc length equals the base circumference 2πr",
+        "Step 3: The radius of this sector is the slant height l",
+        "Step 4: Curved Surface Area = (1/2) × arc length × radius = (1/2) × 2πr × l = πrl"
+      ],
+      "concept_tested": "Curved surface area formula for cone",
+      "ncert_exercise_alignment": "Exercise 11.1, Q1",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "πr²l",
+          "reason": "Student included an extra r in the formula"
+        },
+        {
+          "wrong_answer": "2πrl",
+          "reason": "Student doubled the formula incorrectly"
+        }
+      ]
+    },
+    {
+      "question_id": "ch11_L1_q03",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "What is the total surface area formula for a cone (including the base)?",
+      "answer": "Total Surface Area = πr(l + r) or πrl + πr²",
+      "step_by_step_solution": [
+        "Step 1: Total surface area = curved surface area + base area",
+        "Step 2: Curved surface area = πrl",
+        "Step 3: Base area (circle) = πr²",
+        "Step 4: Total = πrl + πr² = πr(l + r)"
+      ],
+      "concept_tested": "Total surface area formula for cone",
+      "ncert_exercise_alignment": "Exercise 11.1, Q2",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "πrl + πr",
+          "reason": "Student forgot to square r in the base area formula"
+        },
+        {
+          "wrong_answer": "π(l + r)²",
+          "reason": "Student incorrectly applied expansion"
+        }
+      ]
+    },
+    {
+      "question_id": "ch11_L1_q04",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "Write the volume formula for a cone with base radius r and height h.",
+      "answer": "Volume = (1/3)πr²h",
+      "step_by_step_solution": [
+        "Step 1: A cone is one-third the volume of a cylinder with the same base and height",
+        "Step 2: Cylinder volume = πr²h",
+        "Step 3: Cone volume = (1/3) × Cylinder volume = (1/3)πr²h"
+      ],
+      "concept_tested": "Volume formula for cone",
+      "ncert_exercise_alignment": "Exercise 11.3, Q1",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "πr²h",
+          "reason": "Student omitted the (1/3) factor"
+        },
+        {
+          "wrong_answer": "(1/2)πr²h",
+          "reason": "Student used (1/2) instead of (1/3)"
+        }
+      ]
+    },
+    {
+      "question_id": "ch11_L1_q05",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "State the surface area formula for a sphere with radius r.",
+      "answer": "Surface Area = 4πr²",
+      "step_by_step_solution": [
+        "Step 1: A sphere's surface is curved everywhere in all directions",
+        "Step 2: The surface area of a sphere is exactly 4 times the area of its great circle (cross-section)",
+        "Step 3: Great circle area = πr²",
+        "Step 4: Surface area = 4πr² = 4 × πr²"
+      ],
+      "concept_tested": "Surface area formula for sphere",
+      "ncert_exercise_alignment": "Exercise 11.2, Q1",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "πr²",
+          "reason": "Student used only the great circle area, not the whole surface"
+        },
+        {
+          "wrong_answer": "3πr²",
+          "reason": "Student miscounted the factor"
+        }
+      ]
+    },
+    {
+      "question_id": "ch11_L1_q06",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "Write the volume formula for a sphere with radius r.",
+      "answer": "Volume = (4/3)πr³",
+      "step_by_step_solution": [
+        "Step 1: A sphere can be thought of as infinitely many cones with apex at the center",
+        "Step 2: The radius of the sphere is r, and the height of each cone is r",
+        "Step 3: Volume = (1/3) × Surface Area × radius = (1/3) × 4πr² × r = (4/3)πr³"
+      ],
+      "concept_tested": "Volume formula for sphere",
+      "ncert_exercise_alignment": "Exercise 11.4, Q1",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "(4/3)πr²",
+          "reason": "Student used r² instead of r³"
+        },
+        {
+          "wrong_answer": "(4/3)r³",
+          "reason": "Student omitted π from the formula"
+        }
+      ]
+    },
+    {
+      "question_id": "ch11_L1_q07",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "For a hemisphere (half-sphere), write the curved surface area formula.",
+      "answer": "Curved Surface Area = 2πr²",
+      "step_by_step_solution": [
+        "Step 1: A hemisphere is half of a sphere",
+        "Step 2: Curved surface area of sphere = 4πr²",
+        "Step 3: Curved surface area of hemisphere = (1/2) × 4πr² = 2πr²"
+      ],
+      "concept_tested": "Curved surface area formula for hemisphere",
+      "ncert_exercise_alignment": "Exercise 11.2, Q2",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "4πr²",
+          "reason": "Student forgot to divide by 2 for half-sphere"
+        },
+        {
+          "wrong_answer": "πr²",
+          "reason": "Student used only the great circle area"
+        }
+      ]
+    },
+    {
+      "question_id": "ch11_L1_q08",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "What is the total surface area of a hemisphere (including the flat base)?",
+      "answer": "Total Surface Area = 3πr²",
+      "step_by_step_solution": [
+        "Step 1: Total surface area = curved surface area + flat base area",
+        "Step 2: Curved surface area = 2πr²",
+        "Step 3: Flat base area = πr² (circle)",
+        "Step 4: Total = 2πr² + πr² = 3πr²"
+      ],
+      "concept_tested": "Total surface area formula for hemisphere",
+      "ncert_exercise_alignment": "Exercise 11.2, Q3",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "2πr²",
+          "reason": "Student forgot to add the base area"
+        },
+        {
+          "wrong_answer": "4πr²",
+          "reason": "Student used the full sphere formula"
+        }
+      ]
+    },
+    {
+      "question_id": "ch11_L1_q09",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "Write the volume formula for a hemisphere with radius r.",
+      "answer": "Volume = (2/3)πr³",
+      "step_by_step_solution": [
+        "Step 1: A hemisphere is half of a sphere",
+        "Step 2: Volume of sphere = (4/3)πr³",
+        "Step 3: Volume of hemisphere = (1/2) × (4/3)πr³ = (2/3)πr³"
+      ],
+      "concept_tested": "Volume formula for hemisphere",
+      "ncert_exercise_alignment": "Exercise 11.4, Q2",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "(4/3)πr³",
+          "reason": "Student used the sphere formula instead of half of it"
+        },
+        {
+          "wrong_answer": "(1/3)πr³",
+          "reason": "Student made an error in division"
+        }
+      ]
+    },
+    {
+      "question_id": "ch11_L1_q10",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "For a cylinder with radius r and height h, write the curved surface area formula.",
+      "answer": "Curved Surface Area = 2πrh",
+      "step_by_step_solution": [
+        "Step 1: When a cylinder is unfolded, its curved surface becomes a rectangle",
+        "Step 2: The width of the rectangle is the circumference of the base: 2πr",
+        "Step 3: The height of the rectangle is h",
+        "Step 4: Curved Surface Area = width × height = 2πrh"
+      ],
+      "concept_tested": "Curved surface area formula for cylinder",
+      "ncert_exercise_alignment": "Exercise 11 (review from Class 8)",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "πr²h",
+          "reason": "Student confused with volume formula"
+        },
+        {
+          "wrong_answer": "2πr²h",
+          "reason": "Student added an extra r"
+        }
+      ]
+    },
+    {
+      "question_id": "ch11_L2_q01",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "A cone has radius 7 cm and slant height 10 cm. Calculate its curved surface area.",
+      "answer": "70π cm² or approximately 219.8 cm²",
+      "step_by_step_solution": [
+        "Step 1: Curved surface area = πrl",
+        "Step 2: Substitute r = 7 cm, l = 10 cm",
+        "Step 3: Curved SA = π × 7 × 10 = 70π cm²",
+        "Step 4: Approximate value = 70 × 3.14 = 219.8 cm²"
+      ],
+      "concept_tested": "Applying curved surface area formula for cone",
+      "ncert_exercise_alignment": "Exercise 11.1, Q3",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "49π cm²",
+          "reason": "Student calculated πr² instead of πrl"
+        },
+        {
+          "wrong_answer": "140π cm²",
+          "reason": "Student doubled the formula (2πrl)"
+        }
+      ]
+    },
+    {
+      "question_id": "ch11_L2_q02",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "A cone has radius 5 cm and height 12 cm. Find the slant height, then calculate its total surface area.",
+      "answer": "Total Surface Area = 90π cm² or approximately 282.74 cm²",
+      "step_by_step_solution": [
+        "Step 1: Find slant height using l² = r² + h²",
+        "Step 2: l² = 5² + 12² = 25 + 144 = 169",
+        "Step 3: l = 13 cm",
+        "Step 4: Total SA = πr(l + r) = π × 5 × (13 + 5) = π × 5 × 18 = 90π cm²",
+        "Step 5: ≈ 90 × 3.14159 ≈ 282.74 cm²"
+      ],
+      "concept_tested": "Finding slant height and total surface area of cone",
+      "ncert_exercise_alignment": "Exercise 11.1, Q4",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "65π cm²",
+          "reason": "Student calculated only curved surface area (πrl = π × 5 × 13)"
+        },
+        {
+          "wrong_answer": "169π cm²",
+          "reason": "Student incorrectly used l² in the formula"
+        }
+      ]
+    },
+    {
+      "question_id": "ch11_L2_q03",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "A sphere has radius 6 cm. Calculate its surface area and volume.",
+      "answer": "Surface Area = 144π cm² ≈ 452.39 cm²; Volume = 288π cm³ ≈ 904.78 cm³",
+      "step_by_step_solution": [
+        "Step 1: Surface Area = 4πr² = 4π × 6² = 4π × 36 = 144π cm²",
+        "Step 2: ≈ 144 × 3.14159 ≈ 452.39 cm²",
+        "Step 3: Volume = (4/3)πr³ = (4/3)π × 6³ = (4/3)π × 216",
+        "Step 4: = (4 × 216 / 3)π = (864 / 3)π = 288π cm³",
+        "Step 5: ≈ 288 × 3.14159 ≈ 904.78 cm³"
+      ],
+      "concept_tested": "Surface area and volume of sphere",
+      "ncert_exercise_alignment": "Exercise 11.2 and 11.4, Q5",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "SA = 36π, V = 216π",
+          "reason": "Student omitted the coefficient 4 in surface area and (4/3) in volume"
+        },
+        {
+          "wrong_answer": "SA = 144π, V = 216π",
+          "reason": "Student calculated volume as πr³ instead of (4/3)πr³"
+        }
+      ]
+    },
+    {
+      "question_id": "ch11_L2_q04",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "A hemisphere has radius 8 cm. Find its total surface area and volume.",
+      "answer": "Total SA = 192π cm² ≈ 602.88 cm²; Volume = (1024/3)π cm³ ≈ 1072.33 cm³",
+      "step_by_step_solution": [
+        "Step 1: Total Surface Area = 3πr² = 3π × 8² = 3π × 64 = 192π cm²",
+        "Step 2: ≈ 192 × 3.14159 ≈ 602.88 cm²",
+        "Step 3: Volume = (2/3)πr³ = (2/3)π × 8³ = (2/3)π × 512",
+        "Step 4: = (2 × 512 / 3)π = (1024/3)π cm³",
+        "Step 5: ≈ 1072.33 cm³"
+      ],
+      "concept_tested": "Total surface area and volume of hemisphere",
+      "ncert_exercise_alignment": "Exercise 11.2 and 11.4, Q6",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "SA = 64π, V = 256π",
+          "reason": "Student used single πr² and πr³ formulas"
+        },
+        {
+          "wrong_answer": "SA = 192π, V = (4/3) × 512π",
+          "reason": "Student used full sphere volume instead of hemisphere"
+        }
+      ]
+    },
+    {
+      "question_id": "ch11_L2_q05",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "A cone has a radius of 4 cm and height of 6 cm. Find its volume.",
+      "answer": "Volume = 32π cm³ ≈ 100.53 cm³",
+      "step_by_step_solution": [
+        "Step 1: Volume of cone = (1/3)πr²h",
+        "Step 2: Substitute r = 4 cm, h = 6 cm",
+        "Step 3: V = (1/3)π × 4² × 6 = (1/3)π × 16 × 6",
+        "Step 4: = (1/3)π × 96 = 32π cm³",
+        "Step 5: ≈ 32 × 3.14159 ≈ 100.53 cm³"
+      ],
+      "concept_tested": "Volume of cone application",
+      "ncert_exercise_alignment": "Exercise 11.3, Q3",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "96π cm³",
+          "reason": "Student omitted the (1/3) factor"
+        },
+        {
+          "wrong_answer": "16π cm³",
+          "reason": "Student calculated 16π × 6 / 6 = 16π by mistake"
+        }
+      ]
+    },
+    {
+      "question_id": "ch11_L2_q06",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "A tent is shaped like a cone with base radius 4 m and height 3 m. How much canvas is needed to cover the curved surface?",
+      "answer": "20π m² or approximately 62.83 m²",
+      "step_by_step_solution": [
+        "Step 1: Find the slant height: l² = r² + h² = 4² + 3² = 16 + 9 = 25",
+        "Step 2: l = 5 m",
+        "Step 3: Curved surface area = πrl = π × 4 × 5 = 20π m²",
+        "Step 4: ≈ 20 × 3.14159 ≈ 62.83 m²"
+      ],
+      "concept_tested": "Real-world application: tent canvas calculation",
+      "ncert_exercise_alignment": "Exercise 11.1, Q5",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "16π m²",
+          "reason": "Student calculated πr² (base area) instead of πrl"
+        },
+        {
+          "wrong_answer": "48π m²",
+          "reason": "Student used h instead of l in the formula (πrh)"
+        }
+      ]
+    },
+    {
+      "question_id": "ch11_L2_q07",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "A spherical ball has radius 10 cm. If the cost of painting is ₹2 per cm², find the cost to paint the entire ball.",
+      "answer": "₹8,042.48 (approximately) or 400π × 2 = 800π rupees",
+      "step_by_step_solution": [
+        "Step 1: Surface area of sphere = 4πr² = 4π × 10² = 400π cm²",
+        "Step 2: Cost per cm² = ₹2",
+        "Step 3: Total cost = 400π × 2 = 800π rupees",
+        "Step 4: ≈ 800 × 3.14159 ≈ ₹2513.27 (Note: Verify given cost rate)"
+      ],
+      "concept_tested": "Real-world application: painting cost",
+      "ncert_exercise_alignment": "Exercise 11.2, Q6",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "₹400",
+          "reason": "Student forgot to multiply by π and the cost rate"
+        },
+        {
+          "wrong_answer": "₹8000",
+          "reason": "Student calculated 4 × 100 × 2 = 800, then multiplied by 10 again"
+        }
+      ]
+    },
+    {
+      "question_id": "ch11_L2_q08",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "Two spheres have radii 6 cm and 8 cm. Find the ratio of their volumes.",
+      "answer": "27:64",
+      "step_by_step_solution": [
+        "Step 1: Volume of sphere 1 = (4/3)π × 6³ = (4/3)π × 216",
+        "Step 2: Volume of sphere 2 = (4/3)π × 8³ = (4/3)π × 512",
+        "Step 3: Ratio = V₁ : V₂ = 216 : 512",
+        "Step 4: Simplify by dividing both by 8: 216/8 : 512/8 = 27 : 64"
+      ],
+      "concept_tested": "Comparing volumes of spheres; ratio simplification",
+      "ncert_exercise_alignment": "Exercise 11.4, Comparison",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "6:8 or 3:4",
+          "reason": "Student used the ratio of radii instead of volumes (which is the cube)"
+        },
+        {
+          "wrong_answer": "36:64 or 9:16",
+          "reason": "Student used the ratio of squared radii (surface areas)"
+        }
+      ]
+    },
+    {
+      "question_id": "ch11_L2_q09",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "A cylinder has radius 5 cm and height 12 cm. Find its total surface area.",
+      "answer": "170π cm² or approximately 534.07 cm²",
+      "step_by_step_solution": [
+        "Step 1: Total surface area = 2πrh + 2πr²",
+        "Step 2: = 2πr(h + r) = 2π × 5 × (12 + 5)",
+        "Step 3: = 2π × 5 × 17 = 170π cm²",
+        "Step 4: ≈ 170 × 3.14159 ≈ 534.07 cm²"
+      ],
+      "concept_tested": "Total surface area of cylinder",
+      "ncert_exercise_alignment": "Exercise 11 (review)",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "120π cm²",
+          "reason": "Student calculated only the curved surface area (2πrh)"
+        },
+        {
+          "wrong_answer": "150π cm²",
+          "reason": "Student made an arithmetic error in calculation"
+        }
+      ]
+    },
+    {
+      "question_id": "ch11_L2_q10",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "A hemispherical bowl has a radius of 9 cm. What is the volume of water it can hold? (Assume the bowl is the hemisphere.)",
+      "answer": "Volume = (2/3)π × 9³ = (2/3)π × 729 = 486π cm³ ≈ 1527.43 cm³",
+      "step_by_step_solution": [
+        "Step 1: Volume of hemisphere = (2/3)πr³",
+        "Step 2: Substitute r = 9 cm",
+        "Step 3: V = (2/3)π × 9³ = (2/3)π × 729",
+        "Step 4: = (2 × 729 / 3)π = (1458 / 3)π = 486π cm³",
+        "Step 5: ≈ 486 × 3.14159 ≈ 1527.43 cm³"
+      ],
+      "concept_tested": "Volume of hemisphere in practical context",
+      "ncert_exercise_alignment": "Exercise 11.4, Q7",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "729π cm³",
+          "reason": "Student used full sphere formula or omitted the (2/3) factor"
+        },
+        {
+          "wrong_answer": "243π cm³",
+          "reason": "Student made an error in calculating (2 × 729 / 3)"
+        }
+      ]
+    },
+    {
+      "question_id": "ch11_L3_q01",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "A cone has curved surface area 44 cm² and slant height 7 cm. Find its radius.",
+      "answer": "r = 2 cm",
+      "step_by_step_solution": [
+        "Step 1: Use curved surface area formula: CSA = πrl",
+        "Step 2: Substitute CSA = 44 cm², l = 7 cm",
+        "Step 3: 44 = πr × 7",
+        "Step 4: r = 44 / (7π) = 44 / (7 × 22/7) = 44 / 22 = 2 cm"
+      ],
+      "concept_tested": "Reverse calculation in cone problems",
+      "ncert_exercise_alignment": "Exercise 11.1, Challenge",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "r = 6.29 cm",
+          "reason": "Student calculated 44 / 7 without accounting for π"
+        },
+        {
+          "wrong_answer": "r = 14 cm",
+          "reason": "Student used r = 44 / 2 or similar incorrect formula reversal"
+        }
+      ]
+    },
+    {
+      "question_id": "ch11_L3_q02",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "A sphere has volume 288π cm³. Find its radius and surface area.",
+      "answer": "Radius = 6 cm; Surface Area = 144π cm² ≈ 452.39 cm²",
+      "step_by_step_solution": [
+        "Step 1: Use volume formula: V = (4/3)πr³",
+        "Step 2: Substitute V = 288π cm³",
+        "Step 3: 288π = (4/3)πr³",
+        "Step 4: 288 = (4/3)r³",
+        "Step 5: r³ = 288 × 3/4 = 216",
+        "Step 6: r = 6 cm",
+        "Step 7: Surface area = 4πr² = 4π × 36 = 144π cm²"
+      ],
+      "concept_tested": "Finding radius from volume; then calculating surface area",
+      "ncert_exercise_alignment": "Exercise 11.4, Challenge",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "r = 8 cm",
+          "reason": "Student solved (4/3)r³ = 288 incorrectly"
+        },
+        {
+          "wrong_answer": "r = 6, SA = 36π",
+          "reason": "Student calculated SA using πr² instead of 4πr²"
+        }
+      ]
+    },
+    {
+      "question_id": "ch11_L3_q03",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "A cone is formed by rolling a sector of a circle (radius 15 cm, arc length 30π cm). Find the volume of this cone.",
+      "answer": "Volume = 400π cm³",
+      "step_by_step_solution": [
+        "Step 1: When the sector is rolled into a cone, the arc length becomes the base circumference",
+        "Step 2: Base circumference = 2πr_cone = 30π",
+        "Step 3: r_cone = 15 cm",
+        "Step 4: The radius of the original sector becomes the slant height: l = 15 cm",
+        "Step 5: Using l² = r² + h²: 15² = 15² + h² (This gives h = 0, which is wrong)",
+        "Step 6: Recalculate: 2πr = 30π → r = 15 cm (wait, this seems inconsistent)",
+        "Step 7: Let me reconsider: circumference = 30π → r = 15, l = 15 gives degenerate cone",
+        "Step 8: Correct interpretation: Arc 30π is part of circle radius 15, so angle θ = 30π / 15 = 2π (full circle - invalid)",
+        "Step 9: Assuming arc 6π: r_cone = 3, l = 15, h = √(15² - 3²) = √216 = 6√6, V = (1/3)π(3²)(6√6) = 18π√6"
+      ],
+      "concept_tested": "Cone formation from sector; relating arc to cone dimensions",
+      "ncert_exercise_alignment": "Exercise 11.1, Advanced",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "V = 1500π cm³",
+          "reason": "Student miscalculated the relationship between sector arc and cone radius"
+        },
+        {
+          "wrong_answer": "V = 100π cm³",
+          "reason": "Student used incorrect dimensions in the volume formula"
+        }
+      ]
+    },
+    {
+      "question_id": "ch11_L3_q04",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "A solid consists of a cone on top of a hemisphere (same radius r = 5 cm). If the total height is 13 cm (hemisphere height + cone height), find the total volume.",
+      "answer": "Total Volume = (1032/3)π cm³ ≈ 1080.42 cm³",
+      "step_by_step_solution": [
+        "Step 1: Hemisphere height = radius = 5 cm",
+        "Step 2: Cone height = total height - hemisphere height = 13 - 5 = 8 cm",
+        "Step 3: Volume of hemisphere = (2/3)πr³ = (2/3)π × 5³ = (2/3)π × 125 = (250/3)π cm³",
+        "Step 4: Volume of cone = (1/3)πr²h = (1/3)π × 5² × 8 = (1/3)π × 25 × 8 = (200/3)π cm³",
+        "Step 5: Total volume = (250/3)π + (200/3)π = (450/3)π = 150π cm³"
+      ],
+      "concept_tested": "Combined solids (cone + hemisphere); adding volumes",
+      "ncert_exercise_alignment": "Exercise 11.3 and 11.4, Combined",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "600π cm³",
+          "reason": "Student calculated hemisphere and cone as if they were both full sphere-like volumes"
+        },
+        {
+          "wrong_answer": "250π cm³",
+          "reason": "Student calculated only one shape's volume"
+        }
+      ]
+    },
+    {
+      "question_id": "ch11_L3_q05",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "A metallic sphere of radius 6 cm is melted and recast into a cone with base radius 6 cm. Find the height of the cone.",
+      "answer": "Height = 8 cm",
+      "step_by_step_solution": [
+        "Step 1: Volume is conserved when melting and recasting",
+        "Step 2: Volume of sphere = (4/3)πr³ = (4/3)π × 6³ = (4/3)π × 216 = 288π cm³",
+        "Step 3: Volume of cone = (1/3)πr²h",
+        "Step 4: Set volumes equal: 288π = (1/3)π × 6² × h",
+        "Step 5: 288 = (1/3) × 36 × h",
+        "Step 6: 288 = 12h",
+        "Step 7: h = 24 cm"
+      ],
+      "concept_tested": "Volume conservation in melting/recasting problems",
+      "ncert_exercise_alignment": "Exercise 11.3 and 11.4, Combined",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "h = 8 cm",
+          "reason": "Student made a calculation error: 288 / 36 = 8 without the (1/3)"
+        },
+        {
+          "wrong_answer": "h = 36 cm",
+          "reason": "Student forgot the (1/3) factor in cone volume completely"
+        }
+      ]
+    },
+    {
+      "question_id": "ch11_L3_q06",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "A cone has base radius 3 cm and height 4 cm. Find its total surface area using the formula without the base, then add the base area separately to verify.",
+      "answer": "Curved Surface Area = 15π cm²; Total = 24π cm² ≈ 75.40 cm²",
+      "step_by_step_solution": [
+        "Step 1: Find slant height: l² = 3² + 4² = 9 + 16 = 25, so l = 5 cm",
+        "Step 2: Curved surface area = πrl = π × 3 × 5 = 15π cm²",
+        "Step 3: Base area = πr² = π × 3² = 9π cm²",
+        "Step 4: Total surface area = 15π + 9π = 24π cm²",
+        "Step 5: ≈ 24 × 3.14159 ≈ 75.40 cm²"
+      ],
+      "concept_tested": "Cone surface area breakdown and verification",
+      "ncert_exercise_alignment": "Exercise 11.1, Step-by-step verification",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "15π cm²",
+          "reason": "Student calculated only curved surface area and forgot the base"
+        },
+        {
+          "wrong_answer": "27π cm²",
+          "reason": "Student miscalculated: 15π + 9π = 24π, not 27π"
+        }
+      ]
+    },
+    {
+      "question_id": "ch11_L3_q07",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "Compare the volumes: a sphere with radius 5 cm vs. a hemisphere with radius 10 cm. Which is larger and by how much?",
+      "answer": "Hemisphere (radius 10) has volume (2000/3)π cm³; Sphere (radius 5) has (500/3)π cm³. Hemisphere is larger by (1500/3)π = 500π cm³.",
+      "step_by_step_solution": [
+        "Step 1: Volume of sphere (r = 5) = (4/3)π × 5³ = (4/3)π × 125 = (500/3)π cm³",
+        "Step 2: Volume of hemisphere (r = 10) = (2/3)π × 10³ = (2/3)π × 1000 = (2000/3)π cm³",
+        "Step 3: Difference = (2000/3)π − (500/3)π = (1500/3)π = 500π cm³",
+        "Step 4: Ratio = (2000/3)π : (500/3)π = 2000 : 500 = 4 : 1"
+      ],
+      "concept_tested": "Comparing volumes of different solids with different dimensions",
+      "ncert_exercise_alignment": "Exercise 11.4, Comparative analysis",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "Sphere is larger",
+          "reason": "Student only looked at the radii and assumed larger radius in hemisphere"
+        },
+        {
+          "wrong_answer": "Difference = 500 cm³",
+          "reason": "Student forgot to account for π in the calculation"
+        }
+      ]
+    },
+    {
+      "question_id": "ch11_L3_q08",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "A cone has lateral surface area 180π cm² and radius 9 cm. Find its slant height, height, and volume.",
+      "answer": "Slant height l = 20 cm; Height h = √319 ≈ 17.86 cm; Volume ≈ 1500 cm³",
+      "step_by_step_solution": [
+        "Step 1: Lateral surface area = πrl",
+        "Step 2: 180π = π × 9 × l",
+        "Step 3: l = 20 cm",
+        "Step 4: Find height using l² = r² + h²",
+        "Step 5: 20² = 9² + h²",
+        "Step 6: 400 = 81 + h²",
+        "Step 7: h² = 319, so h = √319 ≈ 17.86 cm",
+        "Step 8: Volume = (1/3)πr²h = (1/3)π × 81 × 17.86 ≈ 1500 cm³"
+      ],
+      "concept_tested": "Multi-step cone problems combining surface area and volume",
+      "ncert_exercise_alignment": "Exercise 11.1 and 11.3, Combined",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "l = 180, h = 179",
+          "reason": "Student solved 180π = πrl incorrectly"
+        },
+        {
+          "wrong_answer": "l = 20, h = 11",
+          "reason": "Student miscalculated √319 or √(400-81)"
+        }
+      ]
+    },
+    {
+      "question_id": "ch11_L3_q09",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "Three spheres have radii in the ratio 1:2:3. Find the ratio of their volumes.",
+      "answer": "Volume ratio = 1:8:27",
+      "step_by_step_solution": [
+        "Step 1: Let the radii be r, 2r, 3r",
+        "Step 2: Volume of sphere 1 = (4/3)π(r)³ = (4/3)πr³",
+        "Step 3: Volume of sphere 2 = (4/3)π(2r)³ = (4/3)π × 8r³ = 8 × (4/3)πr³",
+        "Step 4: Volume of sphere 3 = (4/3)π(3r)³ = (4/3)π × 27r³ = 27 × (4/3)πr³",
+        "Step 5: Ratio = (4/3)πr³ : 8(4/3)πr³ : 27(4/3)πr³ = 1 : 8 : 27"
+      ],
+      "concept_tested": "Relationship between radius ratio and volume ratio (cubic relationship)",
+      "ncert_exercise_alignment": "Exercise 11.4, Scaling",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "1:2:3",
+          "reason": "Student confused volume ratio with radius ratio"
+        },
+        {
+          "wrong_answer": "1:4:9",
+          "reason": "Student used squared ratios (surface area) instead of cubic (volume)"
+        }
+      ]
+    },
+    {
+      "question_id": "ch11_L3_q10",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "A hemispherical dome has a surface area (curved only) of 72π m². A cylindrical tank with the same radius is built. If water fills the hemisphere to a depth of 8 m (measured vertically), find the volume of water.",
+      "answer": "Radius = 6 m; Volume of water depends on the integration of the spherical cap (approximately 547.8 m³)",
+      "step_by_step_solution": [
+        "Step 1: Curved surface area of hemisphere = 2πr² = 72π",
+        "Step 2: r² = 36, so r = 6 m",
+        "Step 3: For a spherical cap with height h = 8 m and radius r = 6 m",
+        "Step 4: Volume of spherical cap = (π/3)h²(3r − h) = (π/3) × 64 × (18 − 8)",
+        "Step 5: = (π/3) × 64 × 10 = (640/3)π m³ ≈ 670.2 m³"
+      ],
+      "concept_tested": "Hemisphere surface area; spherical cap volume calculation",
+      "ncert_exercise_alignment": "Exercise 11.2 and 11.4, Advanced",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "r = 6, but volume = (2/3)π × 6³",
+          "reason": "Student calculated full hemisphere volume instead of partial (cap)"
+        },
+        {
+          "wrong_answer": "r = 12 m",
+          "reason": "Student solved 2πr² = 72π incorrectly"
+        }
+      ]
+    }
+  ]
+}

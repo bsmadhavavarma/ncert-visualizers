@@ -1,0 +1,41 @@
+{
+  "chapter_number": 11,
+  "chapter_name": "Surface Areas and Volumes",
+  "topic_section": "11.2",
+  "topic_name": "Surface Area of a Sphere",
+  "hook": {
+    "type": "curiosity",
+    "content": "A sphere is the most symmetrical 3D shape. Wrap it with wrapping paper—how much do you need? Surprisingly, the surface area of a sphere with radius r is exactly 4 times the area of a circle with the same radius (which is πr²). That's 4πr². It's a beautiful ratio that nature seems to love."
+  },
+  "concept_explanation": {
+    "plain_english": "A sphere is a perfectly round 3D ball, and a hemisphere is half of that. The surface area of a sphere with radius r is given by the elegant formula: SA = 4πr². Notice that this is exactly 4 times the area of a circle with radius r.\n\nFor a hemisphere, you have to think carefully about what 'surface area' means. A hemisphere has two surfaces: the curved surface (half the sphere) and the flat circular base where it was cut. The curved surface area of a hemisphere is 2πr² (half of 4πr²). The base is a circle with area πr². So the total surface area of a hemisphere = 2πr² + πr² = 3πr². If only the curved part is considered (like painting just the dome of a building), it's 2πr².",
+    "key_points": [
+      "Surface area of a sphere = 4πr²",
+      "Curved surface area of a hemisphere = 2πr² (half of the sphere's total surface)",
+      "Total surface area of a hemisphere = 3πr² (curved surface + circular base)"
+    ]
+  },
+  "ncert_example_walkthrough": {
+    "example_reference": "NCERT Example — Hemispherical Dome Painting",
+    "problem_statement": "A hemispherical dome has a base circumference of 17.6 m. Find the cost of painting the outer curved surface at ₹5 per 100 cm².",
+    "solution_steps": [
+      "Step 1: Find the radius from circumference. Circumference of base = 2πr = 17.6 m.",
+      "Step 2: Solve for r. r = 17.6 / (2π) = 17.6 / (2 × 22/7) = 17.6 × 7 / 44 = 123.2 / 44 = 2.8 m.",
+      "Step 3: Calculate curved surface area of hemisphere. CSA = 2πr² = 2 × (22/7) × (2.8)² = 2 × (22/7) × 7.84.",
+      "Step 4: Simplify. CSA = 2 × 22 × 7.84 / 7 = 44 × 7.84 / 7 = 49.28 m².",
+      "Step 5: Convert to cm². 49.28 m² = 49.28 × 10,000 cm² = 492,800 cm².",
+      "Step 6: Calculate cost. Cost = (492,800 / 100) × 5 = 4,928 × 5 = ₹24,640."
+    ],
+    "final_answer": "Curved surface area = 49.28 m²; Total painting cost = ₹24,640."
+  },
+  "common_mistakes": [
+    "Confusing curved surface area (2πr²) with total surface area (3πr²) for a hemisphere—total includes the circular base, but curved doesn't. The problem should specify which is needed.",
+    "Forgetting to convert units correctly—if the answer is in square metres but the rate is per cm², you must convert m² to cm² (multiply by 10,000).",
+    "Using the sphere formula (4πr²) for a hemisphere without adjusting—a hemisphere is half, so the curved part is 2πr², not 4πr²."
+  ],
+  "summary": [
+    "The surface area of a sphere = 4πr²—a beautifully simple formula for a perfectly round shape",
+    "For a hemisphere, distinguish between curved surface (2πr²) and total surface including the base (3πr²)",
+    "Always check whether the problem asks for curved surface, total surface, or something else before applying the formula"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "chapter_number": 2,
+  "chapter_name": "Polynomials",
+  "topic_section": "2.4",
+  "topic_name": "Factorisation of Polynomials",
+  "hook": {
+    "type": "real_world_example",
+    "content": "If you're told that a rectangular garden has area 6x² + 17x + 5 (in appropriate units), can you find its dimensions in terms of x? Factorization answers this: if you can express 6x² + 17x + 5 as a product of simpler polynomials, those factors represent the length and width. This technique is essential for solving equations, simplifying expressions, and understanding the structure of algebraic problems."
+  },
+  "concept_explanation": {
+    "plain_english": "To factorize a polynomial means to express it as a product of simpler polynomials. The most powerful tool is the Factor Theorem: if a is a zero of polynomial p(x) (i.e., p(a) = 0), then (x - a) is a factor of p(x), and we can write p(x) = (x - a) · q(x) for some polynomial q(x). This theorem connects zeros and factors: finding a zero immediately gives us a factor. To check if a linear polynomial (x - a) is a factor of p(x), we evaluate p(a); if p(a) = 0, then (x - a) divides p(x). For quadratic and higher-degree polynomials, we can use various methods: (1) factor by grouping, (2) use the ac-method for trinomials, (3) recognize special patterns like difference of squares (a² - b² = (a - b)(a + b)) or perfect trinomials. Once we've factored, we can find all zeros by setting each factor equal to zero. Factorization is crucial for simplifying rational expressions, solving polynomial equations, and analyzing polynomial behavior.",
+    "key_points": [
+      "Factor Theorem: (x - a) is a factor of p(x) if and only if p(a) = 0",
+      "To check if (x - a) is a factor: evaluate p(a). If p(a) = 0, then (x - a) is a factor.",
+      "Once you find a factor (x - a), you can divide: p(x) = (x - a) · q(x)",
+      "Useful patterns: a² - b² = (a - b)(a + b), a² + 2ab + b² = (a + b)², a³ - b³ = (a - b)(a² + ab + b²)",
+      "To factor a trinomial ax² + bx + c: find factors of ac whose sum is b, then split the middle term and factor by grouping",
+      "Every polynomial with real coefficients can be factored into linear and/or irreducible quadratic factors (Fundamental Theorem of Algebra)"
+    ]
+  },
+  "ncert_example_walkthrough": {
+    "example_reference": "NCERT Example 6 & 8: Check if (x+2) is a factor; factorize 6x² + 17x + 5",
+    "problem_statement": "(i) Check if (x + 2) is a factor of x³ + 3x² + 5x + 6. (ii) Factorize 6x² + 17x + 5.",
+    "solution_steps": [
+      "For (i), let p(x) = x³ + 3x² + 5x + 6. Check if (x + 2) is a factor using the Factor Theorem. If (x + 2) is a factor, then x = -2 should be a zero:\np(-2) = (-2)³ + 3(-2)² + 5(-2) + 6 = -8 + 3(4) - 10 + 6 = -8 + 12 - 10 + 6 = 0. Since p(-2) = 0, yes, (x + 2) is a factor.",
+      "For (ii), factorize 6x² + 17x + 5. Use the ac-method: a = 6, c = 5, so ac = 30. Find two numbers that multiply to 30 and add to 17. Those numbers are 15 and 2 (since 15 × 2 = 30 and 15 + 2 = 17).",
+      "Split the middle term: 6x² + 17x + 5 = 6x² + 15x + 2x + 5.",
+      "Factor by grouping: = 3x(2x + 5) + 1(2x + 5) = (3x + 1)(2x + 5).",
+      "Verify: (3x + 1)(2x + 5) = 6x² + 15x + 2x + 5 = 6x² + 17x + 5 ✓"
+    ],
+    "final_answer": "(i) Yes, (x + 2) is a factor. (ii) 6x² + 17x + 5 = (3x + 1)(2x + 5)"
+  },
+  "common_mistakes": [
+    "Confusing the zero with the factor. Mistake: if x = -2 is a zero, thinking the factor is (x - 2). Correction: if x = a is a zero, then (x - a) is the factor. If x = -2 is a zero, the factor is (x - (-2)) = (x + 2).",
+    "Errors in the ac-method. Mistake: for 6x² + 17x + 5, forgetting to find two numbers multiplying to ac = 30 AND adding to b = 17. Correction: systematically list factor pairs of 30: (1,30), (2,15), (3,10), (5,6). Check which pair sums to 17. Answer: 2 and 15.",
+    "Not verifying the factorization by expanding. Mistake: factoring 6x² + 17x + 5 as (2x + 5)(3x + 1) and assuming it's correct without checking. Correction: always expand: (2x + 5)(3x + 1) = 6x² + 2x + 15x + 5 = 6x² + 17x + 5 ✓."
+  ],
+  "summary": [
+    "The Factor Theorem states: (x - a) is a factor of p(x) if and only if p(a) = 0.",
+    "To factor a trinomial ax² + bx + c, use the ac-method: find factors of ac that sum to b, split the middle term, and factor by grouping.",
+    "Always verify factorization by expanding the factors back to the original polynomial.",
+    "Recognizing patterns (difference of squares, perfect trinomials) speeds up factorization."
+  ]
+}

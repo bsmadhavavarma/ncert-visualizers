@@ -1,0 +1,614 @@
+{
+  "chapter_number": 3,
+  "chapter_name": "Coordinate Geometry",
+  "total_questions": 30,
+  "questions": [
+    {
+      "question_id": "ch03_L1_q01",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "What is the name of the horizontal axis in the Cartesian plane?",
+      "answer": "x-axis",
+      "step_by_step_solution": [
+        "Step 1: Recall the two axes that form the Cartesian plane.",
+        "Step 2: Identify the horizontal axis.",
+        "Step 3: The horizontal axis is called the x-axis."
+      ],
+      "concept_tested": "Cartesian plane components",
+      "ncert_exercise_alignment": "Exercise 3.1, Q1",
+      "common_wrong_answers": [
+        {"wrong_answer": "y-axis", "reason": "Confusing the vertical axis with the horizontal axis."},
+        {"wrong_answer": "Number line", "reason": "While similar, the x-axis is specifically the horizontal axis of the Cartesian plane."}
+      ]
+    },
+    {
+      "question_id": "ch03_L1_q02",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "State the coordinates of the origin in the Cartesian plane.",
+      "answer": "(0, 0)",
+      "step_by_step_solution": [
+        "Step 1: Recall that the origin is the point where the x-axis and y-axis intersect.",
+        "Step 2: Identify the x-coordinate (distance from the y-axis): 0",
+        "Step 3: Identify the y-coordinate (distance from the x-axis): 0",
+        "Step 4: Write the coordinates as an ordered pair: (0, 0)"
+      ],
+      "concept_tested": "Origin definition",
+      "ncert_exercise_alignment": "Exercise 3.1, Q1",
+      "common_wrong_answers": [
+        {"wrong_answer": "(1, 1)", "reason": "Incorrectly assuming the origin is one unit away from both axes."},
+        {"wrong_answer": "(0, 1) or (1, 0)", "reason": "Only identifying one coordinate as zero instead of both."}
+      ]
+    },
+    {
+      "question_id": "ch03_L1_q03",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "In the ordered pair (5, -3), identify the abscissa.",
+      "answer": "5",
+      "step_by_step_solution": [
+        "Step 1: Recall that in an ordered pair (x, y), the first element is the abscissa.",
+        "Step 2: Recall that the abscissa is the x-coordinate or distance from the y-axis.",
+        "Step 3: In (5, -3), the first element is 5.",
+        "Step 4: Therefore, the abscissa is 5."
+      ],
+      "concept_tested": "Abscissa definition",
+      "ncert_exercise_alignment": "Exercise 3.1, Q2",
+      "common_wrong_answers": [
+        {"wrong_answer": "-3", "reason": "Confusing the abscissa (x-coordinate) with the ordinate (y-coordinate)."},
+        {"wrong_answer": "(5, -3)", "reason": "Providing the entire ordered pair instead of just the x-coordinate."}
+      ]
+    },
+    {
+      "question_id": "ch03_L1_q04",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "Which quadrant contains points where both x and y coordinates are negative?",
+      "answer": "Quadrant III (or Q3)",
+      "step_by_step_solution": [
+        "Step 1: Recall the sign conventions for each quadrant.",
+        "Step 2: Quadrant I: x > 0, y > 0 (both positive)",
+        "Step 3: Quadrant II: x < 0, y > 0 (x negative, y positive)",
+        "Step 4: Quadrant III: x < 0, y < 0 (both negative)",
+        "Step 5: Quadrant IV: x > 0, y < 0 (x positive, y negative)",
+        "Step 6: Points with both negative coordinates are in Quadrant III."
+      ],
+      "concept_tested": "Quadrant identification",
+      "ncert_exercise_alignment": "Exercise 3.2, Q1",
+      "common_wrong_answers": [
+        {"wrong_answer": "Quadrant II", "reason": "Confusing the quadrant where y is positive with where both are negative."},
+        {"wrong_answer": "Quadrant IV", "reason": "Confusing the quadrant where x is positive with where both are negative."}
+      ]
+    },
+    {
+      "question_id": "ch03_L1_q05",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "A point lies on the x-axis. What is its y-coordinate?",
+      "answer": "0",
+      "step_by_step_solution": [
+        "Step 1: Recall that the x-axis is the line where y = 0.",
+        "Step 2: Any point on the x-axis has zero distance from the x-axis.",
+        "Step 3: Therefore, the y-coordinate is 0.",
+        "Step 4: Points on the x-axis have the form (x, 0)."
+      ],
+      "concept_tested": "Points on axes",
+      "ncert_exercise_alignment": "Exercise 3.1, Q3",
+      "common_wrong_answers": [
+        {"wrong_answer": "The x-coordinate", "reason": "Confusing which coordinate is zero on the x-axis."},
+        {"wrong_answer": "Undefined", "reason": "Incorrectly assuming the point does not have a well-defined y-coordinate."}
+      ]
+    },
+    {
+      "question_id": "ch03_L1_q06",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "What is the ordinate of the point (-7, 4)?",
+      "answer": "4",
+      "step_by_step_solution": [
+        "Step 1: Recall that the ordinate is the y-coordinate in an ordered pair (x, y).",
+        "Step 2: Recall that the ordinate represents the distance from the x-axis.",
+        "Step 3: In the point (-7, 4), the y-coordinate is 4.",
+        "Step 4: Therefore, the ordinate is 4."
+      ],
+      "concept_tested": "Ordinate definition",
+      "ncert_exercise_alignment": "Exercise 3.1, Q2",
+      "common_wrong_answers": [
+        {"wrong_answer": "-7", "reason": "Confusing the ordinate (y-coordinate) with the abscissa (x-coordinate)."},
+        {"wrong_answer": "11", "reason": "Incorrectly adding the coordinates instead of identifying just the y-coordinate."}
+      ]
+    },
+    {
+      "question_id": "ch03_L1_q07",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "State whether the ordered pairs (2, 3) and (3, 2) represent the same point.",
+      "answer": "No, they represent different points.",
+      "step_by_step_solution": [
+        "Step 1: Recall that an ordered pair (x, y) has a specific order.",
+        "Step 2: In (2, 3): x = 2, y = 3",
+        "Step 3: In (3, 2): x = 3, y = 2",
+        "Step 4: These have different coordinates, so they represent different points.",
+        "Step 5: (2, 3) ≠ (3, 2) when the coordinates are different."
+      ],
+      "concept_tested": "Ordered pair property",
+      "ncert_exercise_alignment": "Exercise 3.1, Q1",
+      "common_wrong_answers": [
+        {"wrong_answer": "Yes, they represent the same point.", "reason": "Failing to recognize that order matters in an ordered pair."},
+        {"wrong_answer": "They are symmetric about the line y = x.", "reason": "While true, this does not answer whether they represent the same point."}
+      ]
+    },
+    {
+      "question_id": "ch03_L1_q08",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "A point is located 5 units to the right of the y-axis and 3 units above the x-axis. Express its coordinates.",
+      "answer": "(5, 3)",
+      "step_by_step_solution": [
+        "Step 1: Identify the distance from the y-axis: 5 units to the right means x = 5.",
+        "Step 2: Identify the distance from the x-axis: 3 units above means y = 3.",
+        "Step 3: Combine as an ordered pair (x, y).",
+        "Step 4: The coordinates are (5, 3)."
+      ],
+      "concept_tested": "Coordinate interpretation from description",
+      "ncert_exercise_alignment": "Exercise 3.1, Q3",
+      "common_wrong_answers": [
+        {"wrong_answer": "(3, 5)", "reason": "Reversing the x and y coordinates."},
+        {"wrong_answer": "(-5, 3)", "reason": "Incorrectly interpreting 'right' as negative."}
+      ]
+    },
+    {
+      "question_id": "ch03_L1_q09",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "How many quadrants are there in the Cartesian plane?",
+      "answer": "4 (or four)",
+      "step_by_step_solution": [
+        "Step 1: Recall that the Cartesian plane is divided by the x-axis and y-axis.",
+        "Step 2: These two perpendicular lines divide the plane into regions.",
+        "Step 3: The plane is divided into 4 regions or quadrants.",
+        "Step 4: These are numbered I, II, III, and IV (or 1, 2, 3, and 4)."
+      ],
+      "concept_tested": "Cartesian plane structure",
+      "ncert_exercise_alignment": "Exercise 3.2, Q1",
+      "common_wrong_answers": [
+        {"wrong_answer": "2", "reason": "Only counting the horizontal and vertical divisions, not the resulting regions."},
+        {"wrong_answer": "8", "reason": "Incorrectly counting octants instead of quadrants."}
+      ]
+    },
+    {
+      "question_id": "ch03_L1_q10",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "In which quadrant does the point (6, -2) lie?",
+      "answer": "Quadrant IV (or Q4)",
+      "step_by_step_solution": [
+        "Step 1: Identify the x-coordinate: 6 (positive)",
+        "Step 2: Identify the y-coordinate: -2 (negative)",
+        "Step 3: Recall quadrant signs: Q1(+,+), Q2(-,+), Q3(-,-), Q4(+,-)",
+        "Step 4: With x > 0 and y < 0, the point lies in Quadrant IV."
+      ],
+      "concept_tested": "Quadrant determination from coordinates",
+      "ncert_exercise_alignment": "Exercise 3.2, Q2",
+      "common_wrong_answers": [
+        {"wrong_answer": "Quadrant I", "reason": "Ignoring the negative y-coordinate."},
+        {"wrong_answer": "Quadrant III", "reason": "Confusing the signs and determining the wrong quadrant."}
+      ]
+    },
+    {
+      "question_id": "ch03_L2_q01",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "Plot the points A(4, 2), B(-3, 1), C(-2, -4), and D(3, -2) on the Cartesian plane and identify the quadrant where each point lies.",
+      "answer": "A(4, 2) in Q1, B(-3, 1) in Q2, C(-2, -4) in Q3, D(3, -2) in Q4",
+      "step_by_step_solution": [
+        "Step 1: For A(4, 2): x = 4 > 0, y = 2 > 0 → Quadrant I",
+        "Step 2: For B(-3, 1): x = -3 < 0, y = 1 > 0 → Quadrant II",
+        "Step 3: For C(-2, -4): x = -2 < 0, y = -4 < 0 → Quadrant III",
+        "Step 4: For D(3, -2): x = 3 > 0, y = -2 < 0 → Quadrant IV",
+        "Step 5: Each point is plotted by moving horizontally (x-coordinate) and vertically (y-coordinate) from the origin."
+      ],
+      "concept_tested": "Plotting points and quadrant identification",
+      "ncert_exercise_alignment": "Exercise 3.2, Q3",
+      "common_wrong_answers": [
+        {"wrong_answer": "A in Q2, B in Q1, C in Q4, D in Q3", "reason": "Confusing the sign conventions and misidentifying quadrants."},
+        {"wrong_answer": "All points in Q1", "reason": "Failing to properly interpret negative coordinates."}
+      ]
+    },
+    {
+      "question_id": "ch03_L2_q02",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "Find the coordinates of a point that is 8 units to the left of the y-axis and 5 units below the x-axis.",
+      "answer": "(-8, -5)",
+      "step_by_step_solution": [
+        "Step 1: 'To the left of the y-axis' means moving in the negative x direction.",
+        "Step 2: 8 units to the left means x = -8",
+        "Step 3: 'Below the x-axis' means moving in the negative y direction.",
+        "Step 4: 5 units below means y = -5",
+        "Step 5: Combine as an ordered pair: (-8, -5)"
+      ],
+      "concept_tested": "Coordinate interpretation from directional description",
+      "ncert_exercise_alignment": "Exercise 3.1, Q3",
+      "common_wrong_answers": [
+        {"wrong_answer": "(8, 5)", "reason": "Ignoring the directional indicators 'left' and 'below'."},
+        {"wrong_answer": "(-8, 5)", "reason": "Correctly interpreting 'left' but failing to interpret 'below' as negative."}
+      ]
+    },
+    {
+      "question_id": "ch03_L2_q03",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "Write the coordinates of all points on the line segment joining (2, 0) and (2, 5). How many such points exist?",
+      "answer": "Points: (2, 0), (2, 1), (2, 2), (2, 3), (2, 4), (2, 5). Infinite points exist on the line segment (any (2, y) where 0 ≤ y ≤ 5).",
+      "step_by_step_solution": [
+        "Step 1: Identify the endpoints: (2, 0) and (2, 5). Both have x = 2.",
+        "Step 2: Recognize this is a vertical line segment at x = 2.",
+        "Step 3: The y-coordinates range from 0 to 5.",
+        "Step 4: Integer coordinate points include: (2, 0), (2, 1), (2, 2), (2, 3), (2, 4), (2, 5).",
+        "Step 5: Since points can have any real coordinates, infinitely many points exist on the segment.",
+        "Step 6: General form: (2, y) where 0 ≤ y ≤ 5."
+      ],
+      "concept_tested": "Points on a line segment",
+      "ncert_exercise_alignment": "New — no direct NCERT equivalent",
+      "common_wrong_answers": [
+        {"wrong_answer": "6 points", "reason": "Counting only integer coordinates and treating the segment as discrete."},
+        {"wrong_answer": "Points: (0, 2) to (5, 2)", "reason": "Confusing which axis has the constant value."}
+      ]
+    },
+    {
+      "question_id": "ch03_L2_q04",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "Plot the points (0, 4), (3, 2), (5, 0), (3, -2), and (0, -4) and describe the shape formed.",
+      "answer": "The points form a diamond (rhombus) or kite shape centered at the origin.",
+      "step_by_step_solution": [
+        "Step 1: Plot (0, 4): on the positive y-axis, 4 units up.",
+        "Step 2: Plot (3, 2): in Quadrant I.",
+        "Step 3: Plot (5, 0): on the positive x-axis, 5 units right.",
+        "Step 4: Plot (3, -2): in Quadrant IV.",
+        "Step 5: Plot (0, -4): on the negative y-axis, 4 units down.",
+        "Step 6: Connecting these points in order creates a diamond or kite-like shape."
+      ],
+      "concept_tested": "Recognizing patterns from plotted points",
+      "ncert_exercise_alignment": "Exercise 3.2, Q4",
+      "common_wrong_answers": [
+        {"wrong_answer": "A square", "reason": "Miscalculating distances between points."},
+        {"wrong_answer": "A random set of unconnected points", "reason": "Failing to recognize the symmetric pattern."}
+      ]
+    },
+    {
+      "question_id": "ch03_L2_q05",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "If a point P has coordinates (a, b) in Quadrant II, identify the quadrant(s) where the points Q(-a, b) and R(a, -b) lie.",
+      "answer": "Q(-a, b) lies in Quadrant I; R(a, -b) lies in Quadrant IV.",
+      "step_by_step_solution": [
+        "Step 1: Since P(a, b) is in Quadrant II: a < 0 and b > 0",
+        "Step 2: For Q(-a, b): -a = -(negative) = positive, so -a > 0; and b > 0",
+        "Step 3: With both coordinates positive, Q(-a, b) is in Quadrant I.",
+        "Step 4: For R(a, -b): a < 0 (negative); -b = -(positive) = negative, so -b < 0",
+        "Step 5: With a < 0 and -b < 0, R(a, -b) is in Quadrant III."
+      ],
+      "concept_tested": "Coordinate transformation and quadrant determination",
+      "ncert_exercise_alignment": "New — no direct NCERT equivalent",
+      "common_wrong_answers": [
+        {"wrong_answer": "Q in Q3, R in Q2", "reason": "Incorrectly handling the sign changes."},
+        {"wrong_answer": "Q in Q2, R in Q3", "reason": "Confusing which transformation produces which quadrant change."}
+      ]
+    },
+    {
+      "question_id": "ch03_L2_q06",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "A rectangle has vertices at A(1, 1), B(5, 1), C(5, 4), and D(1, 4). Calculate its length and width.",
+      "answer": "Length = 4 units, Width = 3 units",
+      "step_by_step_solution": [
+        "Step 1: Identify that A and B have the same y-coordinate (1), so AB is horizontal.",
+        "Step 2: Calculate the length AB: |5 - 1| = 4 units",
+        "Step 3: Identify that A and D have the same x-coordinate (1), so AD is vertical.",
+        "Step 4: Calculate the width AD: |4 - 1| = 3 units",
+        "Step 5: For a rectangle with sides parallel to axes, length = 4 and width = 3."
+      ],
+      "concept_tested": "Distance calculation from coordinates",
+      "ncert_exercise_alignment": "Exercise 3.2, Q6",
+      "common_wrong_answers": [
+        {"wrong_answer": "Length = 3, Width = 4", "reason": "Reversing the length and width."},
+        {"wrong_answer": "Length = 9, Width = 2", "reason": "Misidentifying which pairs of vertices define the sides."}
+      ]
+    },
+    {
+      "question_id": "ch03_L2_q07",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "A point moves from A(2, 3) to B(-2, 3) to C(-2, -1) and finally to D(2, -1). Describe the path and the shape formed.",
+      "answer": "The path forms a rectangle with vertices at these four points.",
+      "step_by_step_solution": [
+        "Step 1: From A(2, 3) to B(-2, 3): y-coordinate stays at 3, x changes from 2 to -2 (horizontal movement left).",
+        "Step 2: From B(-2, 3) to C(-2, -1): x-coordinate stays at -2, y changes from 3 to -1 (vertical movement down).",
+        "Step 3: From C(-2, -1) to D(2, -1): y-coordinate stays at -1, x changes from -2 to 2 (horizontal movement right).",
+        "Step 4: From D(2, -1) to A(2, 3): x-coordinate stays at 2, y changes from -1 to 3 (vertical movement up).",
+        "Step 5: The four segments are perpendicular, and opposite sides are equal, forming a rectangle."
+      ],
+      "concept_tested": "Geometric shapes in coordinate geometry",
+      "ncert_exercise_alignment": "New — no direct NCERT equivalent",
+      "common_wrong_answers": [
+        {"wrong_answer": "A straight line path", "reason": "Failing to recognize the perpendicular segments."},
+        {"wrong_answer": "A square with side length 4", "reason": "Miscalculating the side lengths or confusing rectangles with squares."}
+      ]
+    },
+    {
+      "question_id": "ch03_L2_q08",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "Determine whether the points P(0, 2), Q(2, 0), and R(0, -2) are collinear.",
+      "answer": "No, they are not collinear.",
+      "step_by_step_solution": [
+        "Step 1: Points are collinear if they all lie on the same straight line.",
+        "Step 2: P(0, 2) lies on the y-axis (vertical line x = 0).",
+        "Step 3: Q(2, 0) lies on the x-axis (horizontal line y = 0).",
+        "Step 4: R(0, -2) lies on the y-axis (vertical line x = 0).",
+        "Step 5: P and R lie on the y-axis, but Q lies on the x-axis.",
+        "Step 6: Since they do not all lie on the same line, they are not collinear."
+      ],
+      "concept_tested": "Collinearity of points",
+      "ncert_exercise_alignment": "New — no direct NCERT equivalent",
+      "common_wrong_answers": [
+        {"wrong_answer": "Yes, they are collinear.", "reason": "Incorrectly assuming points on the same distance from origin are collinear."},
+        {"wrong_answer": "They form a right angle", "reason": "Identifying a geometric property without determining collinearity."}
+      ]
+    },
+    {
+      "question_id": "ch03_L2_q09",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "A point moves from (1, 1) to (1, 5). How far does it travel, and in which direction?",
+      "answer": "It travels 4 units vertically upward (along the line x = 1).",
+      "step_by_step_solution": [
+        "Step 1: Initial point: (1, 1)",
+        "Step 2: Final point: (1, 5)",
+        "Step 3: The x-coordinate remains 1 (no horizontal change).",
+        "Step 4: The y-coordinate changes from 1 to 5.",
+        "Step 5: Distance traveled: |5 - 1| = 4 units",
+        "Step 6: Since y increased, the movement is upward (vertical)."
+      ],
+      "concept_tested": "Distance and direction of movement",
+      "ncert_exercise_alignment": "Exercise 3.1, Q2",
+      "common_wrong_answers": [
+        {"wrong_answer": "4 units horizontally", "reason": "Confusing the direction of movement."},
+        {"wrong_answer": "6 units", "reason": "Incorrectly adding the coordinates instead of finding their difference."}
+      ]
+    },
+    {
+      "question_id": "ch03_L2_q10",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "List the coordinates of points on the axes that are at a distance of 3 units from the origin.",
+      "answer": "(3, 0), (-3, 0), (0, 3), (0, -3)",
+      "step_by_step_solution": [
+        "Step 1: Points on the x-axis have the form (x, 0).",
+        "Step 2: Distance from origin to (x, 0) is |x|.",
+        "Step 3: For distance = 3: |x| = 3, so x = 3 or x = -3.",
+        "Step 4: Points on the x-axis: (3, 0) and (-3, 0).",
+        "Step 5: Points on the y-axis have the form (0, y).",
+        "Step 6: For distance = 3: |y| = 3, so y = 3 or y = -3.",
+        "Step 7: Points on the y-axis: (0, 3) and (0, -3)."
+      ],
+      "concept_tested": "Distance from origin and axis points",
+      "ncert_exercise_alignment": "Exercise 3.2, Q5",
+      "common_wrong_answers": [
+        {"wrong_answer": "(3, 3), (-3, -3)", "reason": "Confusing points on axes with points in quadrants at the same distance."},
+        {"wrong_answer": "(3, 0) and (0, 3) only", "reason": "Forgetting to include negative coordinates."}
+      ]
+    },
+    {
+      "question_id": "ch03_L3_q01",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "Prove that the diagonals of the rectangle with vertices A(0, 0), B(4, 0), C(4, 3), and D(0, 3) bisect each other.",
+      "answer": "The diagonals AC and BD both have their midpoint at (2, 1.5), proving they bisect each other.",
+      "step_by_step_solution": [
+        "Step 1: Identify the diagonals: AC connects (0, 0) and (4, 3); BD connects (4, 0) and (0, 3).",
+        "Step 2: Calculate the midpoint of AC: M_AC = ((0+4)/2, (0+3)/2) = (2, 1.5)",
+        "Step 3: Calculate the midpoint of BD: M_BD = ((4+0)/2, (0+3)/2) = (2, 1.5)",
+        "Step 4: Since both diagonals have the same midpoint, they bisect each other at (2, 1.5).",
+        "Step 5: This proves that the diagonals of a rectangle bisect each other."
+      ],
+      "concept_tested": "Midpoint formula and rectangle properties",
+      "ncert_exercise_alignment": "New — no direct NCERT equivalent",
+      "common_wrong_answers": [
+        {"wrong_answer": "The diagonals do not bisect each other because they are of different lengths.", "reason": "Confusing bisection (meeting at midpoint) with equal length."},
+        {"wrong_answer": "The midpoints are (2, 0) and (0, 1.5)", "reason": "Miscalculating the midpoint formula."}
+      ]
+    },
+    {
+      "question_id": "ch03_L3_q02",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "A point P(x, y) is equidistant from the points A(1, 2) and B(5, 6). Find the equation of the locus of point P.",
+      "answer": "The locus is the line 2x + y = 10 (or x + y/2 = 5, or 4x + 2y = 20).",
+      "step_by_step_solution": [
+        "Step 1: Since P is equidistant from A and B, we have PA = PB.",
+        "Step 2: Using the distance formula: √[(x-1)² + (y-2)²] = √[(x-5)² + (y-6)²]",
+        "Step 3: Square both sides: (x-1)² + (y-2)² = (x-5)² + (y-6)²",
+        "Step 4: Expand: x² - 2x + 1 + y² - 4y + 4 = x² - 10x + 25 + y² - 12y + 36",
+        "Step 5: Simplify by canceling x² and y²: -2x + 1 - 4y + 4 = -10x + 25 - 12y + 36",
+        "Step 6: Rearrange: 8x + 8y = 56, which simplifies to 2x + y = 10 (or x + 0.5y = 5)"
+      ],
+      "concept_tested": "Locus of points and perpendicular bisector",
+      "ncert_exercise_alignment": "New — no direct NCERT equivalent",
+      "common_wrong_answers": [
+        {"wrong_answer": "The midpoint (3, 4)", "reason": "Confusing the locus (all equidistant points) with a single point."},
+        {"wrong_answer": "x = 3 (a vertical line)", "reason": "Incorrectly assuming the locus is perpendicular to only the x-axis."}
+      ]
+    },
+    {
+      "question_id": "ch03_L3_q03",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "Verify whether the points A(1, 2), B(3, 6), and C(5, 10) are collinear by calculating the area of the triangle they form.",
+      "answer": "The points are collinear because the area of the triangle is 0.",
+      "step_by_step_solution": [
+        "Step 1: Use the area formula for a triangle with vertices (x₁, y₁), (x₂, y₂), (x₃, y₃):",
+        "Step 2: Area = ½|x₁(y₂ - y₃) + x₂(y₃ - y₁) + x₃(y₁ - y₂)|",
+        "Step 3: Substitute A(1, 2), B(3, 6), C(5, 10):",
+        "Step 4: Area = ½|1(6 - 10) + 3(10 - 2) + 5(2 - 6)|",
+        "Step 5: Area = ½|1(-4) + 3(8) + 5(-4)| = ½|-4 + 24 - 20| = ½|0| = 0",
+        "Step 6: Since the area is 0, the points are collinear."
+      ],
+      "concept_tested": "Collinearity using the area formula",
+      "ncert_exercise_alignment": "New — no direct NCERT equivalent",
+      "common_wrong_answers": [
+        {"wrong_answer": "The points are not collinear because 3 points always form a triangle.", "reason": "Misunderstanding that three points can be collinear."},
+        {"wrong_answer": "Area = 12", "reason": "Miscalculating the area formula or making sign errors."}
+      ]
+    },
+    {
+      "question_id": "ch03_L3_q04",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "If the midpoint of the line segment joining P(2a, 4) and Q(8, 6b) is M(5, 4), find the values of a and b.",
+      "answer": "a = 1/2, b = 2/3",
+      "step_by_step_solution": [
+        "Step 1: Use the midpoint formula: M = ((x₁ + x₂)/2, (y₁ + y₂)/2)",
+        "Step 2: For the x-coordinate: (2a + 8)/2 = 5",
+        "Step 3: Solve: 2a + 8 = 10, so 2a = 2, and a = 1",
+        "Step 4: For the y-coordinate: (4 + 6b)/2 = 4",
+        "Step 5: Solve: 4 + 6b = 8, so 6b = 4, and b = 2/3"
+      ],
+      "concept_tested": "Midpoint formula applied in reverse",
+      "ncert_exercise_alignment": "New — no direct NCERT equivalent",
+      "common_wrong_answers": [
+        {"wrong_answer": "a = 2, b = 4/3", "reason": "Making an arithmetic error when solving the midpoint equations."},
+        {"wrong_answer": "a = 5, b = 4", "reason": "Confusing the midpoint coordinates with the endpoint values."}
+      ]
+    },
+    {
+      "question_id": "ch03_L3_q05",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "Determine the coordinates of a point on the x-axis that is equidistant from A(3, 4) and B(-1, 2).",
+      "answer": "The point is (-1, 0).",
+      "step_by_step_solution": [
+        "Step 1: Let the point on the x-axis be P(x, 0).",
+        "Step 2: Since P is equidistant from A and B: PA = PB",
+        "Step 3: √[(x-3)² + (0-4)²] = √[(x+1)² + (0-2)²]",
+        "Step 4: Square both sides: (x-3)² + 16 = (x+1)² + 4",
+        "Step 5: Expand: x² - 6x + 9 + 16 = x² + 2x + 1 + 4",
+        "Step 6: Simplify: -6x + 25 = 2x + 5, so -8x = -20, and x = 2.5",
+        "Step 7: The point is (2.5, 0) or (5/2, 0)."
+      ],
+      "concept_tested": "Distance formula and solving for unknown coordinates",
+      "ncert_exercise_alignment": "New — no direct NCERT equivalent",
+      "common_wrong_answers": [
+        {"wrong_answer": "(1, 0)", "reason": "Arithmetic error in solving the equation."},
+        {"wrong_answer": "(0, 4)", "reason": "Incorrectly placing the point on the y-axis instead of the x-axis."}
+      ]
+    },
+    {
+      "question_id": "ch03_L3_q06",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "A triangle has vertices at A(0, 0), B(6, 0), and C(3, 4). Prove that it is isosceles and find the area.",
+      "answer": "AC = BC = 5 units (isosceles); Area = 12 square units.",
+      "step_by_step_solution": [
+        "Step 1: Calculate AC: AC = √[(3-0)² + (4-0)²] = √[9 + 16] = √25 = 5",
+        "Step 2: Calculate BC: BC = √[(3-6)² + (4-0)²] = √[9 + 16] = √25 = 5",
+        "Step 3: Since AC = BC = 5, the triangle is isosceles.",
+        "Step 4: For the area, use the formula with base AB and height from C.",
+        "Step 5: Base AB = 6 units (from (0,0) to (6,0))",
+        "Step 6: Height = perpendicular distance from C(3, 4) to AB = 4 units",
+        "Step 7: Area = ½ × base × height = ½ × 6 × 4 = 12 square units"
+      ],
+      "concept_tested": "Distance formula and triangle area",
+      "ncert_exercise_alignment": "Exercise 3.2, Q8",
+      "common_wrong_answers": [
+        {"wrong_answer": "AC = 5, BC = 7 (not isosceles)", "reason": "Miscalculating the distance BC."},
+        {"wrong_answer": "Area = 10 square units", "reason": "Error in the area formula application."}
+      ]
+    },
+    {
+      "question_id": "ch03_L3_q07",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "Show that the points A(1, 1), B(4, 4), C(7, 1), and D(4, -2) form a rhombus.",
+      "answer": "All four sides are equal (AB = BC = CD = DA = 3√2 units), proving it is a rhombus.",
+      "step_by_step_solution": [
+        "Step 1: Calculate AB: AB = √[(4-1)² + (4-1)²] = √[9 + 9] = √18 = 3√2",
+        "Step 2: Calculate BC: BC = √[(7-4)² + (1-4)²] = √[9 + 9] = √18 = 3√2",
+        "Step 3: Calculate CD: CD = √[(4-7)² + (-2-1)²] = √[9 + 9] = √18 = 3√2",
+        "Step 4: Calculate DA: DA = √[(1-4)² + (1-(-2))²] = √[9 + 9] = √18 = 3√2",
+        "Step 5: Since all four sides are equal, ABCD is a rhombus."
+      ],
+      "concept_tested": "Quadrilateral properties and distance formula",
+      "ncert_exercise_alignment": "New — no direct NCERT equivalent",
+      "common_wrong_answers": [
+        {"wrong_answer": "It is a square because all sides are equal.", "reason": "Confusing rhombus with square (not checking if angles are 90°)."},
+        {"wrong_answer": "AB = 3, BC = 3 (but not equal to CD)", "reason": "Miscalculating distances between points."}
+      ]
+    },
+    {
+      "question_id": "ch03_L3_q08",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "A rectangle PQRS has vertices P(a, b), Q(a+5, b), R(a+5, b+3), and S(a, b+3). Express the area and perimeter in terms of a and b.",
+      "answer": "Area = 15 square units; Perimeter = 16 units (both independent of a and b).",
+      "step_by_step_solution": [
+        "Step 1: Identify the sides of the rectangle.",
+        "Step 2: Length PQ = |(a+5) - a| = 5 units",
+        "Step 3: Width PS = |(b+3) - b| = 3 units",
+        "Step 4: Area = length × width = 5 × 3 = 15 square units",
+        "Step 5: Perimeter = 2(length + width) = 2(5 + 3) = 2(8) = 16 units",
+        "Step 6: The area and perimeter are constants, independent of a and b (which determine position, not size)."
+      ],
+      "concept_tested": "Rectangle properties and coordinate geometry",
+      "ncert_exercise_alignment": "New — no direct NCERT equivalent",
+      "common_wrong_answers": [
+        {"wrong_answer": "Area = 5a + 3b", "reason": "Incorrectly treating a and b as part of the dimensions rather than position markers."},
+        {"wrong_answer": "Area = 15ab", "reason": "Misunderstanding how distance is calculated from coordinates."}
+      ]
+    },
+    {
+      "question_id": "ch03_L3_q09",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "Find the coordinates of the vertices of a square with one vertex at the origin and one side along the positive x-axis with length 5.",
+      "answer": "The vertices are O(0, 0), A(5, 0), B(5, 5), and C(0, 5).",
+      "step_by_step_solution": [
+        "Step 1: One vertex is at the origin O(0, 0).",
+        "Step 2: One side is along the positive x-axis with length 5.",
+        "Step 3: This means another vertex A is at (5, 0).",
+        "Step 4: For a square with sides of length 5, the third vertex B must be at (5, 5).",
+        "Step 5: The fourth vertex C must be at (0, 5) to complete the square.",
+        "Step 6: Verify: OA = AB = BC = CO = 5, and all angles are 90°."
+      ],
+      "concept_tested": "Square construction in coordinate geometry",
+      "ncert_exercise_alignment": "New — no direct NCERT equivalent",
+      "common_wrong_answers": [
+        {"wrong_answer": "(0,0), (5,0), (0,5), (5,5) in a different order", "reason": "Correct vertices but incorrect labeling or sequence."},
+        {"wrong_answer": "(0,0), (5,0), (5,5), (10,5)", "reason": "Extending beyond the square's boundaries."}
+      ]
+    },
+    {
+      "question_id": "ch03_L3_q10",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "Justify whether the quadrilateral with vertices A(2, 1), B(5, 3), C(6, 6), and D(3, 4) is a parallelogram.",
+      "answer": "Yes, ABCD is a parallelogram because opposite sides are equal (AB = CD and BC = AD, or diagonals bisect each other).",
+      "step_by_step_solution": [
+        "Step 1: Calculate AB: AB = √[(5-2)² + (3-1)²] = √[9 + 4] = √13",
+        "Step 2: Calculate CD: CD = √[(3-6)² + (4-6)²] = √[9 + 4] = √13",
+        "Step 3: Calculate BC: BC = √[(6-5)² + (6-3)²] = √[1 + 9] = √10",
+        "Step 4: Calculate AD: AD = √[(3-2)² + (4-1)²] = √[1 + 9] = √10",
+        "Step 5: Since AB = CD and BC = AD, opposite sides are equal.",
+        "Step 6: This proves ABCD is a parallelogram."
+      ],
+      "concept_tested": "Parallelogram properties in coordinate geometry",
+      "ncert_exercise_alignment": "New — no direct NCERT equivalent",
+      "common_wrong_answers": [
+        {"wrong_answer": "No, because AB ≠ BC", "reason": "Confusing the property of a parallelogram (opposite sides equal) with sides being equal to adjacent sides."},
+        {"wrong_answer": "Yes, it is a rhombus because all sides are equal.", "reason": "Miscalculating distances or misidentifying the quadrilateral type."}
+      ]
+    }
+  ]
+}

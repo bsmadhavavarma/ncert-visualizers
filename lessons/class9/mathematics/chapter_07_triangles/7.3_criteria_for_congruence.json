@@ -1,0 +1,44 @@
+{
+  "chapter_number": 7,
+  "chapter_name": "Triangles",
+  "topic_section": "7.3",
+  "topic_name": "Criteria for Congruence of Triangles",
+  "hook": {
+    "type": "puzzle",
+    "content": "If you know just two sides and the angle between them in one triangle, and two sides and the angle between them in another triangle are the same, are the triangles congruent? Yes! But if you know two angles and a non-included side, does that still work? Let's discover which combinations of sides and angles are 'enough' to guarantee congruence."
+  },
+  "concept_explanation": {
+    "plain_english": "Rather than checking all six parts (three sides and three angles), geometry gives us shortcuts called congruence criteria. If certain combinations of sides and angles match, the triangle is automatically congruent, and CPCT tells us the rest. The main criteria are SAS, ASA, AAS, and SSS.\n\nSAS (Side-Angle-Side) is an axiom: if two sides and the included angle (the angle between those sides) of one triangle equal the corresponding parts of another, the triangles are congruent. This is Axiom 7.1. ASA (Angle-Side-Angle) and AAS (Angle-Angle-Side) are theorems: if two angles and an included or non-included side match, congruence is guaranteed. SSS (Side-Side-Side) is also a theorem: if all three sides of one triangle equal the corresponding sides of another, the triangles are congruent.\n\nWhy do these work? SAS works because once two sides and the angle between them are fixed, the third side's position is locked—there's only one way to complete the triangle. The other criteria work by similar geometric logic. Notice that AAA (three angles equal) doesn't guarantee congruence; similar triangles have equal angles but different sizes. However, AAA does prove similarity, which is a weaker condition.",
+    "key_points": [
+      "SAS (Side-Angle-Side) — Axiom 7.1: two sides and the included angle determine congruence",
+      "ASA (Angle-Side-Angle) — Theorem 7.1: two angles and the included side determine congruence",
+      "AAS (Angle-Angle-Side) — Theorem 7.1: two angles and a non-included side determine congruence",
+      "SSS (Side-Side-Side) — Theorem 7.4: three sides determine congruence",
+      "RHS (Right angle-Hypotenuse-Side): for right triangles, the hypotenuse and one other side determine congruence"
+    ]
+  },
+  "ncert_example_walkthrough": {
+    "example_reference": "NCERT Example 1 (Representative)",
+    "problem_statement": "In triangle AOD and triangle BOC, OA = OB, OD = OC, and ∠AOD = ∠BOC. Prove that △AOD ≅ △BOC. Also prove that AD || BC.",
+    "solution_steps": [
+      "We have OA = OB (given) and OD = OC (given) and ∠AOD = ∠BOC (given)",
+      "By SAS congruence criterion: side OA = side OB, angle ∠AOD = angle ∠BOC (included angle), and side OD = side OC",
+      "Therefore △AOD ≅ △BOC",
+      "By CPCT, corresponding angles are equal: ∠OAD = ∠OBC",
+      "These are alternate angles with respect to line AB as a transversal and lines AD and BC",
+      "Since alternate angles are equal, lines AD and BC are parallel (AD || BC)"
+    ],
+    "final_answer": "△AOD ≅ △BOC (by SAS); AD || BC (because corresponding angles from congruence create alternate angles that prove parallelism)"
+  },
+  "common_mistakes": [
+    "Using SSA (Side-Side-Angle) as a congruence criterion: SSA does NOT prove congruence in general. Two sides and a non-included angle can create two different triangles (the 'ambiguous case'). The only exception is RHS for right triangles.",
+    "Assuming the angle in SAS must be any angle: in SAS, the angle must be the included angle—between the two given sides. If the angle is not between the sides, it's not SAS and doesn't prove congruence.",
+    "Confusing AAS with ASA: ASA requires the angle to be included (between the two sides or between the side and another angle given). AAS uses two angles and a non-included side. Both prove congruence, but they're different configurations."
+  ],
+  "summary": [
+    "Five criteria prove triangle congruence: SAS (axiom), ASA, AAS, SSS, and RHS (for right triangles)",
+    "SAS: two sides and the included angle; ASA: two angles and the included side; AAS: two angles and a non-included side",
+    "SSS: all three sides; RHS: right angle, hypotenuse, and one other side (right triangles only)",
+    "Once congruence is proven by any criterion, CPCT guarantees all six corresponding parts are equal"
+  ]
+}

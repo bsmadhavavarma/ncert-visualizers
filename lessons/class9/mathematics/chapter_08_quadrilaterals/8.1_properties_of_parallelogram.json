@@ -1,0 +1,42 @@
+{
+  "chapter_number": 8,
+  "chapter_name": "Quadrilaterals",
+  "topic_section": "8.1",
+  "topic_name": "Properties of a Parallelogram",
+  "hook": {
+    "type": "real_world_example",
+    "content": "A rectangle on a classroom wall, a rhombus pattern on floor tiles, a square on graph paper—all are special quadrilaterals. But they all share a common ancestor: the parallelogram, a quadrilateral with opposite sides parallel. Understanding parallelograms unlocks the properties of rectangles, rhombuses, and squares. That's why engineers and architects start here."
+  },
+  "concept_explanation": {
+    "plain_english": "A quadrilateral is a four-sided polygon. A special quadrilateral called a parallelogram has both pairs of opposite sides parallel. This simple definition leads to remarkable properties. When opposite sides are parallel, the triangles formed by a diagonal become congruent (Theorem 8.1), and from that, we derive that opposite sides are equal in length and opposite angles are equal in measure.\n\nA key property (Theorem 8.7) is that the diagonals of a parallelogram bisect each other—they cut each other exactly in half. Conversely, if we can prove the diagonals bisect each other, we can prove the quadrilateral is a parallelogram. Rectangles are parallelograms with all angles equal to 90°. Rhombuses are parallelograms with all sides equal. Squares combine both: all sides equal and all angles 90°. Trapeziums have exactly one pair of parallel sides.\n\nThese special quadrilaterals can be understood as restrictions of the parallelogram. Start with a parallelogram's properties, then add the constraint that angles are 90° (rectangle) or that all sides are equal (rhombus), and new properties emerge. This hierarchical understanding is powerful: know parallelograms first, then the special cases follow naturally.",
+    "key_points": [
+      "A parallelogram is a quadrilateral with both pairs of opposite sides parallel (denoted || notation for sides)",
+      "Theorem 8.1: A diagonal divides a parallelogram into two congruent triangles",
+      "Opposite sides of a parallelogram are equal in length; opposite angles are equal in measure",
+      "Theorem 8.7: The diagonals of a parallelogram bisect each other (meet at their midpoints)",
+      "Special parallelograms: rectangle (all angles 90°), rhombus (all sides equal), square (all sides equal and all angles 90°), trapezium (exactly one pair of parallel sides)"
+    ]
+  },
+  "ncert_example_walkthrough": {
+    "example_reference": "NCERT Example 1 (Representative)",
+    "problem_statement": "Prove that each angle of a rectangle is 90°.",
+    "solution_steps": [
+      "A rectangle is defined as a parallelogram with one angle equal to 90°. Let's call this angle A = 90°.",
+      "In a parallelogram, opposite angles are equal. So the angle opposite to ∠A is also 90°.",
+      "Also in a parallelogram, consecutive angles are supplementary (sum to 180°). So if ∠A = 90°, the adjacent angles each equal 180° − 90° = 90°.",
+      "Therefore, all four angles of the rectangle are 90°"
+    ],
+    "final_answer": "Each angle of a rectangle is 90°, proven by the parallelogram properties: opposite angles equal and consecutive angles supplementary"
+  },
+  "common_mistakes": [
+    "Confusing 'opposite' with 'adjacent' in parallelograms: opposite sides/angles are across from each other (diagonal), while adjacent are next to each other. Opposite sides are parallel and equal; opposite angles are equal. Adjacent angles are supplementary (sum to 180°).",
+    "Thinking all quadrilaterals with equal opposite sides are parallelograms: being a parallelogram also requires opposite sides to be parallel. Equal lengths alone don't guarantee parallelism (though they often occur together).",
+    "Assuming the diagonals of a parallelogram are equal: the diagonals bisect each other (meet at midpoints), but they're not necessarily equal in length. In a rectangle (special parallelogram), the diagonals are equal, but in a general parallelogram they're not."
+  ],
+  "summary": [
+    "A parallelogram has opposite sides parallel and equal, opposite angles equal, and diagonals that bisect each other",
+    "Theorem 8.1: A diagonal of a parallelogram divides it into two congruent triangles, from which all other properties follow",
+    "Rectangles, rhombuses, and squares are special parallelograms: rectangles add the constraint all angles = 90°; rhombuses add all sides equal; squares combine both",
+    "These properties are foundational for solving quadrilateral problems and proving relationships in more complex figures"
+  ]
+}

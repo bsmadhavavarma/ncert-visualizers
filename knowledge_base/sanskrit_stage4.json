@@ -1,0 +1,1156 @@
+{
+  "stage": {
+    "stage_id": 4,
+    "stage_name": "Class 9 Shemushi",
+    "class_level": 9,
+    "book": "Shemushi Part 1",
+    "description": "Five key Class 9 chapters — poetry, story, wisdom, biography, and epic",
+    "estimated_time": "4-5 hours",
+    "target_learner": "Bhavesh — Class 9, never studied Sanskrit, language dyslexia, strong in English",
+    "modules": [
+      {
+        "module_id": "s4_m1",
+        "module_name": "Bharativasantagiitih",
+        "devanagari_title": "भारतीवसन्तगीतिः",
+        "grammar_topic": "Vocative Case (Sambodhanam) in Poetry",
+        "grammar_explanation": "The vocative case is used when you directly address or call out to someone. In English, 'O God!' or 'Hey Bhavesh!' are examples of the vocative. Sanskrit has a dedicated case for this. For masculine nouns ending in -ah, the vocative either drops -ah or changes it to -a (devah→deva! = O God!). For feminine nouns ending in -ii, the vocative changes to -i (devii→devi!). The goddess name Bhaaratii becomes Bhaarati in the vocative. Vocative forms almost always appear at the start of a sentence or after a comma, and they're often followed by exclamation marks in the original text, making them easy to spot.",
+        "script_tip": "Vocative forms appear at the start of a line or sentence, often marked by a comma or after 'O' in translation. When you see an exclamation mark in Sanskrit text, the word before it is almost certainly a vocative. Look for the modified ending compared to what you'd expect for nominative. This visual pattern helps you track who is being addressed in the poem.",
+        "chapter_context": "A lyrical poem by modern Sanskrit poet Pandit Janakivallabha Shastri. The poet calls upon Bhaaratii (Goddess Sarasvati — goddess of learning and speech) to play her veena as spring arrives. Spring imagery dominates: mango blossoms (manjari), cuckoos calling, gentle breezes. It's a prayer wrapped in a nature poem, celebrating the season of renewal and the divine inspiration that fuels learning.",
+        "vocabulary": [
+          {
+            "devanagari": "भारती",
+            "roman": "Bhaaratii",
+            "english": "name for Goddess Saraswati (also means 'of India/speech')",
+            "type": "noun-proper",
+            "memory_hook": "Bharat=India, Bhaaratii=the Indian goddess. Also represents speech and learning — the goddess of words herself."
+          },
+          {
+            "devanagari": "वीणा",
+            "roman": "veenaa",
+            "english": "the veena (Indian string instrument)",
+            "type": "noun",
+            "memory_hook": "veena — same word in English and Sanskrit. The classical stringed instrument, often depicted in the hands of Saraswati."
+          },
+          {
+            "devanagari": "निनादय",
+            "roman": "ninaadaya",
+            "english": "play (a musical instrument), command form",
+            "type": "verb-imperative",
+            "memory_hook": "ni+naad: naad means sound/resonance, ni intensifies it — make it resound! The command to make the veena sing."
+          },
+          {
+            "devanagari": "मृदु",
+            "roman": "mridu",
+            "english": "soft/gentle/melodious",
+            "type": "adjective",
+            "memory_hook": "Mridanga drum is soft-toned — mri+du. Think of gentle, tender music drifting through spring air."
+          },
+          {
+            "devanagari": "गाय",
+            "roman": "gaaya",
+            "english": "sing! (command)",
+            "type": "verb-imperative",
+            "memory_hook": "gaaya sounds like 'gaya' meaning gone/past in English, but here it means SING — a command to the goddess to sing."
+          },
+          {
+            "devanagari": "गीतम्",
+            "roman": "giitam",
+            "english": "song",
+            "type": "noun",
+            "memory_hook": "Gita = song — the Bhagavad Gita is literally the 'Song of the Lord.' Giitam = the song you must sing."
+          },
+          {
+            "devanagari": "ललित",
+            "roman": "lalit",
+            "english": "graceful/elegant/beautiful",
+            "type": "adjective",
+            "memory_hook": "Lalit is a common Indian name meaning graceful/beautiful. Imagine graceful dance movements and elegant gestures."
+          },
+          {
+            "devanagari": "मञ्जरी",
+            "roman": "manjarii",
+            "english": "mango blossom",
+            "type": "noun",
+            "memory_hook": "Manjari = blossom cluster. Spring's most beautiful sight on mango trees — tiny golden flowers clustered together."
+          },
+          {
+            "devanagari": "वसन्त",
+            "roman": "vasanta",
+            "english": "spring",
+            "type": "noun",
+            "memory_hook": "Vasant/Basant = spring festival in India, kite-flying season. The season of new growth and renewal."
+          },
+          {
+            "devanagari": "कोकिल",
+            "roman": "kokila",
+            "english": "cuckoo/Indian nightingale",
+            "type": "noun",
+            "memory_hook": "Same as the cuckoo from earlier subhashitas — the pikaH/kokilaH bird with a beautiful, melodious voice."
+          },
+          {
+            "devanagari": "सनीरे",
+            "roman": "saniire",
+            "english": "with moisture/near water",
+            "type": "adjective",
+            "memory_hook": "neer = water in many Indian languages — saniire = watery/moist. The fresh smell of rain and damp earth in spring."
+          },
+          {
+            "devanagari": "कल्याणि",
+            "roman": "kalyaaNi",
+            "english": "O auspicious one! (vocative of kalyaaNii)",
+            "type": "noun-vocative",
+            "memory_hook": "Kalyan = auspicious, good fortune. A term of blessing and honor — used to address the goddess with reverence."
+          },
+          {
+            "devanagari": "प्रणव",
+            "roman": "praNava",
+            "english": "the sacred OM sound",
+            "type": "noun",
+            "memory_hook": "Om is called praNava — the primordial sound. The fundamental vibration from which all existence emerges."
+          },
+          {
+            "devanagari": "वाणी",
+            "roman": "vaaNii",
+            "english": "voice/speech",
+            "type": "noun",
+            "memory_hook": "Vaani = voice. As in names like Vaani/Vani meaning 'the one with a beautiful voice' — the goddess of speech herself."
+          },
+          {
+            "devanagari": "नवीन",
+            "roman": "naviina",
+            "english": "new/fresh",
+            "type": "adjective",
+            "memory_hook": "Navin = new/fresh in Hindi. Spring brings new life — new flowers, new songs, new energy."
+          }
+        ],
+        "key_sentences": [
+          {
+            "devanagari": "निनादय नवीनाम् वाणि! वीणाम्",
+            "roman": "ninaadaya naviinam vaaNi! viiNaam",
+            "english": "O Voice (Saraswati)! Play the new/fresh veena.",
+            "grammar_note": "ninaadaya(play!-command/imperative, ni+naad+aya), naviinam(new/fresh-accusative-feminine), vaaNi!(O Voice!-vocative of vaaNii), viiNaam(veena-accusative, object of playing). Notice how the vocative 'vaaNi!' calls out to the goddess directly."
+          },
+          {
+            "devanagari": "मृदुं गाय गीतिं ललितनीतिलीनाम्",
+            "roman": "mridu gaaya giitim laliitaniitiiliinam",
+            "english": "Softly sing a song steeped in graceful wisdom.",
+            "grammar_note": "mridu(softly-adverb), gaaya(sing!-imperative), giitim(song-accusative), laliitaniitiliinama(steeped-in-graceful-wisdom — a compound adjective modifying giitim, meaning the song is filled with elegant and wise content)."
+          },
+          {
+            "devanagari": "मधुर-मञ्जरी-पिञ्जरी-भूत-माला",
+            "roman": "madhura-manjarii-pinjarii-bhuuta-maalaa",
+            "english": "The garland that has become golden/yellow with sweet mango blossoms.",
+            "grammar_note": "This is a long compound — madhura(sweet)+manjarii(mango blossom)+pinjarii-bhuuta(having become golden/yellow)+maalaa(garland). The entire phrase = 'the garland of sweet mango blossoms,' describing spring's decoration of trees."
+          },
+          {
+            "devanagari": "वसन्ते लसन्तीह सरसा रसाला:",
+            "roman": "vasante lasantiih sarasaa rasaalaaH",
+            "english": "In spring, the sweet (ripe) mangoes here are fresh and juicy.",
+            "grammar_note": "vasante(in spring-locative case), lasantii(shining/blooming-present participle), iha(here), sarasaa(juicy/full of rasa-juice), rasaalaaH(mangoes-nominative-plural subject — rasaala literally means 'full of juice'). The sentence captures spring's abundance."
+          }
+        ],
+        "common_mistakes": [
+          "Treating vocative like nominative — they look similar, but vocative marks direct address while nominative marks the subject.",
+          "Trying to translate each compound word individually instead of as a unit — Sanskrit compounds must be read as single meaning-units.",
+          "Expecting the poem to follow prose word order — poetry rearranges words for meter and beauty, so follow the grammar endings, not word position."
+        ],
+        "questions": [
+          {
+            "q_id": "s4_m1_q1",
+            "type": "mcq",
+            "question": "Who is Bhaaratii in this poem?",
+            "options": [
+              "A) The name of spring",
+              "B) Goddess Saraswati, goddess of learning and speech",
+              "C) A king's daughter from India",
+              "D) The name of the mango tree"
+            ],
+            "answer": "B",
+            "explanation": "Bhaaratii is another name for Saraswati, the goddess of learning, wisdom, and speech in Hindu tradition. She is typically depicted holding a veena, which matches the poem's imagery.",
+            "hint": "The poem asks someone to play the veena. Who in Hindu tradition is always shown with a veena in their hands?"
+          },
+          {
+            "q_id": "s4_m1_q2",
+            "type": "mcq",
+            "question": "What instrument is the goddess asked to play in this poem?",
+            "options": [
+              "A) A drum (mridanga)",
+              "B) A veena (stringed instrument)",
+              "C) A flute (bansuri)",
+              "D) Cymbals (ghanta)"
+            ],
+            "answer": "B",
+            "explanation": "The poem uses the word 'veenaa' (वीणा) multiple times. The poet commands: 'ninaadaya viiNaam' — 'play the veena!' The veena is Saraswati's instrument.",
+            "hint": "Look at the vocabulary for the Indian stringed instrument that is sacred to learning."
+          },
+          {
+            "q_id": "s4_m1_q3",
+            "type": "mcq",
+            "question": "What case is 'vasante' in the fourth key sentence, and what does it indicate?",
+            "options": [
+              "A) Nominative case — marking the season as subject",
+              "B) Accusative case — marking the season as object",
+              "C) Locative case — answering 'where?' or 'when?' (in spring)",
+              "D) Instrumental case — using the season as a means"
+            ],
+            "answer": "C",
+            "explanation": "The -e ending on 'vasanta' creates the locative case. Vasante = 'in spring' — answering the question 'when?' or 'where in time?' The locative case shows the time frame or location of the action.",
+            "hint": "Which case answers 'where?' or 'when?' — think about the location or time frame of the mangoes being ripe."
+          },
+          {
+            "q_id": "s4_m1_q4",
+            "type": "mcq",
+            "question": "What does the vocative 'vaaNi!' mean in the first key sentence?",
+            "options": [
+              "A) 'The voice speaks' (subject doing something)",
+              "B) 'To the voice' (giving something to voice)",
+              "C) 'O Voice!' (direct address/calling out)",
+              "D) 'With the voice' (using voice as a tool)"
+            ],
+            "answer": "C",
+            "explanation": "The vocative case is used for direct address. 'vaaNi!' means 'O Voice!' or 'O Saraswati!' — the poet is directly calling upon the goddess to act. The exclamation mark confirms it's a vocative.",
+            "hint": "In English, when you say 'Hey Bhavesh!' or 'O God!', what grammatical case are you using? That's the vocative — direct address."
+          },
+          {
+            "q_id": "s4_m1_q5",
+            "type": "mcq",
+            "question": "Which season is described in this poem?",
+            "options": [
+              "A) Monsoon (rainy season)",
+              "B) Spring with mango blossoms, cuckoos, and gentle breezes",
+              "C) Summer (hot season)",
+              "D) Winter (cold season)"
+            ],
+            "answer": "B",
+            "explanation": "The poem uses the word 'vasanta' (spring) and mentions manjarii (mango blossoms), kokila (cuckoos), and mridu (gentle breezes). These are all classic images of spring in Sanskrit literature — the season of renewal and beauty.",
+            "hint": "The chapter title itself contains the word 'vasanta' (वसन्त) — what does that word mean?"
+          }
+        ]
+      },
+      {
+        "module_id": "s4_m2",
+        "module_name": "Svarnakakah",
+        "devanagari_title": "स्वर्णकाकः",
+        "grammar_topic": "Past Tense Narrative (Simple Past) in Stories",
+        "grammar_explanation": "When telling stories, Sanskrit uses past tense verbs throughout to describe what happened. The simple past tense form works like this: add 'a-' prefix to the verb root and change the ending. For example, 'daa' (to give) becomes 'adaat' (gave), 'grah' (to take) becomes 'agrihiita' (took), 'gam' (to go) becomes 'agacchat' (went). Notice these don't follow regular conjugation rules — they're called 'irregular' or 'strong' past tenses. Stories also use pronouns (sah = he, saa = she, tau = those two) to keep track of characters, and they often use the dative case (4th case) to show indirect objects ('to' or 'for' someone).",
+        "script_tip": "In story Sanskrit, verbs cluster at the ends of sentences. Read to the end of each sentence to find the verb, then go back and assign the other words their roles. It's like reading a mystery where the 'answer' (what happened) comes at the end. Also watch for pronouns at the start of sentences — they tell you who the subject is.",
+        "chapter_context": "A delightful folktale about a magical Golden Crow who can speak! A poor widow's humble daughter discovers the crow, helps it, and is rewarded with golden vessels. The rich widow sends her arrogant daughter who tries to cheat the crow and gets punished instead. A classic story of how attitude determines outcome — a lesson about karma and character.",
+        "vocabulary": [
+          {
+            "devanagari": "विधवा",
+            "roman": "vidhaavaa",
+            "english": "widow",
+            "type": "noun",
+            "memory_hook": "vidhavaa = one without (vi) husband (dhava) — a Sanskrit compound that literally describes her state."
+          },
+          {
+            "devanagari": "दारिद्र्य",
+            "roman": "daaridrya",
+            "english": "poverty",
+            "type": "noun",
+            "memory_hook": "deen-daarid = poor in Hindi — same root. Daaridrya = the condition of being poor."
+          },
+          {
+            "devanagari": "काकः",
+            "roman": "kaakah",
+            "english": "crow",
+            "type": "noun",
+            "memory_hook": "kaa-kaa = the crow's call in Sanskrit! Onomatopoeia — the bird's own name is its sound."
+          },
+          {
+            "devanagari": "स्वर्ण",
+            "roman": "svarNa",
+            "english": "gold",
+            "type": "noun",
+            "memory_hook": "Swarna = gold, a common Indian name meaning golden. Every treasure-seeking story features gold!"
+          },
+          {
+            "devanagari": "विनयशीला",
+            "roman": "vinayashiilaa",
+            "english": "humble/modest in character",
+            "type": "adjective",
+            "memory_hook": "vinaya(humility)+shiila(character) = humble character — a beautiful compound describing moral virtue."
+          },
+          {
+            "devanagari": "आरोग्य",
+            "roman": "aarogya",
+            "english": "health/freedom from disease",
+            "type": "noun",
+            "memory_hook": "a(without)+rogya(disease) = health. Aarogya is the Sanskrit word for wellness and health."
+          },
+          {
+            "devanagari": "स्वर्णपात्रम्",
+            "roman": "svarNapaatram",
+            "english": "golden vessel/bowl",
+            "type": "noun",
+            "memory_hook": "svarNa(gold)+paatram(vessel) — the reward for the good daughter's kindness."
+          },
+          {
+            "devanagari": "लोभ",
+            "roman": "lobha",
+            "english": "greed",
+            "type": "noun",
+            "memory_hook": "lobhi = greedy in Hindi/Sanskrit — lobha is the noun form. The opposite of the humble daughter's virtue."
+          },
+          {
+            "devanagari": "धनिकः",
+            "roman": "dhanikah",
+            "english": "wealthy person",
+            "type": "noun",
+            "memory_hook": "dhana(wealth)+ika(possessor) = one who possesses wealth — but wealth doesn't buy good character."
+          },
+          {
+            "devanagari": "क्रोध",
+            "roman": "krodha",
+            "english": "anger",
+            "type": "noun",
+            "memory_hook": "krodha = anger — 'krodhi' = angry person. The rich daughter's anger leads to her downfall."
+          },
+          {
+            "devanagari": "प्रतिफल",
+            "roman": "pratiphala",
+            "english": "reward/consequence",
+            "type": "noun",
+            "memory_hook": "prati(back/against)+phala(fruit/result) = what comes back to you — this is karma's Sanskrit name!"
+          },
+          {
+            "devanagari": "अदात्",
+            "roman": "adaat",
+            "english": "gave (past tense of daa)",
+            "type": "verb-past",
+            "memory_hook": "a(past)+daat(gave) — highly irregular but extremely common in stories. The crow 'adaat' (gave) gifts to the good daughter."
+          },
+          {
+            "devanagari": "अगृहीत",
+            "roman": "agrihiita",
+            "english": "took (past tense of grih)",
+            "type": "verb-past",
+            "memory_hook": "a(past)+grihiit(took) — griha(house) is related: grih = to seize/take. The crow 'agrihiita' (took) back the gifts."
+          },
+          {
+            "devanagari": "उड्डीयत",
+            "roman": "uDDiiyata",
+            "english": "flew away (past of ut+Dii)",
+            "type": "verb-past",
+            "memory_hook": "uD(up)+Dii(fly) = fly upward — like 'Udaan' = flight in Hindi. The magical crow 'uDDiiyata' (flew away)."
+          },
+          {
+            "devanagari": "प्रकाशित",
+            "roman": "prakaashita",
+            "english": "illuminated/revealed",
+            "type": "adjective",
+            "memory_hook": "pra(intensely)+kaasha(shine) = shining brightly, revealed — 'prakash' = light in all Indian languages."
+          }
+        ],
+        "key_sentences": [
+          {
+            "devanagari": "एका दरिद्रा विधवा तस्याः दुहितरा सह अवसत्",
+            "roman": "ekaa daridraa vidhaavaa tasyaah duhitaraa saha avsat",
+            "english": "A poor widow lived with her daughter (past, instrumental of accompaniment).",
+            "grammar_note": "ekaa(one/a-nominative-feminine), daridraa(poor-adj), vidhaavaa(widow-nom-subject), tasyaah(her-genitive), duhitaraa(daughter-nom), saha(with-postposition), avsat(lived-past tense). Note the word order: the verb comes at the END of the sentence, which is the key to reading Sanskrit stories."
+          },
+          {
+            "devanagari": "बालिका काकम् अपश्यत् — सः काकः स्वर्णमयः आसीत्",
+            "roman": "baalikaa kaakam apashyat — saH kaakah svarNamayaH aasit",
+            "english": "The girl saw the crow — that crow was made of gold.",
+            "grammar_note": "baalikaa(girl-nom-subject), kaakam(crow-acc-object), apashyat(saw-past). Then: saH(he-demonstrative pronoun referring to crow), kaakah(crow-nom), svarNamayaH(made-of-gold compound adjective), aasit(was-past imperfect). The dash marks the revelation — a classic storytelling technique."
+          },
+          {
+            "devanagari": "काकः प्रसन्नः सन् तस्यै स्वर्णपात्राणि अदात्",
+            "roman": "kaakah prasannaH san tasyai svarNapaatiraaNi adaat",
+            "english": "The crow, being pleased, gave golden vessels to her (dative!).",
+            "grammar_note": "kaakah(crow-nom-subject), prasannaH(pleased-adj), san(being-participle), tasyai(to her-dative case! Note: -ai ending shows 'to/for'), svarNapaatraaNi(golden vessels-acc-plural), adaat(gave-past). The dative 'tasyai' is crucial — it shows who receives the gift."
+          },
+          {
+            "devanagari": "लोभिनी बालिका तं काकम् अधिक्षिपत्, काकः उड्डीयत",
+            "roman": "lobhinii baalikaa tam kaakam adhikshipat, kaakah uDDiiyata",
+            "english": "The greedy girl insulted the crow; the crow flew away.",
+            "grammar_note": "lobhinii(greedy-adj-fem), baalikaa(girl-nom), tam(that-acc pronoun), kaakam(crow-acc), adhikshipat(insulted/threw words at-past). Then: kaakah(crow-nom), uDDiiyata(flew away-past). This sentence shows the consequence: bad treatment gets bad results."
+          }
+        ],
+        "common_mistakes": [
+          "Confusing past tense adaat (gave) with present dadaati — they're totally different forms. Remember: a- prefix indicates past, and these are irregular.",
+          "Not recognizing dative case (tasyai = to/for her) — the -ai ending tells you it's dative, showing indirect objects like 'gave TO her.'",
+          "Missing the irony and karma structure of the story — the good daughter is rewarded, the greedy one is punished. Sanskrit stories teach moral lessons through consequences."
+        ],
+        "questions": [
+          {
+            "q_id": "s4_m2_q1",
+            "type": "mcq",
+            "question": "What does the compound 'svarNakaakah' mean?",
+            "options": [
+              "A) A crow that eats gold",
+              "B) A golden crow (made of gold)",
+              "C) A crow that guards gold",
+              "D) A crow as shiny as gold"
+            ],
+            "answer": "B",
+            "explanation": "svarNa(gold) + kaakah(crow) = a crow made of gold. The compound describes the crow's material nature — it's a magical, golden being, not just a regular black crow.",
+            "hint": "Break the compound into two parts: svarNa = gold, kaakah = crow. What do you get when you combine them?"
+          },
+          {
+            "q_id": "s4_m2_q2",
+            "type": "mcq",
+            "question": "Why does the poor daughter get rewarded in this story?",
+            "options": [
+              "A) Because she was poor and needed help",
+              "B) Because she was humble, kind, and treated the crow with respect",
+              "C) Because she found the crow first",
+              "D) Because she asked the crow for gold"
+            ],
+            "answer": "B",
+            "explanation": "The story explicitly describes the poor daughter as 'vinayashiilaa' (humble/modest in character). She helps the crow, is virtuous, and her good treatment is rewarded with golden vessels. The rich, greedy daughter is punished for trying to cheat.",
+            "hint": "The chapter context mentions 'attitude determines outcome' — what was the poor daughter's attitude toward the crow?"
+          },
+          {
+            "q_id": "s4_m2_q3",
+            "type": "mcq",
+            "question": "In the sentence 'tasyai svarNapatra-aNi adaat,' what case is 'tasyai' and what does it show?",
+            "options": [
+              "A) Nominative — she is the subject giving the gifts",
+              "B) Accusative — she receives the gifts directly",
+              "C) Dative (4th case) — gifts are given TO/FOR her",
+              "D) Genitive — the gifts belong to her originally"
+            ],
+            "answer": "C",
+            "explanation": "The -ai ending on 'tasyai' indicates the dative case, the 4th case. It shows the indirect object — the person to whom something is given. 'The crow gave golden vessels TO her' — the dative marks the recipient of the action.",
+            "hint": "Which case answers the question 'to whom?' or 'for whom?' — in the sentence, who receives the gifts?"
+          },
+          {
+            "q_id": "s4_m2_q4",
+            "type": "mcq",
+            "question": "Which past tense verb means 'gave' in the story?",
+            "options": [
+              "A) dadaati (present tense, 'gives')",
+              "B) adaat (simple past, 'gave')",
+              "C) dasyati (future, 'will give')",
+              "D) deenam (past participle, 'given')"
+            ],
+            "answer": "B",
+            "explanation": "adaat is the simple past tense of 'daa' (to give). The 'a-' prefix marks it as past tense, and it's an irregular form. This is one of the most common past tense verbs in Sanskrit stories.",
+            "hint": "In story Sanskrit, look for the a- prefix on verbs — it almost always marks the past tense. Which option has that prefix?"
+          },
+          {
+            "q_id": "s4_m2_q5",
+            "type": "mcq",
+            "question": "What is the moral lesson of the Svarnakakah story?",
+            "options": [
+              "A) Always look for magical crows in the forest",
+              "B) Wealth is more important than character",
+              "C) Humility and kindness are rewarded; greed and rudeness bring consequences",
+              "D) Only poor people deserve help"
+            ],
+            "answer": "C",
+            "explanation": "The story shows clear cause and effect based on character. The humble daughter's virtue brings rewards; the rich, greedy daughter's arrogance brings punishment. This embodies the Sanskrit concept of 'karma' — your actions and character determine your fate.",
+            "hint": "How are the two daughters different in their character and attitude? What do they each receive as a result?"
+          }
+        ]
+      },
+      {
+        "module_id": "s4_m3",
+        "module_name": "Suktimauktikam",
+        "devanagari_title": "सूक्तिमौक्तिकम्",
+        "grammar_topic": "Genitive Case (6th Case) Showing Possession and Relationship",
+        "grammar_explanation": "The genitive case is the 'of' case — it shows possession and relationship. 'The knowledge of the teacher' = 'Vidyaa guroh' where 'guroh' is genitive meaning 'of the teacher.' Masculine genitive singular ends in -asya (guru→guroh? Actually: guru/guruh→guror in genitive). Wait, let me correct: for guru-h, genitive is guror. For vrksh (tree), genitive is vrkshasya. For masculine -ah nouns, genitive is -asya. These genitive endings appear everywhere in subhashitas (wisdom verses) because they express deep relationships: the tree's fruit, the scholar's knowledge, the brave person's courage. Recognizing the genitive -asya, -aah (feminine plural), -asya (neuter) unlocks the possessive relationships that give subhashitas their meaning and philosophy.",
+        "script_tip": "Subhashitas end with a double vertical line (।।) called a double danda, marking the end of the verse. A single danda (।) marks the end of the first half. Using these punctuation markers helps you break a long verse into two manageable halves — tackle the first half to understand the initial idea, then the second half completes the thought. This visual structure reduces cognitive load for someone with dyslexia.",
+        "chapter_context": "'Pearls of Good Speech' — Chapter 5 of Class 9 Shemushi contains 9 subhashitas from various ancient Sanskrit works including Niti Shastra (treatises on ethics), Panchatantra (animal fables), and Chanakya's Arthashastra (political wisdom). These are the most memorized Sanskrit verses in school curriculum — compact, rhythmic, and profoundly meaningful. Each one packs a complete life lesson into 1-2 lines.",
+        "vocabulary": [
+          {
+            "devanagari": "परोपकार",
+            "roman": "paropakaar",
+            "english": "helping others (para=other+upakaar=help)",
+            "type": "compound-noun",
+            "memory_hook": "'para' = beyond self, 'upakaar' = service — beyond-self-service = altruism. The philosophy of living for others."
+          },
+          {
+            "devanagari": "वृक्षः",
+            "roman": "vrkshah",
+            "english": "tree",
+            "type": "noun",
+            "memory_hook": "vrksha = 'vrik-sha' — trees 'vrik' protect with their shade and shelter from sun."
+          },
+          {
+            "devanagari": "फलन्ति",
+            "roman": "phalanti",
+            "english": "bear fruit (plural present)",
+            "type": "verb",
+            "memory_hook": "phala=fruit, phalanti = they bear fruit. The trees give their fruit to others, not keeping it for themselves."
+          },
+          {
+            "devanagari": "विद्वान्",
+            "roman": "vidvaan",
+            "english": "learned person/scholar",
+            "type": "noun",
+            "memory_hook": "vid=know (as in video=see/know), vidvaan = one who knows = scholar. Knowledge is power."
+          },
+          {
+            "devanagari": "पूज्यते",
+            "roman": "puujyate",
+            "english": "is honored/worshipped (passive)",
+            "type": "verb-passive",
+            "memory_hook": "puja+yate = is puja-ed = is worshipped/honored — puja you know! A scholar is naturally respected."
+          },
+          {
+            "devanagari": "सर्वत्र",
+            "roman": "sarvatra",
+            "english": "everywhere",
+            "type": "adverb",
+            "memory_hook": "sarva(all)+tra(place suffix) = in all places = everywhere. True respect goes everywhere the scholar goes."
+          },
+          {
+            "devanagari": "धर्म",
+            "roman": "dharma",
+            "english": "righteousness/duty/law",
+            "type": "noun",
+            "memory_hook": "dharma — you know this fundamental Sanskrit concept! The foundation of right living and cosmic order."
+          },
+          {
+            "devanagari": "साहस",
+            "roman": "saahas",
+            "english": "courage/boldness",
+            "type": "noun",
+            "memory_hook": "saahasi = courageous person in Hindi — same root. Saahas = the courage to face challenges."
+          },
+          {
+            "devanagari": "उत्थानम्",
+            "roman": "utthanam",
+            "english": "rising up/elevation",
+            "type": "noun",
+            "memory_hook": "ut(up)+thaa(stand) = standing up — like Swami Vivekananda's famous call 'Uttishtha!' (Rise up!)"
+          },
+          {
+            "devanagari": "शौर्य",
+            "roman": "shaurya",
+            "english": "bravery/heroism",
+            "type": "noun",
+            "memory_hook": "shura=hero, shaurya=heroism — Arjun Shourya = the heroic Arjuna facing his enemies."
+          },
+          {
+            "devanagari": "क्रिया",
+            "roman": "kriyaa",
+            "english": "action/doing",
+            "type": "noun",
+            "memory_hook": "kriyaa = verb in Sanskrit grammar too! 'Action' word = verb. Action is the foundation of change."
+          },
+          {
+            "devanagari": "मङ्गलम्",
+            "roman": "mangalam",
+            "english": "auspiciousness/good omen",
+            "type": "noun",
+            "memory_hook": "Mangal = Mars (auspicious red planet), also means good fortune in Hindi. Mangalam = blessing and good luck."
+          },
+          {
+            "devanagari": "आत्मा",
+            "roman": "aatmaa",
+            "english": "soul/self",
+            "type": "noun",
+            "memory_hook": "atma = soul — you know this from 'Paramatma' = Supreme Soul. The eternal, true self."
+          },
+          {
+            "devanagari": "निश्चय",
+            "roman": "nishchaya",
+            "english": "determination/certainty",
+            "type": "noun",
+            "memory_hook": "nishchit = certain in Hindi — same root. Ni+chaya = firmly resolved. Determination is power."
+          },
+          {
+            "devanagari": "कार्यम्",
+            "roman": "kaaryam",
+            "english": "task/work/that which must be done",
+            "type": "noun",
+            "memory_hook": "'kaarya' appears in compound 'kaaryaalaya' = office (work-place). Kaaryam = our duty/work."
+          }
+        ],
+        "key_sentences": [
+          {
+            "devanagari": "परोपकाराय फलन्ति वृक्षाः",
+            "roman": "paropakaaraaya phalanti vrkshaah",
+            "english": "Trees bear fruit for (the benefit of) others.",
+            "grammar_note": "paropakaaraaya(for helping others-dative, 4th case showing purpose), phalanti(bear fruit-3rd plural present), vrkshaah(trees-nom-plural SUBJECT). The dative '-aaya' shows that the fruit exists FOR others' benefit, not the tree's own consumption."
+          },
+          {
+            "devanagari": "विद्वान् सर्वत्र पूज्यते",
+            "roman": "vidvaan sarvatra puujyate",
+            "english": "A learned person is honored everywhere.",
+            "grammar_note": "vidvaan(scholar-nom-SUBJECT), sarvatra(everywhere-adverb), puujyate(is honored-passive present — note: passive voice ends in -te not -ti for 3rd person). This subhashita teaches that knowledge brings universal respect."
+          },
+          {
+            "devanagari": "उद्यमेन हि सिध्यन्ति कार्याणि",
+            "roman": "udyamena hi sidhyanti kaaryaaNi",
+            "english": "Tasks are accomplished through effort (you saw this in Stage 2! Now with full context).",
+            "grammar_note": "udyamena(through effort-instrumental case, showing the means), hi(indeed-emphatic particle), sidhyanti(are accomplished-passive 3rd plural present), kaaryaaNi(tasks-neuter nominative plural SUBJECT of passive). Instrumental case '-ena' is the 'by means of' case."
+          },
+          {
+            "devanagari": "अयं निजः परो वेति गणना लघुचेतसाम् / उदारचरितानां तु वसुधैव कुटुम्बकम्",
+            "roman": "ayam nijah paro veti gaNanaa laghuchetasaam / udaaracharitaanaam tu vasudhaiva kuTumbakam",
+            "english": "'This is mine, that's others' — such thinking belongs to small minds. For the noble-hearted, the whole earth is one family.",
+            "grammar_note": "ayam(this-dem), nijah(one's own), parah(other/stranger), veti(thinks thus — va+iti, iti=thus), gaNanaa(reckoning-nom), laghuchetasaam(of small-minded ones-genitive plural! -aam ending). Then: udaaracharitaanaam(of noble ones-gen-pl), tu(but), vasudha+eva=vasudhaiva(earth+indeed — sandhi at work!), kuTumbakam(family-nom). This verse teaches universal kinship."
+          }
+        ],
+        "common_mistakes": [
+          "Not recognizing passive verb forms (-te ending vs -ti) — passive voice is common in subhashitas because it emphasizes the action over the actor.",
+          "Confusing genitive plural endings (-anam) with other endings — the -anam suffix specifically means 'of many,' as in 'of the scholars.'",
+          "Reading compound words like paropakaar as two separate words instead of as a unified concept — compounds must be grasped as whole units to understand the subhashita's philosophy."
+        ],
+        "questions": [
+          {
+            "q_id": "s4_m3_q1",
+            "type": "mcq",
+            "question": "What does the compound 'paropakaar' mean?",
+            "options": [
+              "A) Help from others (para=from, upakaar=help)",
+              "B) Helping others / service beyond oneself (para=other/beyond, upakaar=service)",
+              "C) A type of tree that helps people",
+              "D) The opposite of selfishness"
+            ],
+            "answer": "B",
+            "explanation": "Breaking it down: para(other/beyond self) + upakaar(service/help) = service beyond oneself = helping others without expecting return. This is the philosophy of altruism and social service in Sanskrit thinking.",
+            "hint": "What two concepts combine in this compound? 'para' means 'beyond self' and 'upakaar' means 'service.'"
+          },
+          {
+            "q_id": "s4_m3_q2",
+            "type": "mcq",
+            "question": "In the subhashita 'Udyamena hi sidhyanti kaaryaaNi,' what case is 'udyamena' and what does it show?",
+            "options": [
+              "A) Nominative — effort is the subject",
+              "B) Accusative — effort is the object",
+              "C) Instrumental (3rd case) — 'by means of effort'",
+              "D) Dative — 'for the sake of effort'"
+            ],
+            "answer": "C",
+            "explanation": "The -ena ending marks the instrumental case (3rd case), which shows 'by means of' or 'through.' 'Udyamena' = 'through effort' or 'by means of effort.' The subhashita teaches that effort is the MEANS by which tasks are accomplished.",
+            "hint": "Which case shows the 'tool' or 'means' by which something is done? Think: 'I write WITH a pen' — 'with' is instrumental."
+          },
+          {
+            "q_id": "s4_m3_q3",
+            "type": "mcq",
+            "question": "What does the subhashita 'Vidvaan sarvatra puujyate' mean?",
+            "options": [
+              "A) Learned people should travel everywhere",
+              "B) A scholar is honored/respected everywhere (regardless of location)",
+              "C) Knowledge spreads to all places",
+              "D) Everywhere, people become scholars"
+            ],
+            "answer": "B",
+            "explanation": "vidvaan(scholar-subject) sarvatra(everywhere-adverb) puujyate(is honored-passive). The verse teaches that true learning brings universal respect — a scholar is respected not just at home but everywhere they go.",
+            "hint": "The word 'sarvatra' means 'everywhere.' Who is being honored in all these places?"
+          },
+          {
+            "q_id": "s4_m3_q4",
+            "type": "mcq",
+            "question": "What sandhi (word fusion) occurs in 'vasudhaiva' in the great subhashita?",
+            "options": [
+              "A) vasudha(earth) + eva(indeed) = vasudhaiva",
+              "B) vasu(wealth) + dhaa(giving) + eva = vasudhaiva",
+              "C) vas(live) + udha(ocean) + eva = vasudhaiva",
+              "D) No sandhi — it's just one word"
+            ],
+            "answer": "A",
+            "explanation": "vasudha(earth) + eva(indeed/also — a particle) = vasudhaiva. When 'a' at the end of vasudha meets 'e' at the start of eva, they merge into 'ai' sound, creating vasudhaiva. This fusion is a classic sandhi rule you'll see throughout Sanskrit texts.",
+            "hint": "Sandhi occurs where two words meet. 'Earth' = vasudha, 'indeed' = eva. What happens when the vowel at the end of one word meets the vowel at the start of the next?"
+          },
+          {
+            "q_id": "s4_m3_q5",
+            "type": "mcq",
+            "question": "Which subhashita promotes the idea of the entire world as one family (global kinship)?",
+            "options": [
+              "A) Paropakaaraay phalanti vrkshaah",
+              "B) Udyamena hi sidhyanti kaaryaaNi",
+              "C) Ayam nijah paro veti... / Udaaracharitaanaam tu vasudhaiva kuTumbakam",
+              "D) Vidvaan sarvatra puujyate"
+            ],
+            "answer": "C",
+            "explanation": "The verse 'Vasudhaiva kuTumbakam' literally means 'The earth itself is one family.' It teaches that noble-hearted people transcend narrow divisions of 'mine' and 'yours' and see all humanity as one family. This is the ultimate message of universal kinship in Sanskrit philosophy.",
+            "hint": "Which option contains the words 'vasudha' (earth) and 'kuTumbakam' (family)? That's the verse about global family."
+          }
+        ]
+      },
+      {
+        "module_id": "s4_m4",
+        "module_name": "Priyadarshini",
+        "devanagari_title": "प्रियदर्शिनी",
+        "grammar_topic": "Relative-Correlative Constructions (yah...sah) in Biography",
+        "grammar_explanation": "Biographical Sanskrit uses relative-correlative constructions constantly. Think of it like this: 'The one who [does something], he/she [experiences result]' = 'Yah...sah' pattern. Example: 'Yah parishramam karoti, saH saphalaH bhavati' = 'Whoever works hard, he becomes successful.' The 'ya-' word (yah, yaa, yat) introduces a relative clause describing a person or thing. The 's-' word (sah, saa, tat) comes later and points back to that same person/thing with the continuation. This structure ties cause and effect together beautifully in biography. Also, biographical narratives use heavy genitive case: 'bhaarat-deshsya prathamaa naarii pradhan-mantrii' = India-of first woman PM = 'the first woman PM of India.'",
+        "script_tip": "In Sanskrit biographical text, look for 'yah/yaa/yat...sah/saa/tat' pairs — the first word introduces a relative clause, the second completes it. When you see a 'ya-' word, mentally search for its 's-' partner later in the sentence. They always come in matched pairs, like parentheses: ya(opening) ... sa(closing). This structure reduces ambiguity and makes biographical narratives easier to parse.",
+        "chapter_context": "A Sanskrit prose passage about Indira Gandhi — her childhood in Allahabad, education in India and England, entry into politics, and becoming India's first woman Prime Minister. This chapter proves Sanskrit isn't just ancient — it can describe modern life too! Great for engagement because the subject is contemporary history and shows Sanskrit's flexibility as a living language capable of expressing new concepts and modern contexts.",
+        "vocabulary": [
+          {
+            "devanagari": "प्रधानमन्त्री",
+            "roman": "pradhanamantrii",
+            "english": "Prime Minister",
+            "type": "noun",
+            "memory_hook": "pradhana(chief/main)+mantri(minister) = chief minister — you know 'mantri' from chess/politics contexts."
+          },
+          {
+            "devanagari": "स्वातन्त्र्य",
+            "roman": "svaatantrya",
+            "english": "independence/freedom",
+            "type": "noun",
+            "memory_hook": "sva(self)+tantra(system/rule) = self-rule = independence — Swatantra Party in Indian politics!"
+          },
+          {
+            "devanagari": "राजनीति",
+            "roman": "raajanniiti",
+            "english": "politics",
+            "type": "noun",
+            "memory_hook": "raajan(king/ruler)+niiti(policy/way) = way of the ruler = politics. The art of governance."
+          },
+          {
+            "devanagari": "शिक्षा",
+            "roman": "shikshaa",
+            "english": "education",
+            "type": "noun",
+            "memory_hook": "shiksha = education — 'siksha' means to teach in Sanskrit, same root as 'shishya'(student). Knowledge is power."
+          },
+          {
+            "devanagari": "नेत्री",
+            "roman": "netrii",
+            "english": "female leader",
+            "type": "noun",
+            "memory_hook": "neta=leader(masculine), netri=leader(feminine) — like 'actor/actress.' A leader who guides others."
+          },
+          {
+            "devanagari": "विदेशीय",
+            "roman": "videshiiya",
+            "english": "foreign",
+            "type": "adjective",
+            "memory_hook": "vi(separate)+desh(country) = videsh = foreign country, videshi = foreigner. Indicating a different land."
+          },
+          {
+            "devanagari": "विद्यार्थी",
+            "roman": "vidyaarthii",
+            "english": "student",
+            "type": "noun",
+            "memory_hook": "vidyaa(knowledge)+arthi(seeker) = seeker of knowledge = student — a beautiful compound expressing the student's purpose!"
+          },
+          {
+            "devanagari": "लोकसेवा",
+            "roman": "lokasevaa",
+            "english": "public service",
+            "type": "noun",
+            "memory_hook": "loka(people/world)+sevaa(service) = people's service — 'Lok' as in Lok Sabha (House of the People) in parliament."
+          },
+          {
+            "devanagari": "प्रजा",
+            "roman": "prajaa",
+            "english": "citizens/people",
+            "type": "noun",
+            "memory_hook": "pra(forth)+jaa(born) = those born into the realm = citizens. Prajaatantra = democracy = rule of the people!"
+          },
+          {
+            "devanagari": "देश",
+            "roman": "deshah",
+            "english": "country",
+            "type": "noun",
+            "memory_hook": "desh = country — you already know this word from 'videsh'(foreign) and 'swadesh'(one's own country)."
+          },
+          {
+            "devanagari": "राष्ट्रपति",
+            "roman": "raashtrapati",
+            "english": "President (of a country)",
+            "type": "noun",
+            "memory_hook": "raashtra(nation)+pati(master/lord) = lord of the nation = President — Rashtrapati Bhavan is the President's residence!"
+          },
+          {
+            "devanagari": "परिवार",
+            "roman": "parivaar",
+            "english": "family",
+            "type": "noun",
+            "memory_hook": "pari(around)+vaar(protection/surrounding) = those around you = family — 'parivaar' is the same word in modern Hindi/Urdu."
+          },
+          {
+            "devanagari": "आन्दोलन",
+            "roman": "aandolana",
+            "english": "movement/agitation",
+            "type": "noun",
+            "memory_hook": "aandolan = movement — you know this from 'Dandi March aandolan' and 'non-cooperation movement' in history."
+          },
+          {
+            "devanagari": "चरित्रम्",
+            "roman": "charitram",
+            "english": "character/biography",
+            "type": "noun",
+            "memory_hook": "charitra = character — 'Charitraheen' = characterless in Hindi. Also means 'life story' in biographical contexts."
+          },
+          {
+            "devanagari": "प्रथम",
+            "roman": "prathama",
+            "english": "first",
+            "type": "adjective",
+            "memory_hook": "prathama = first — 'Pratham' is a common Indian name meaning first/best. Indicating priority and historical significance."
+          }
+        ],
+        "key_sentences": [
+          {
+            "devanagari": "याः भारतस्य प्रथमा महिला प्रधानमन्त्री अभवत्, ताः इन्दिरा गान्धी आसन्",
+            "roman": "yaah bhaartasya prathamaa mahilaa pradhanamantrii abhavat, taah indiraa gaandhii aasan",
+            "english": "She who became India's first female Prime Minister — she was Indira Gandhi.",
+            "grammar_note": "yaah(she who — relative pronoun feminine nominative), bhaartasya(of India-genitive), prathamaa(first-adjective feminine), mahilaa(woman-nominative), pradhanamantrii(PM-nominative), abhavat(became-past tense). Then: taah...aasan(she was — the correlative matching yaah). This is a yah...sah relative-correlative structure showing who Indira Gandhi was."
+          },
+          {
+            "devanagari": "इन्दिरा देवी नेहरोः दुहितरि आसीत्",
+            "roman": "indiraa devii nehroH duhitari aasit",
+            "english": "Indira Devi was in the daughter-of-Nehru position (was Nehru's daughter).",
+            "grammar_note": "indiraa(Indira-nominative subject), devii(goddess/divine-epithet, honorific), nehroH(of Nehru-genitive singular), duhitari(as daughter-locative case! The locative shows the role/position she held). This sentence uses the genitive to show family relationship and the locative to show her position in that relationship."
+          },
+          {
+            "devanagari": "सा स्वदेशस्य स्वातन्त्र्यसङ्ग्रामे सक्रिया आसीत्",
+            "roman": "saa svadeshsya svaatantryasangraame sakriyaa aasit",
+            "english": "She was active in her country's freedom struggle.",
+            "grammar_note": "saa(she-nominative subject), svadeshsya(of her own country-genitive), svaatantryasangraame(in the freedom struggle-locative case with compound noun), sakriyaa(active-adjective feminine nominative), aasit(was-past imperfect tense). The genitive 'svadeshsya' shows possession, the locative 'sangraame' shows location/field of action."
+          },
+          {
+            "devanagari": "प्रजानां सेवायै सा सर्वदा प्रस्तुतः आसीत्",
+            "roman": "prajaanaam sevaayai saa sarvadaa prastuutaH aasit",
+            "english": "She was always ready for the service of the people.",
+            "grammar_note": "prajaanaam(of the people-genitive plural! -aam ending shows 'of many'), sevaayai(for service-dative case showing purpose/goal), saa(she-nominative SUBJECT), sarvadaa(always-adverb), prastuutaH(ready-adjective), aasit(was-past). The genitive 'prajaanaam' shows whose service, the dative 'sevaayai' shows the purpose."
+          }
+        ],
+        "common_mistakes": [
+          "Not recognizing yah/sah relative-correlative pairs — they work together like opening/closing parentheses to relate ideas and show cause-effect.",
+          "Forgetting that biographical text mixes past tense and present tense — general truths about a person are in present, specific historical events are in past.",
+          "Confusing similar-looking pronouns saa(she) and sah(he) — the ending vowel matters! -aa indicates feminine, -ah indicates masculine."
+        ],
+        "questions": [
+          {
+            "q_id": "s4_m4_q1",
+            "type": "mcq",
+            "question": "What does 'pradhanamantrii' mean as a compound?",
+            "options": [
+              "A) Someone who advises the prime minister",
+              "B) Chief minister / Prime Minister (pradhana=chief + mantri=minister)",
+              "C) A wise counselor",
+              "D) The prime minister's assistant"
+            ],
+            "answer": "B",
+            "explanation": "Breaking down: pradhana(chief/main) + mantri(minister) = chief minister. This compound directly translates to 'Prime Minister' in modern political contexts, showing how Sanskrit can express contemporary roles.",
+            "hint": "What does 'pradhana' mean? What does 'mantri' mean? Combine them to get the full title."
+          },
+          {
+            "q_id": "s4_m4_q2",
+            "type": "mcq",
+            "question": "In the first sentence, 'bhaartasya' ends in -asya. What case is this and why is it used here?",
+            "options": [
+              "A) Nominative — India is the subject",
+              "B) Accusative — India is the object",
+              "C) Genitive (6th case) — 'of India' showing possession/relationship",
+              "D) Locative — 'in India'"
+            ],
+            "answer": "C",
+            "explanation": "The -asya ending marks the genitive case. 'Bhaartasya' = 'of India.' In the phrase 'India's first female PM,' we use the genitive to show that India 'possesses' or is associated with this achievement. The genitive creates the relationship.",
+            "hint": "Which case shows ownership, possession, or belonging? In 'First PM of India,' which case marks the country?"
+          },
+          {
+            "q_id": "s4_m4_q3",
+            "type": "mcq",
+            "question": "What do the words 'yaah' and 'taah' create together in the first sentence?",
+            "options": [
+              "A) A simple statement",
+              "B) A relative-correlative construction (yah...sah pattern) showing 'the one who...she was'",
+              "C) A list of ideas",
+              "D) A comparison between two people"
+            ],
+            "answer": "B",
+            "explanation": "'Yaah' (she who — relative pronoun) introduces a clause describing someone. 'Taah' (she/that one — correlative pronoun) points back to that same person and continues the thought. Together: 'She who [became India's first female PM], she was Indira Gandhi.' This yah...sah structure is essential to Sanskrit biography.",
+            "hint": "Yaah starts the relative clause, taah completes the thought about the same person. They're like opening and closing parentheses in meaning."
+          },
+          {
+            "q_id": "s4_m4_q4",
+            "type": "mcq",
+            "question": "In 'lokasevaa,' what does the compound mean using compound analysis?",
+            "options": [
+              "A) Service to people / public service (loka=people + sevaa=service)",
+              "B) A type of official service",
+              "C) Service with people",
+              "D) The service of helping oneself"
+            ],
+            "answer": "A",
+            "explanation": "loka(people/world) + sevaa(service) = public service or service to people. This beautiful compound captures the idea of dedicating oneself to the welfare of the community, which is how Indira Gandhi is described in the biographical passage.",
+            "hint": "Loka means 'people.' Sevaa means 'service.' What do you get when you combine them?"
+          },
+          {
+            "q_id": "s4_m4_q5",
+            "type": "mcq",
+            "question": "Which case would you use for 'of India' (Bharat) in the phrase 'First woman PM of India'?",
+            "options": [
+              "A) Nominative (Bharat)",
+              "B) Accusative (Bharat + am)",
+              "C) Genitive (Bharatasya or Bharatah) — 'of India'",
+              "D) Locative (Bharate) — 'in India'"
+            ],
+            "answer": "C",
+            "explanation": "The genitive case (-asya or -ah endings) shows possession and relationship. 'The first woman PM OF India' requires the genitive to show India's relationship to this achievement. The genitive is the 'of' case in Sanskrit.",
+            "hint": "Which case answers 'Whose PM? Of which country?' — that's the genitive showing possession and relationship."
+          }
+        ]
+      },
+      {
+        "module_id": "s4_m5",
+        "module_name": "Jatayoh Shauryam",
+        "devanagari_title": "जटायोः शौर्यम्",
+        "grammar_topic": "Comprehensive Review: All Cases, Sandhi, Compounds, Tenses (Stage 1-4 Synthesis)",
+        "grammar_explanation": "This is the summit of Sanskrit learning — this epic passage contains every structure you've learned. You'll see: nominative and accusative subjects and objects (Stage 1), dative indirect objects and genitive possession (Stage 2), instrumental means and locative location (Stage 3), vocative direct address and passive voice (Stage 4). Additionally, you'll encounter the DUAL number — not just singular (one wing) or plural (many wings), but EXACTLY TWO. The dual instrumental ends in -bhyaam: pakshaabhyaam = 'with two wings.' Sandhi (word fusion) appears constantly — adjacent vowels and consonants merge according to Sanskrit rules. Long compound words (brave-eagle = shoorapakshii) must be broken into parts to understand meaning. Past tense narrative verbs tie everything together, appearing at clause ends. This module brings it all together into a coherent, meaningful whole.",
+        "script_tip": "Epic Sanskrit looks daunting — long compound words, heavy sandhi, multiple grammatical features packed densely. Your strategy: (1) FIRST, look for the past tense verb ending (-at, -ata, -iita, -ata) — one verb per clause. (2) SECOND, find the nominative subject (usually near the verb). (3) THIRD, identify accusative objects. (4) FOURTH, tackle the long compounds in between — they're descriptive and translate last. This systematic approach reduces cognitive load and works perfectly for readers with dyslexia. Structure first, details second.",
+        "chapter_context": "The climactic battle scene from the Ramayana — the great eagle Jatayu sees Ravana flying with the kidnapped Sita and attacks him fearlessly despite being far older and weaker. Jatayu fights valiantly, breaks Ravana's chariot, injures his horses, but is finally fatally wounded. A magnificent Sanskrit passage about courage over odds, righteousness against evil, and sacrifice for others. This is the complete picture of Sanskrit's power to depict heroic virtue.",
+        "vocabulary": [
+          {
+            "devanagari": "जटायु",
+            "roman": "jaTaayu",
+            "english": "Jatayu, the eagle",
+            "type": "noun-proper",
+            "memory_hook": "jaTa(matted hair, like an ascetic)+u(one who has) = jaTaayu, the sage-like eagle with divine wisdom and power."
+          },
+          {
+            "devanagari": "रावण",
+            "roman": "raaVaN",
+            "english": "Ravana, the demon king",
+            "type": "noun-proper",
+            "memory_hook": "Ravana = the ten-headed demon king you know from Ramayana. The antagonist of the epic."
+          },
+          {
+            "devanagari": "गरुड",
+            "roman": "garuda",
+            "english": "eagle/bird of prey (Garuda = Vishnu's vehicle)",
+            "type": "noun",
+            "memory_hook": "Garuda = the divine eagle, also Air India's logo! The king of birds in Hindu mythology."
+          },
+          {
+            "devanagari": "शौर्य",
+            "roman": "shaurya",
+            "english": "bravery/heroism",
+            "type": "noun",
+            "memory_hook": "shura(hero)+shaurya(heroism) — appeared in earlier modules. The essence of the warrior's virtue."
+          },
+          {
+            "devanagari": "पक्ष",
+            "roman": "paksha",
+            "english": "wing (also: side/party in debate)",
+            "type": "noun",
+            "memory_hook": "paksha = wing, but also 'side' — like 'taking someone's side' is 'paksha lena' in Hindi. Literal and metaphorical meanings."
+          },
+          {
+            "devanagari": "बाहु",
+            "roman": "baahu",
+            "english": "arm",
+            "type": "noun",
+            "memory_hook": "baahu = arm — 'Bahubali' = one of strong/mighty arms (bahu+bali). Strength and power."
+          },
+          {
+            "devanagari": "खड्ग",
+            "roman": "khaDga",
+            "english": "sword",
+            "type": "noun",
+            "memory_hook": "khaDga = sword — 'khadga' appears in many warrior names. The symbol of martial prowess."
+          },
+          {
+            "devanagari": "रथ",
+            "roman": "ratha",
+            "english": "chariot",
+            "type": "noun",
+            "memory_hook": "ratha = chariot — 'Rath Yatra' = chariot festival, Jagannath's rath! The warrior's vehicle."
+          },
+          {
+            "devanagari": "वेग",
+            "roman": "vega",
+            "english": "speed/force/momentum",
+            "type": "noun",
+            "memory_hook": "vega = speed — as in velocity or force. The rapid, powerful movement of battle."
+          },
+          {
+            "devanagari": "निपतत्",
+            "roman": "nipatat",
+            "english": "falling down",
+            "type": "verb-present",
+            "memory_hook": "ni(down)+pat(fall) = falling down — you learned the 'ni' prefix! The movement of descent."
+          },
+          {
+            "devanagari": "वित्रस्त",
+            "roman": "vitrasta",
+            "english": "terrified",
+            "type": "adjective",
+            "memory_hook": "vi(intensely)+trasta(frightened) = specially terrified — vi intensifies the feeling of fear."
+          },
+          {
+            "devanagari": "सीता",
+            "roman": "siitaa",
+            "english": "Sita",
+            "type": "noun-proper",
+            "memory_hook": "Sita — you know her from the Golden Crow story mention. Rama's beloved wife, kidnapped by Ravana."
+          },
+          {
+            "devanagari": "त्रातुम्",
+            "roman": "traatum",
+            "english": "to save/rescue (infinitive)",
+            "type": "verb-infinitive",
+            "memory_hook": "traatum = to save — 'traan' = protection in Hindi. The purpose of heroic action."
+          },
+          {
+            "devanagari": "नख",
+            "roman": "nakha",
+            "english": "nail/claw",
+            "type": "noun",
+            "memory_hook": "nakha = nail/claw — 'nakha-shikhaa' = from nail-tip to hair-tip = entire body. Eagles' weapons."
+          },
+          {
+            "devanagari": "अहनत्",
+            "roman": "ahanat",
+            "english": "struck/hit (past tense of han)",
+            "type": "verb-past",
+            "memory_hook": "han = to strike — 'hanan' = killing. Hanuman = one who struck (his chin was struck by Indra)."
+          }
+        ],
+        "key_sentences": [
+          {
+            "devanagari": "जटायुः रावणं दृष्ट्वा सीतां च सशोकाम् अपश्यत्",
+            "roman": "jaTaayuH raaVaNam drshTvaa siitaam ca sashokaam apashyat",
+            "english": "Jatayu, having seen Ravana, saw Sita too — (she was) filled with sorrow.",
+            "grammar_note": "jaTaayuH(Jatayu-nominative subject), raaVaNam(Ravana-accusative object of seeing), drshTvaa(having seen-absolutive participle), siitaam(Sita-accusative), ca(and conjunction), sashokaam(sorrow-filled-accusative adjective agreeing with siitaam), apashyat(saw-past simple tense). Notice: SUBJECT at start, OBJECTS in middle, VERB at end — this is the epic word order."
+          },
+          {
+            "devanagari": "सः तूर्णं खगेन्द्रः रावणम् अभ्यधावत्",
+            "roman": "sah tuuRNam khagendraH raaVaNam abhyadhaavat",
+            "english": "That king of birds (Jatayu) quickly rushed toward Ravana.",
+            "grammar_note": "sah(he-demonstrative pronoun), tuuRNam(quickly-adverb of manner), khagendraH(king of birds-nominative — khaga+indra compound! kha=sky, ga=moving, indra=lord), raaVaNam(Ravana-accusative object), abhyadhaavat(rushed toward-past tense, abhi=toward+dhaav=run). The compound 'khagendrah' shows Jatayu's royal status among eagles."
+          },
+          {
+            "devanagari": "जटायुः पक्षाभ्याम् रावणस्य रथं चूर्णयामास",
+            "roman": "jaTaayuH pakSaabhyaam raaVaNasya ratham cuuRNayaamaasa",
+            "english": "Jatayu smashed Ravana's chariot with (his) two wings.",
+            "grammar_note": "jaTaayuH(Jatayu-nominative SUBJECT), pakSaabhyaam(with two wings-DUAL INSTRUMENTAL! -bhyaam ending means 'with exactly two.' This is the first time you see dual number in action!), raaVaNasya(of Ravana-genitive showing possession), ratham(chariot-accusative object of smashing), cuuRNayaamaasa(smashed to pieces-perfect tense, a-grade root). This sentence concentrates grammar structures: nominative subject, dual instrumental means, genitive possession, accusative object, and perfect past tense."
+          },
+          {
+            "devanagari": "स वृद्धः पक्षी अपि रावणेन सह वीरं युद्धम् अयुद्धत्",
+            "roman": "sa vrddhah paksshii api raaVaNena saha viram yuddham ayuddhat",
+            "english": "That old bird too fought a heroic battle with Ravana.",
+            "grammar_note": "sah(he-demonstrative), vrddhah(old-nominative adjective), pakshii(bird-nominative SUBJECT — see how it agrees with vrddhah?), api(even/too-emphatic particle), raaVaNena(with Ravana-instrumental case showing companion), saha(with-postposition), viram(heroic-accusative adjective), yuddham(battle-accusative OBJECT), ayuddhat(fought-past simple tense, a+yuddh). The text emphasizes he was OLD yet still FOUGHT — highlighting his courage despite weakness."
+          },
+          {
+            "devanagari": "जटायुः क्षताङ्गः भूत्वा भूमौ अपतत्",
+            "roman": "jaTaayuH kshataaangah bhuutvaa bhuumau apatat",
+            "english": "Jatayu, his body wounded, fell to the ground.",
+            "grammar_note": "jaTaayuH(Jatayu-nominative SUBJECT), kshataaangah(wounded-body-nominative compound adjective agreeing with Jatayu — kshat=wound, anga=body), bhuutvaa(having become-absolutive participle), bhuumau(on/to the ground-LOCATIVE case! -au ending), apatat(fell-past simple tense, a+pat). This final sentence uses: nominative subject, compound adjective, absolutive participle, locative location, and simple past tense."
+          }
+        ],
+        "common_mistakes": [
+          "Missing the dual instrumental -bhyaam ending — it's distinctive and crucial: pakshaabhyaam = 'with exactly two wings,' not just 'with wings.'",
+          "Treating compound 'khagendrah' as two separate words — it's one unified meaning: 'Lord of Birds' = Jatayu's honorary title.",
+          "Forgetting that epic Sanskrit uses perfect tense forms (cuuRNayaamaasa) in addition to simple past (apashyat) — both are past tense but have slightly different nuances."
+        ],
+        "questions": [
+          {
+            "q_id": "s4_m5_q1",
+            "type": "mcq",
+            "question": "In the first sentence, 'siitaam' ends in -aam. What case is this and what role does it play?",
+            "options": [
+              "A) Nominative — subject doing something",
+              "B) Accusative — object being seen",
+              "C) Instrumental — by means of Sita",
+              "D) Dative — for/to Sita"
+            ],
+            "answer": "B",
+            "explanation": "The -aam ending is the feminine accusative ending. Siitaa(nominative, the goddess) becomes siitaam(accusative) when she is the OBJECT of 'apashyat' (saw). The accusative marks who/what is being seen.",
+            "hint": "In 'Jatayu saw Sita,' what case is Sita — is she doing the seeing or being seen?"
+          },
+          {
+            "q_id": "s4_m5_q2",
+            "type": "mcq",
+            "question": "What does 'raaVaNasya' mean in the third sentence and what case is it?",
+            "options": [
+              "A) Ravana — nominative subject",
+              "B) Of Ravana — genitive showing possession",
+              "C) By Ravana — instrumental means",
+              "D) For Ravana — dative purpose"
+            ],
+            "answer": "B",
+            "explanation": "The -asya ending marks the GENITIVE case (6th case). RaaVaNasya ratham = 'Ravana's chariot' = 'the chariot of Ravana.' Genitive shows possession: it's Ravana's chariot that Jatayu smashes.",
+            "hint": "Which case shows 'belonging to' or 'of'? In 'Ravana's chariot,' what case marks the owner?"
+          },
+          {
+            "q_id": "s4_m5_q3",
+            "type": "mcq",
+            "question": "In the third sentence, 'pakSaabhyaam' means 'with two wings.' The -bhyaam ending indicates what?",
+            "options": [
+              "A) Plural instrumental — with many wings",
+              "B) Dual instrumental — with exactly two wings",
+              "C) Genitive plural — of many wings",
+              "D) Locative singular — in a wing"
+            ],
+            "answer": "B",
+            "explanation": "Sanskrit has THREE number forms: singular(one), dual(exactly two), plural(three or more). The -bhyaam ending is specifically the DUAL INSTRUMENTAL. Birds have exactly 2 wings, so -bhyaam is grammatically perfect. This is the first time you've seen the dual number used in a real example!",
+            "hint": "Sanskrit has a special grammatical form for exactly two of something. How many wings does a bird have?"
+          },
+          {
+            "q_id": "s4_m5_q4",
+            "type": "mcq",
+            "question": "The word 'khagendraH' in the second sentence is a compound. Break it into parts and translate.",
+            "options": [
+              "A) khaga(bird)+indra(lord) = Lord of Birds",
+              "B) kha(sky)+gendra(elephant) = Sky Elephant",
+              "C) khag(flying)+endra(hero) = Flying Hero",
+              "D) kha(space)+gendrah(gentle) = Gentle Space"
+            ],
+            "answer": "A",
+            "explanation": "khaga = one who moves through the sky (kha=sky+ga=going) = bird. Indra = lord/king. KhagendraH = Lord of Birds. This honorific title emphasizes Jatayu's status as the greatest among eagles — a king-like figure worthy of respect.",
+            "hint": "Indra appears as the second element in many Sanskrit compounds meaning 'lord/king of.' What is the first part? What goes through the sky?"
+          },
+          {
+            "q_id": "s4_m5_q5",
+            "type": "mcq",
+            "question": "What is the moral/significance of Jatayu's battle against Ravana?",
+            "options": [
+              "A) Strength and physical power always win in battle",
+              "B) Age and physical weakness don't prevent courage and right action",
+              "C) Only divine beings can fight demons",
+              "D) Flying is the best way to fight enemies"
+            ],
+            "answer": "B",
+            "explanation": "The text specifically describes Jatayu as 'vrddhah' (old) yet he fights fearlessly to protect Sita and defend righteousness. Despite being elderly and outmatched, he demonstrates that TRUE COURAGE comes from moral conviction, not physical strength. This is a lesson about dharma (righteousness) — the duty to act rightly regardless of odds.",
+            "hint": "The text specifically calls Jatayu 'vrddhah' (old). Why is that detail emphasized in the context of his brave battle?"
+          },
+          {
+            "q_id": "s4_m5_q6",
+            "type": "mcq",
+            "question": "In the fifth sentence, 'bhuumau' ends in -au. What case and what does it mean?",
+            "options": [
+              "A) Accusative — toward the ground (destination)",
+              "B) Locative — on/at the ground (location)",
+              "C) Dative — for the ground (purpose)",
+              "D) Genitive — of the ground (possession)"
+            ],
+            "answer": "B",
+            "explanation": "The -au ending (or -e for some noun types) is the LOCATIVE SINGULAR ending. Bhuumau = 'on the ground' or 'at the ground.' Jatayu FELL ONTO the ground — the locative shows the location/destination where he ends up. This case answers 'where?'",
+            "hint": "Which case answers the question 'where?' — think about where Jatayu fell after his wound."
+          },
+          {
+            "q_id": "s4_m5_q7",
+            "type": "mcq",
+            "question": "The word 'traatum' appears in the chapter context. Based on what you learned about infinitives, what does it mean?",
+            "options": [
+              "A) Having saved (past participle)",
+              "B) He saved (simple past tense)",
+              "C) To save / in order to save (infinitive)",
+              "D) The person who saves (noun agent)"
+            ],
+            "answer": "C",
+            "explanation": "The -tum ending creates an INFINITIVE in Sanskrit — the 'to do X' form. Traatum = 'to save' or 'to rescue.' You saw this same -tum pattern in Stage 3 (shiikshitum = to learn). In the chapter, Jatayu attacks Ravana 'traatum' (to save) Sita — the infinitive shows the PURPOSE of his heroic action.",
+            "hint": "You saw another infinitive in the Priyadarshini biography chapter ending in -tum. What was it, and what does the -tum suffix indicate?"
+          },
+          {
+            "q_id": "s4_m5_q8",
+            "type": "mcq",
+            "question": "Which of these sentences uses the MOST grammatical features you learned across all 4 stages?",
+            "options": [
+              "A) baalah gacchati (The boy goes) — basic subject + verb",
+              "B) jaTaayuH pakSaabhyaam raaVaNasya ratham cuuRNayaamaasa (Jatayu smashed Ravana's chariot with his two wings) — nominative subject + dual instrumental + genitive possession + accusative object + perfect tense",
+              "C) phalam madhuram asti (The fruit is sweet) — subject + adjective + copula",
+              "D) aham paThami (I study) — pronoun + verb"
+            ],
+            "answer": "B",
+            "explanation": "This sentence contains: nominative subject (jaTaayuH), dual instrumental (pakSaabhyaam — Stage 3 advancement!), genitive possession (raaVaNasya — Stage 2), accusative object (ratham — Stage 1), and perfect tense verb (cuuRNayaamaasa — Stage 4). It's a masterpiece of Sanskrit grammar — every concept you've learned appears in one sentence, woven together naturally and meaningfully.",
+            "hint": "Count how many different grammatical features (cases, number forms, tenses) appear in each option. Which one uses all four stages?"
+          }
+        ]
+      }
+    ]
+  }
+}

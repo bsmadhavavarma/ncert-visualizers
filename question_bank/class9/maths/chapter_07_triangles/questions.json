@@ -1,0 +1,799 @@
+{
+  "chapter_number": 7,
+  "chapter_name": "Triangles",
+  "total_questions": 30,
+  "questions": [
+    {
+      "question_id": "ch07_L1_q01",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "Define congruent triangles. Write the notation for triangle ABC congruent to triangle PQR.",
+      "answer": "Congruent triangles are triangles that have the same shape and size. Their corresponding sides are equal and corresponding angles are equal. Notation: △ABC ≅ △PQR.",
+      "step_by_step_solution": [
+        "Step 1: Understand that congruence means exact match in shape and size.",
+        "Step 2: Both sides and angles must correspond exactly.",
+        "Step 3: Use the ≅ symbol for congruence.",
+        "Step 4: List vertices in the order of correspondence: A ↔ P, B ↔ Q, C ↔ R."
+      ],
+      "concept_tested": "Congruent triangles definition and notation",
+      "ncert_exercise_alignment": "Exercise 7.1, Q1",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "Triangles with the same area",
+          "reason": "Equal area does not imply congruence; triangles can have equal area but different shapes."
+        },
+        {
+          "wrong_answer": "△ABC ≅ △QRP (random vertex order)",
+          "reason": "Vertex order matters; it shows correspondence. ABC ≅ PQR means A↔P, B↔Q, C↔R."
+        }
+      ]
+    },
+    {
+      "question_id": "ch07_L1_q02",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "What does CPCT stand for? Explain its meaning.",
+      "answer": "CPCT stands for Corresponding Parts of Congruent Triangles. It means that if two triangles are congruent, then all their corresponding sides and angles are equal.",
+      "step_by_step_solution": [
+        "Step 1: Recall the abbreviation CPCT.",
+        "Step 2: It represents a fundamental property of congruent triangles.",
+        "Step 3: Once congruence is established, CPCT allows us to conclude equality of parts.",
+        "Step 4: This is useful in proofs to establish side or angle equalities."
+      ],
+      "concept_tested": "CPCT principle",
+      "ncert_exercise_alignment": "Exercise 7.1, Q2",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "Corresponding Parts of Constructed Triangles",
+          "reason": "The C stands for Congruent, not Constructed."
+        },
+        {
+          "wrong_answer": "A rule for finding congruence, not a consequence",
+          "reason": "CPCT is a consequence of congruence, used after congruence is proven."
+        }
+      ]
+    },
+    {
+      "question_id": "ch07_L1_q03",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "State the SAS congruence rule.",
+      "answer": "If two sides and the included angle of one triangle are equal to the corresponding two sides and included angle of another triangle, then the triangles are congruent.",
+      "step_by_step_solution": [
+        "Step 1: Recall SAS stands for Side-Angle-Side.",
+        "Step 2: Identify the two sides and the angle between them.",
+        "Step 3: The angle must be between (included by) the two sides.",
+        "Step 4: If these three elements match, congruence follows."
+      ],
+      "concept_tested": "SAS congruence criterion",
+      "ncert_exercise_alignment": "Exercise 7.1, Q3",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "Two sides and any angle are equal",
+          "reason": "The angle must be the included angle (between the two sides), not any angle."
+        },
+        {
+          "wrong_answer": "Two sides and the opposite angle",
+          "reason": "This is SSA, which is NOT a valid congruence rule."
+        }
+      ]
+    },
+    {
+      "question_id": "ch07_L1_q04",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "State the ASA congruence rule.",
+      "answer": "If two angles and the included side of one triangle are equal to the corresponding two angles and included side of another triangle, then the triangles are congruent.",
+      "step_by_step_solution": [
+        "Step 1: ASA stands for Angle-Side-Angle.",
+        "Step 2: Identify two angles and the side between them.",
+        "Step 3: The side must be included (between the two angles).",
+        "Step 4: This configuration guarantees congruence."
+      ],
+      "concept_tested": "ASA congruence criterion",
+      "ncert_exercise_alignment": "Exercise 7.1, Q4",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "Two angles and any side",
+          "reason": "The side must be the included side (between the angles)."
+        },
+        {
+          "wrong_answer": "Two angles and the opposite side",
+          "reason": "This is AAS, not ASA."
+        }
+      ]
+    },
+    {
+      "question_id": "ch07_L1_q05",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "State the SSS congruence rule.",
+      "answer": "If all three sides of one triangle are equal to the corresponding three sides of another triangle, then the triangles are congruent.",
+      "step_by_step_solution": [
+        "Step 1: SSS stands for Side-Side-Side.",
+        "Step 2: All three sides must match in pairs.",
+        "Step 3: No angles need to be specified.",
+        "Step 4: This is a complete determination of the triangle's shape."
+      ],
+      "concept_tested": "SSS congruence criterion",
+      "ncert_exercise_alignment": "Exercise 7.1, Q5",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "Three sides and one angle",
+          "reason": "SSS requires only sides; adding an angle is unnecessary."
+        },
+        {
+          "wrong_answer": "Three angles are equal (AAA)",
+          "reason": "AAA proves similarity, not congruence. Sides must be equal for congruence."
+        }
+      ]
+    },
+    {
+      "question_id": "ch07_L1_q06",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "State the RHS congruence rule.",
+      "answer": "If the hypotenuse and one side (leg) of a right triangle are equal to the hypotenuse and corresponding side of another right triangle, then the triangles are congruent.",
+      "step_by_step_solution": [
+        "Step 1: RHS stands for Right angle-Hypotenuse-Side.",
+        "Step 2: This rule applies only to right triangles.",
+        "Step 3: The hypotenuse is the side opposite the right angle.",
+        "Step 4: One other side (leg) must also match."
+      ],
+      "concept_tested": "RHS congruence rule for right triangles",
+      "ncert_exercise_alignment": "Exercise 7.1, Q6",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "Any two sides of a right triangle guarantee congruence",
+          "reason": "The specific sides matter: one must be the hypotenuse."
+        },
+        {
+          "wrong_answer": "Works for any triangle, not just right triangles",
+          "reason": "RHS explicitly requires both triangles to have right angles."
+        }
+      ]
+    },
+    {
+      "question_id": "ch07_L1_q07",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "In an isosceles triangle, what property do the base angles have?",
+      "answer": "In an isosceles triangle, the angles opposite the equal sides (base angles) are equal.",
+      "step_by_step_solution": [
+        "Step 1: In an isosceles triangle, two sides are equal.",
+        "Step 2: The angles opposite these equal sides are called base angles.",
+        "Step 3: These base angles are always equal to each other.",
+        "Step 4: This is Theorem 7.2."
+      ],
+      "concept_tested": "Isosceles triangle property (Theorem 7.2)",
+      "ncert_exercise_alignment": "Exercise 7.2, Q1",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "The base angles sum to 90°",
+          "reason": "Base angles are equal, but their sum depends on the apex angle."
+        },
+        {
+          "wrong_answer": "All three angles are equal",
+          "reason": "That's true only for equilateral triangles, a special case of isosceles."
+        }
+      ]
+    },
+    {
+      "question_id": "ch07_L1_q08",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "In an equilateral triangle, what is the measure of each angle?",
+      "answer": "Each angle in an equilateral triangle is 60°.",
+      "step_by_step_solution": [
+        "Step 1: In an equilateral triangle, all three sides are equal.",
+        "Step 2: By the isosceles triangle property, all three angles are equal.",
+        "Step 3: The sum of angles in any triangle is 180°.",
+        "Step 4: Each angle = 180° ÷ 3 = 60°."
+      ],
+      "concept_tested": "Equilateral triangle angles",
+      "ncert_exercise_alignment": "Exercise 7.2, Q2",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "Each angle is 90°",
+          "reason": "A right angle is 90°, but equilateral triangles have 60° angles."
+        },
+        {
+          "wrong_answer": "The angles depend on side length",
+          "reason": "All equilateral triangles have 60° angles, regardless of side length."
+        }
+      ]
+    },
+    {
+      "question_id": "ch07_L1_q09",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "State the converse of the isosceles triangle theorem (Theorem 7.3).",
+      "answer": "If two angles of a triangle are equal, then the sides opposite those angles are equal.",
+      "step_by_step_solution": [
+        "Step 1: Theorem 7.2 states: equal sides → equal opposite angles.",
+        "Step 2: Theorem 7.3 is the converse: equal angles → equal opposite sides.",
+        "Step 3: If ∠B = ∠C, then side AC = side AB.",
+        "Step 4: This makes the triangle isosceles."
+      ],
+      "concept_tested": "Theorem 7.3 (converse of isosceles property)",
+      "ncert_exercise_alignment": "Exercise 7.2, Q3",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "Equal angles sum to 180°",
+          "reason": "The converse is about a relationship between angles and sides, not angle sums."
+        },
+        {
+          "wrong_answer": "Angles opposite equal sides are equal",
+          "reason": "This is Theorem 7.2, the original statement, not the converse."
+        }
+      ]
+    },
+    {
+      "question_id": "ch07_L1_q10",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "Why is SSA (Side-Side-Angle) not a valid congruence rule?",
+      "answer": "SSA does not guarantee congruence because two triangles can have the same two side lengths and a non-included angle but have different shapes (ambiguous case).",
+      "step_by_step_solution": [
+        "Step 1: SSA means two sides and a non-included angle are equal.",
+        "Step 2: With this information, the third side can have different lengths.",
+        "Step 3: Different third sides mean different triangles.",
+        "Step 4: This is the 'ambiguous case' in triangle congruence."
+      ],
+      "concept_tested": "Understanding invalid congruence rules",
+      "ncert_exercise_alignment": "Exercise 7.1, Q7",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "SSA is valid for acute triangles",
+          "reason": "SSA is invalid for all triangle types, not just some."
+        },
+        {
+          "wrong_answer": "SSA works if the angle is 90°",
+          "reason": "When the angle is 90° and it's a side of the right angle, it becomes RHS, which is valid. Otherwise, SSA is still invalid."
+        }
+      ]
+    },
+    {
+      "question_id": "ch07_L2_q01",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "In triangle ABC, AB = 5 cm, BC = 6 cm, ∠B = 70°. In triangle DEF, DE = 5 cm, EF = 6 cm, ∠E = 70°. Are the triangles congruent? If yes, state the rule.",
+      "answer": "Yes, △ABC ≅ △DEF by SAS rule.",
+      "step_by_step_solution": [
+        "Step 1: Identify the given data: AB = DE = 5 cm.",
+        "Step 2: BC = EF = 6 cm.",
+        "Step 3: ∠B = ∠E = 70°, and this angle is between the two given sides.",
+        "Step 4: The angle is included between sides AB-BC in triangle ABC and DE-EF in triangle DEF.",
+        "Step 5: By SAS rule, △ABC ≅ △DEF."
+      ],
+      "concept_tested": "SAS congruence criterion application",
+      "ncert_exercise_alignment": "Exercise 7.1, Q8",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "Not congruent; need all angles",
+          "reason": "SAS requires only two sides and the included angle, not all angles."
+        },
+        {
+          "wrong_answer": "Congruent by SSA",
+          "reason": "The angle IS included, making it SAS, not SSA."
+        }
+      ]
+    },
+    {
+      "question_id": "ch07_L2_q02",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "In triangle PQR, PQ = 8 cm, QR = 10 cm, RP = 6 cm. In triangle XYZ, XY = 8 cm, YZ = 10 cm, ZX = 6 cm. Prove that △PQR ≅ △XYZ. State the rule.",
+      "answer": "△PQR ≅ △XYZ by SSS rule.",
+      "step_by_step_solution": [
+        "Step 1: Compare corresponding sides.",
+        "Step 2: PQ = XY = 8 cm.",
+        "Step 3: QR = YZ = 10 cm.",
+        "Step 4: RP = ZX = 6 cm.",
+        "Step 5: All three sides are equal.",
+        "Step 6: By SSS rule, △PQR ≅ △XYZ."
+      ],
+      "concept_tested": "SSS congruence criterion",
+      "ncert_exercise_alignment": "Exercise 7.1, Q9",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "Not congruent; need angle information",
+          "reason": "SSS requires only sides, not angles."
+        },
+        {
+          "wrong_answer": "Congruent by SAS",
+          "reason": "No angle is given; SSS is the correct rule."
+        }
+      ]
+    },
+    {
+      "question_id": "ch07_L2_q03",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "In triangle ABC, ∠A = 50°, ∠B = 60°, AB = 7 cm. In triangle DEF, ∠D = 50°, ∠E = 60°, DE = 7 cm. Are the triangles congruent? State the rule.",
+      "answer": "Yes, △ABC ≅ △DEF by ASA rule.",
+      "step_by_step_solution": [
+        "Step 1: ∠A = ∠D = 50°.",
+        "Step 2: AB = DE = 7 cm (the included side between the two angles).",
+        "Step 3: ∠B = ∠E = 60°.",
+        "Step 4: The side AB is between angles A and B; side DE is between angles D and E.",
+        "Step 5: By ASA rule, △ABC ≅ △DEF."
+      ],
+      "concept_tested": "ASA congruence criterion",
+      "ncert_exercise_alignment": "Exercise 7.1, Q10",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "Not congruent; need three sides",
+          "reason": "ASA requires two angles and an included side, which is given."
+        },
+        {
+          "wrong_answer": "Congruent by AAS",
+          "reason": "The side IS included, making it ASA, not AAS."
+        }
+      ]
+    },
+    {
+      "question_id": "ch07_L2_q04",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "In an isosceles triangle ABC with AB = AC, if ∠B = 50°, find ∠A and ∠C.",
+      "answer": "∠C = 50° and ∠A = 80°.",
+      "step_by_step_solution": [
+        "Step 1: AB = AC means triangle ABC is isosceles.",
+        "Step 2: By Theorem 7.2, angles opposite equal sides are equal.",
+        "Step 3: Angles opposite AB and AC are ∠C and ∠B, respectively.",
+        "Step 4: ∠B = ∠C = 50°.",
+        "Step 5: ∠A + ∠B + ∠C = 180°.",
+        "Step 6: ∠A + 50° + 50° = 180°, so ∠A = 80°."
+      ],
+      "concept_tested": "Isosceles triangle properties and angle sum",
+      "ncert_exercise_alignment": "Exercise 7.2, Q4",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "∠C = 50°, ∠A = 50°",
+          "reason": "∠A ≠ 50°; only base angles are equal in an isosceles triangle."
+        },
+        {
+          "wrong_answer": "∠C = 130°, ∠A = 50°",
+          "reason": "Incorrect angle calculation; ∠C is opposite an equal side, so ∠C = ∠B = 50°."
+        }
+      ]
+    },
+    {
+      "question_id": "ch07_L2_q05",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "In triangle PQR and triangle STU, if ∠P = ∠S, ∠Q = ∠T, and PQ = ST, are the triangles congruent? Justify.",
+      "answer": "Yes, △PQR ≅ △STU by AAS rule.",
+      "step_by_step_solution": [
+        "Step 1: ∠P = ∠S and ∠Q = ∠T (two angles are equal).",
+        "Step 2: PQ = ST, which is a side not included between the two angles.",
+        "Step 3: PQ is opposite ∠R in triangle PQR; ST is opposite ∠U in triangle STU.",
+        "Step 4: This is the AAS (Angle-Angle-Side) configuration.",
+        "Step 5: By AAS rule, △PQR ≅ △STU."
+      ],
+      "concept_tested": "AAS congruence criterion",
+      "ncert_exercise_alignment": "Exercise 7.1, Q11",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "Not congruent; need three sides",
+          "reason": "AAS is a valid rule with two angles and a non-included side."
+        },
+        {
+          "wrong_answer": "Congruent by ASA",
+          "reason": "The side is not included between the two angles; it's AAS."
+        }
+      ]
+    },
+    {
+      "question_id": "ch07_L2_q06",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "In right triangle ABC with ∠C = 90°, hypotenuse AB = 13 cm, and side AC = 5 cm. In right triangle DEF with ∠F = 90°, hypotenuse DE = 13 cm, and side DF = 5 cm. Are the triangles congruent?",
+      "answer": "Yes, △ABC ≅ △DEF by RHS rule.",
+      "step_by_step_solution": [
+        "Step 1: Both triangles have a right angle (∠C = ∠F = 90°).",
+        "Step 2: AB = DE = 13 cm (both are hypotenuses).",
+        "Step 3: AC = DF = 5 cm (one side in each right triangle).",
+        "Step 4: By RHS rule, △ABC ≅ △DEF."
+      ],
+      "concept_tested": "RHS congruence for right triangles",
+      "ncert_exercise_alignment": "Exercise 7.1, Q12",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "Not congruent; need the third side",
+          "reason": "RHS requires only the hypotenuse and one leg, not all three sides."
+        },
+        {
+          "wrong_answer": "Congruent by SAS",
+          "reason": "Without the included angle between the two sides, SAS doesn't apply. RHS is correct."
+        }
+      ]
+    },
+    {
+      "question_id": "ch07_L2_q07",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "In an equilateral triangle, if the side length is 8 cm, find the measure of each angle and the perimeter.",
+      "answer": "Each angle is 60°, and the perimeter is 24 cm.",
+      "step_by_step_solution": [
+        "Step 1: In an equilateral triangle, all sides are equal.",
+        "Step 2: By Theorem 7.2, all angles are also equal.",
+        "Step 3: Sum of angles = 180°, so each angle = 180° ÷ 3 = 60°.",
+        "Step 4: Perimeter = 3 × side length = 3 × 8 = 24 cm."
+      ],
+      "concept_tested": "Properties of equilateral triangles",
+      "ncert_exercise_alignment": "Exercise 7.2, Q5",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "Each angle is 90°, perimeter is 32 cm",
+          "reason": "Equilateral triangles have 60° angles, not 90°. Perimeter is 3 × 8 = 24 cm."
+        },
+        {
+          "wrong_answer": "Angles depend on side length",
+          "reason": "All equilateral triangles have 60° angles, regardless of side length."
+        }
+      ]
+    },
+    {
+      "question_id": "ch07_L2_q08",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "In triangle ABC, if ∠A = ∠C = 65°, what can you deduce about the triangle? Find all angles.",
+      "answer": "The triangle is isosceles with AB = BC. ∠B = 50°.",
+      "step_by_step_solution": [
+        "Step 1: ∠A = ∠C = 65°.",
+        "Step 2: By Theorem 7.3, if two angles are equal, the sides opposite them are equal.",
+        "Step 3: Side BC (opposite ∠A) = side AB (opposite ∠C).",
+        "Step 4: So the triangle is isosceles.",
+        "Step 5: ∠A + ∠B + ∠C = 180°.",
+        "Step 6: 65° + ∠B + 65° = 180°, so ∠B = 50°."
+      ],
+      "concept_tested": "Isosceles triangle converse (Theorem 7.3) and angle sum",
+      "ncert_exercise_alignment": "Exercise 7.2, Q6",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "Equilateral triangle with ∠B = 65°",
+          "reason": "If two angles are 65°, the third is 50°, not 65°. Not equilateral."
+        },
+        {
+          "wrong_answer": "Isosceles with ∠B = 65°",
+          "reason": "If ∠A = ∠C = 65°, then ∠B = 180° - 130° = 50°, not 65°."
+        }
+      ]
+    },
+    {
+      "question_id": "ch07_L2_q09",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "Two isosceles triangles have the same base length and the same apex angle. Are they congruent?",
+      "answer": "Yes, they are congruent by SAS rule.",
+      "step_by_step_solution": [
+        "Step 1: Let the two isosceles triangles have base b and apex angle θ.",
+        "Step 2: In an isosceles triangle, the two equal sides form the apex angle.",
+        "Step 3: Since the apex angles are equal (θ = θ), and we need to find the equal sides.",
+        "Step 4: The base angles are equal in each isosceles triangle: (180° - θ)/2 for each.",
+        "Step 5: Using the law of sines or geometric construction, the two equal sides are determined by the base and apex angle.",
+        "Step 6: By SAS (apex angle + base + apex angle yields two sides), the triangles are congruent."
+      ],
+      "concept_tested": "Isosceles triangles and SAS congruence",
+      "ncert_exercise_alignment": "Exercise 7.2, Q7",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "Not necessarily congruent; need side lengths",
+          "reason": "The base and apex angle determine the triangle uniquely; they are congruent."
+        },
+        {
+          "wrong_answer": "Congruent only if they have the same height",
+          "reason": "Height is determined by base and apex angle; it's redundant information."
+        }
+      ]
+    },
+    {
+      "question_id": "ch07_L2_q10",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "In triangle ABC, AD is the perpendicular from A to BC. If AB = AC, prove that BD = DC (the perpendicular from the apex of an isosceles triangle bisects the base).",
+      "answer": "BD = DC because △ABD ≅ △ACD by RHS rule.",
+      "step_by_step_solution": [
+        "Step 1: AB = AC (given; isosceles triangle).",
+        "Step 2: AD ⊥ BC, so ∠ADB = ∠ADC = 90°.",
+        "Step 3: In △ABD and △ACD, both have right angles at D.",
+        "Step 4: AD is common to both triangles.",
+        "Step 5: AB = AC (given).",
+        "Step 6: By RHS rule, △ABD ≅ △ACD.",
+        "Step 7: By CPCT, BD = DC. ✓"
+      ],
+      "concept_tested": "RHS congruence and isosceles triangle properties",
+      "ncert_exercise_alignment": "Exercise 7.2, Q8",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "BD = DC because AD is perpendicular",
+          "reason": "Perpendicularity alone doesn't guarantee bisection; congruence is needed."
+        },
+        {
+          "wrong_answer": "By ASA; AD is the included angle",
+          "reason": "AD is a side, not an angle. RHS is the correct rule."
+        }
+      ]
+    },
+    {
+      "question_id": "ch07_L3_q01",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "Prove that the perpendicular bisector of a line segment is the locus of all points equidistant from the endpoints of the segment.",
+      "answer": "Every point on the perpendicular bisector of AB is equidistant from A and B.",
+      "step_by_step_solution": [
+        "Step 1: Let M be the midpoint of AB, and let the perpendicular bisector be line l through M.",
+        "Step 2: Let P be any point on l.",
+        "Step 3: In △PAM and △PBM, AM = BM (M is midpoint).",
+        "Step 4: ∠PMA = ∠PMB = 90° (l is perpendicular).",
+        "Step 5: PM is common to both triangles.",
+        "Step 6: By SAS, △PAM ≅ △PBM.",
+        "Step 7: By CPCT, PA = PB. ✓"
+      ],
+      "concept_tested": "Perpendicular bisector property and congruence",
+      "ncert_exercise_alignment": "Exercise 7.2, Q9",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "Any perpendicular to a segment makes points equidistant",
+          "reason": "The perpendicular must bisect the segment."
+        },
+        {
+          "wrong_answer": "Congruence is not needed; it follows from perpendicularity",
+          "reason": "Congruence of triangles is essential to prove the property rigorously."
+        }
+      ]
+    },
+    {
+      "question_id": "ch07_L3_q02",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "In triangle ABC, the angle bisector of ∠A meets BC at D. Prove that if AB = AC, then BD = DC (angle bisector from the apex of an isosceles triangle bisects the base).",
+      "answer": "BD = DC because the angle bisector from the apex of an isosceles triangle bisects the base.",
+      "step_by_step_solution": [
+        "Step 1: AB = AC (isosceles triangle).",
+        "Step 2: AD bisects ∠A, so ∠BAD = ∠CAD.",
+        "Step 3: In △ABD and △ACD, AB = AC (given).",
+        "Step 4: ∠BAD = ∠CAD (AD is angle bisector).",
+        "Step 5: AD is common to both triangles.",
+        "Step 6: By SAS, △ABD ≅ △ACD.",
+        "Step 7: By CPCT, BD = DC. ✓"
+      ],
+      "concept_tested": "Angle bisector property in isosceles triangles",
+      "ncert_exercise_alignment": "Exercise 7.2, Q10",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "The angle bisector always bisects the opposite side",
+          "reason": "This property holds specifically for isosceles triangles when the angle bisected is at the apex."
+        },
+        {
+          "wrong_answer": "By SSS; the triangles have the same sides",
+          "reason": "SSS would apply after proving congruence; SAS is the direct proof here."
+        }
+      ]
+    },
+    {
+      "question_id": "ch07_L3_q03",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "Prove that if two triangles are congruent by ASA, then they are also congruent by AAS.",
+      "answer": "If △ABC ≅ △DEF by ASA, the same triangles satisfy AAS conditions.",
+      "step_by_step_solution": [
+        "Step 1: ASA requires two angles and the included side.",
+        "Step 2: AAS requires two angles and a non-included side.",
+        "Step 3: If we have two angles and a side by ASA, we also have two angles and a side by definition.",
+        "Step 4: If the side in ASA is between the angles, then changing perspective, it's the same as AAS because we still have two angles and a side.",
+        "Step 5: In fact, ASA and AAS are interchangeable in terms of determining a unique triangle.",
+        "Step 6: Therefore, if ASA congruence holds, AAS also holds. ✓"
+      ],
+      "concept_tested": "Relationship between ASA and AAS criteria",
+      "ncert_exercise_alignment": "Exercise 7.1, Q13",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "ASA and AAS are completely different criteria",
+          "reason": "Both determine a unique triangle from two angles and a side."
+        },
+        {
+          "wrong_answer": "They are not equivalent",
+          "reason": "ASA and AAS are equivalent in determining congruence; they just describe different angle-side positions."
+        }
+      ]
+    },
+    {
+      "question_id": "ch07_L3_q04",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "In triangle ABC, if ∠B = ∠C and the angle bisectors of ∠B and ∠C meet at point I, prove that IB = IC.",
+      "answer": "IB = IC because △IBC is isosceles.",
+      "step_by_step_solution": [
+        "Step 1: ∠B = ∠C (given).",
+        "Step 2: BI bisects ∠B, so ∠IBC = ∠B/2.",
+        "Step 3: CI bisects ∠C, so ∠ICB = ∠C/2.",
+        "Step 4: Since ∠B = ∠C, we have ∠IBC = ∠ICB.",
+        "Step 5: In △IBC, ∠IBC = ∠ICB.",
+        "Step 6: By Theorem 7.3 (converse), sides opposite equal angles are equal.",
+        "Step 7: Therefore, IC = IB (sides opposite equal angles). ✓"
+      ],
+      "concept_tested": "Isosceles triangle properties and angle bisectors",
+      "ncert_exercise_alignment": "Exercise 7.2, Q11",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "IB = IC because I is the incenter",
+          "reason": "While I is the incenter, the specific property IB = IC follows from the angle bisector configuration and ∠B = ∠C."
+        },
+        {
+          "wrong_answer": "Cannot determine without side lengths",
+          "reason": "The angle conditions are sufficient to prove IB = IC."
+        }
+      ]
+    },
+    {
+      "question_id": "ch07_L3_q05",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "Prove that in any triangle ABC, if D is the midpoint of AB and E is the midpoint of AC, then DE is parallel to BC and DE = BC/2.",
+      "answer": "DE ∥ BC and DE = BC/2 (Midpoint Theorem or Basic Proportionality Theorem).",
+      "step_by_step_solution": [
+        "Step 1: D is the midpoint of AB, so AD = DB.",
+        "Step 2: E is the midpoint of AC, so AE = EC.",
+        "Step 3: In △ABC and △ADE, ∠A is common.",
+        "Step 4: AD/AB = 1/2 and AE/AC = 1/2, so AD/AB = AE/AC.",
+        "Step 5: By the converse of the Basic Proportionality Theorem (or similar triangles), DE ∥ BC.",
+        "Step 6: Since △ADE ~ △ABC with ratio 1:2, DE/BC = 1/2, so DE = BC/2. ✓"
+      ],
+      "concept_tested": "Midpoint theorem and similarity",
+      "ncert_exercise_alignment": "Exercise 7.3, Q1",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "DE bisects BC but is not parallel",
+          "reason": "DE is parallel to BC and half its length."
+        },
+        {
+          "wrong_answer": "DE = BC (they are equal)",
+          "reason": "DE is half of BC, not equal to it."
+        }
+      ]
+    },
+    {
+      "question_id": "ch07_L3_q06",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "In triangle ABC, prove that the sum of any two sides is greater than the third side (Triangle Inequality).",
+      "answer": "AB + AC > BC, AB + BC > AC, and AC + BC > AB.",
+      "step_by_step_solution": [
+        "Step 1: Extend side AB to a point D such that AC = AD.",
+        "Step 2: In △ACD, AC = AD, so △ACD is isosceles.",
+        "Step 3: By Theorem 7.2, ∠ACD = ∠ADC.",
+        "Step 4: ∠BCD = ∠ACD + ∠ACB > ∠ACD = ∠ADC.",
+        "Step 5: In △BCD, side BC is opposite ∠BDC, and side BD is opposite ∠BCD.",
+        "Step 6: Since ∠BCD > ∠BDC, we have BD > BC.",
+        "Step 7: But BD = BA + AD = BA + AC, so BA + AC > BC. ✓"
+      ],
+      "concept_tested": "Triangle inequality using congruence and isosceles properties",
+      "ncert_exercise_alignment": "Exercise 7.3, Q2",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "The inequality always holds with equality",
+          "reason": "Equality would mean the triangle is degenerate (points are collinear)."
+        },
+        {
+          "wrong_answer": "Only two of the three inequalities are necessary",
+          "reason": "All three inequalities must hold for a valid triangle."
+        }
+      ]
+    },
+    {
+      "question_id": "ch07_L3_q07",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "In quadrilateral ABCD, if AB = CD and AB ∥ CD, prove that △ABC ≅ △CDA (opposite triangles in a parallelogram are congruent).",
+      "answer": "△ABC ≅ △CDA by SAS rule.",
+      "step_by_step_solution": [
+        "Step 1: AB = CD (given).",
+        "Step 2: AB ∥ CD (given).",
+        "Step 3: AC is a common side (diagonal).",
+        "Step 4: Since AB ∥ CD, ∠BAC = ∠DCA (alternate angles with transversal AC).",
+        "Step 5: In △ABC and △CDA: AB = CD, ∠BAC = ∠DCA, AC = AC (common).",
+        "Step 6: By SAS, △ABC ≅ △CDA. ✓"
+      ],
+      "concept_tested": "Parallel lines and SAS congruence",
+      "ncert_exercise_alignment": "Exercise 7.3, Q3",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "ASA is used because ∠BAC = ∠DCA",
+          "reason": "Only one angle pair is equal; we need a side to apply ASA properly. SAS applies here."
+        },
+        {
+          "wrong_answer": "Cannot be proven with the given information",
+          "reason": "Parallel lines provide alternate angle equality; combined with equal sides, SAS applies."
+        }
+      ]
+    },
+    {
+      "question_id": "ch07_L3_q08",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "In triangle ABC, if AB = AC and the perpendicular bisector of BC passes through A, prove that triangle ABC is equilateral.",
+      "answer": "△ABC is equilateral with AB = AC = BC and all angles = 60°.",
+      "step_by_step_solution": [
+        "Step 1: AB = AC (given; isosceles triangle).",
+        "Step 2: The perpendicular bisector of BC passes through A.",
+        "Step 3: By the property of perpendicular bisectors, any point on the bisector is equidistant from the endpoints.",
+        "Step 4: Since A is on the perpendicular bisector of BC, we have AB = AC (which is already given).",
+        "Step 5: Also, A is on the bisector of BC, meaning the distance from A to B equals the distance from A to C.",
+        "Step 6: For the perpendicular bisector to pass through A (and not just be consistent), the midpoint M of BC satisfies AM ⊥ BC.",
+        "Step 7: In isosceles △ABC with AB = AC, if the perpendicular from A to BC passes through the midpoint, then BC = AB = AC (by symmetry and side constraints).",
+        "Step 8: Therefore, △ABC is equilateral. ✓"
+      ],
+      "concept_tested": "Isosceles triangles, perpendicular bisectors, and equilateral triangles",
+      "ncert_exercise_alignment": "Exercise 7.3, Q4",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "Cannot prove without additional information",
+          "reason": "The perpendicular bisector condition combined with AB = AC determines the triangle uniquely as equilateral."
+        },
+        {
+          "wrong_answer": "Only proves AB = AC = BC; doesn't prove angles",
+          "reason": "If all sides are equal, all angles are 60° (equilateral property)."
+        }
+      ]
+    },
+    {
+      "question_id": "ch07_L3_q09",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "In triangles ABC and DEF, if AB = DE, BC = EF, and ∠B = ∠E = 90°, prove that △ABC ≅ △DEF by RHS, even though we might initially think of applying another rule.",
+      "answer": "△ABC ≅ △DEF by RHS rule (not SAS, because the right angles are not included between the given sides).",
+      "step_by_step_solution": [
+        "Step 1: ∠B = ∠E = 90° (both right triangles).",
+        "Step 2: AB = DE and BC = EF (two sides are equal).",
+        "Step 3: In △ABC, ∠B = 90° is between sides AB and BC.",
+        "Step 4: By the Pythagorean theorem, AC² = AB² + BC².",
+        "Step 5: Similarly, DF² = DE² + EF².",
+        "Step 6: Since AB = DE and BC = EF, we have AC = DF (hypotenuses are equal).",
+        "Step 7: Now we have: hypotenuse AC = DF, and side AB = DE (or side BC = EF).",
+        "Step 8: By RHS rule, △ABC ≅ △DEF. ✓"
+      ],
+      "concept_tested": "RHS rule and the role of right angles in determining congruence",
+      "ncert_exercise_alignment": "Exercise 7.1, Q14",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "By SAS because ∠B = ∠E and two sides are given",
+          "reason": "SAS requires the angle to be included between the two given sides. Here, the angle is not included (AB and BC are on opposite sides of the right angle vertex)."
+        },
+        {
+          "wrong_answer": "By SSS after finding the third side",
+          "reason": "While SSS would work, RHS is more direct and designed specifically for right triangles."
+        }
+      ]
+    },
+    {
+      "question_id": "ch07_L3_q10",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "In triangle ABC, if all three sides are unequal (scalene), is it possible to have two angles equal? Justify your answer.",
+      "answer": "No, if all three sides are unequal, then all three angles must be unequal.",
+      "step_by_step_solution": [
+        "Step 1: Assume the triangle is scalene with AB ≠ BC ≠ CA.",
+        "Step 2: Assume for contradiction that two angles are equal, say ∠B = ∠C.",
+        "Step 3: By Theorem 7.3, if ∠B = ∠C, then the sides opposite these angles are equal.",
+        "Step 4: Sides opposite ∠B and ∠C are AC and AB, respectively.",
+        "Step 5: So AC = AB, contradicting the assumption that the triangle is scalene.",
+        "Step 6: Therefore, if a triangle is scalene (all sides unequal), all angles must be unequal. ✓"
+      ],
+      "concept_tested": "Relationship between sides and angles; Theorem 7.2 and 7.3",
+      "ncert_exercise_alignment": "Exercise 7.2, Q12",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "Yes, it's possible to have two equal angles in a scalene triangle",
+          "reason": "Equal angles imply equal opposite sides, contradicting the scalene property."
+        },
+        {
+          "wrong_answer": "It depends on the specific side lengths",
+          "reason": "The relationship between equal angles and equal sides is universal, not dependent on specific values."
+        }
+      ]
+    }
+  ]
+}

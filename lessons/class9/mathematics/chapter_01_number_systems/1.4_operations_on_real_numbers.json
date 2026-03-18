@@ -1,0 +1,43 @@
+{
+  "chapter_number": 1,
+  "chapter_name": "Number Systems",
+  "topic_section": "1.4",
+  "topic_name": "Operations on Real Numbers",
+  "hook": {
+    "type": "curiosity",
+    "content": "What happens when you add √2 + 2 or multiply √3 × 5? Will the result still be irrational? And can you simplify √2 × √8, or divide √20 by √5? This section uncovers surprising rules about mixing rational and irrational numbers, and teaches powerful techniques to simplify complex expressions involving surds."
+  },
+  "concept_explanation": {
+    "plain_english": "When we add, subtract, multiply, or divide real numbers, we must understand how rational and irrational numbers behave together. A key theorem states: if you add (or subtract) a rational number and an irrational number, the result is always irrational. For example, 3 + √2 is irrational, and 5 - π is irrational. Similarly, if you multiply (or divide) a non-zero rational number by an irrational number, the result is irrational. For instance, 2√3 is irrational because 2 is rational and √3 is irrational. However, the sum of two irrational numbers can be rational (e.g., √2 + (2 - √2) = 2), and the product of two irrationals can be rational (e.g., √2 × √8 = √16 = 4). We also have powerful rules for surds: √a × √b = √(ab) and √a / √b = √(a/b). To simplify √(a² + 2ab + b²) = |a + b|, we use algebraic identities. A crucial skill is 'rationalizing the denominator'—rewriting fractions so the denominator has no surds, making calculations cleaner and reducing computational errors.",
+    "key_points": [
+      "Rational + Irrational = Irrational (and same for subtraction)",
+      "Non-zero Rational × Irrational = Irrational (and same for division)",
+      "√a × √b = √(ab) and √a / √b = √(a/b) for positive a, b",
+      "(√a + √b)(√a - √b) = a - b (difference of squares with surds)",
+      "(√a ± √b)² = a + b ± 2√(ab) (expansion and simplification)",
+      "Rationalize denominators using conjugate multiplication: multiply numerator and denominator by the conjugate (e.g., for 1/(√2 + 1), multiply by (√2 - 1)/(√2 - 1))"
+    ]
+  },
+  "ncert_example_walkthrough": {
+    "example_reference": "NCERT Example 15: Rationalize 1/(7 + 3√2)",
+    "problem_statement": "Rationalize the denominator of 1/(7 + 3√2).",
+    "solution_steps": [
+      "Identify the denominator: 7 + 3√2. To rationalize, we multiply by the conjugate of the denominator. The conjugate of (7 + 3√2) is (7 - 3√2).",
+      "Multiply both numerator and denominator by (7 - 3√2):\n1/(7 + 3√2) × (7 - 3√2)/(7 - 3√2) = (7 - 3√2)/[(7 + 3√2)(7 - 3√2)]",
+      "Expand the denominator using the difference of squares formula (a + b)(a - b) = a² - b²:\n(7 + 3√2)(7 - 3√2) = 7² - (3√2)² = 49 - 9(2) = 49 - 18 = 31",
+      "The numerator is simply (7 - 3√2). So the result is (7 - 3√2)/31. The denominator is now rational (31), and the expression is simplified."
+    ],
+    "final_answer": "(7 - 3√2)/31"
+  },
+  "common_mistakes": [
+    "Thinking √a + √b = √(a + b). Mistake: writing √4 + √9 = √13 is wrong (2 + 3 = 5, but √13 ≈ 3.6). Correction: surds add directly only in the form √a + √b if they're already in simplest form; simplify each surd first (e.g., √8 = 2√2), then combine like surds.",
+    "Forgetting to simplify before rationalizing. Mistake: not reducing √8 to 2√2 before operating. Correction: always simplify surds first—factor out perfect squares. For example, √8 = √(4 × 2) = 2√2.",
+    "Using the wrong conjugate. Mistake: when rationalizing 1/(√a - √b), multiplying by (√a + √b)/(√a + √b) is correct, but sometimes students forget to negate the sign. Correction: the conjugate of (a - b) is (a + b); conjugate of (a + b) is (a - b). Always check your conjugate carefully."
+  ],
+  "summary": [
+    "Rational + Irrational always equals Irrational; Non-zero Rational × Irrational always equals Irrational.",
+    "Simplify surds by factoring out perfect squares: √8 = 2√2, √18 = 3√2.",
+    "Use product and quotient rules: √a × √b = √(ab) and √a / √b = √(a/b).",
+    "Rationalize denominators by multiplying by the conjugate to eliminate surds from the bottom of a fraction."
+  ]
+}

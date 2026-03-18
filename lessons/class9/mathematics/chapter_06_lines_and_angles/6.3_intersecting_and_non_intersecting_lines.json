@@ -1,0 +1,43 @@
+{
+  "chapter_number": 6,
+  "chapter_name": "Lines and Angles",
+  "topic_section": "6.3",
+  "topic_name": "Intersecting Lines and Non-intersecting Lines",
+  "hook": {
+    "type": "real_world_example",
+    "content": "Look at a road intersection: two streets cross and meet at a single point. Now look at railroad tracks stretching to the horizon: they never meet, no matter how far they extend. These are the two basic ways lines can behave in a plane—they either intersect at exactly one point, or they run parallel forever. Understanding this distinction is key to solving real-world navigation and construction problems."
+  },
+  "concept_explanation": {
+    "plain_english": "In a plane, two distinct lines have only three possible relationships. Most commonly, they meet at exactly one point—we call this intersection. Two lines that intersect are called intersecting lines, and that single meeting point is the intersection point. This happens when lines have different slopes or directions.\n\nSometimes, however, two lines never meet no matter how far you extend them. These are parallel lines. Parallel lines have the same slope—they tilt at the same angle. The key property of parallel lines is that the distance between them stays constant everywhere. If you measure the perpendicular distance from a point on one line to the other line, you get the same answer no matter which point you pick. In a plane, if two lines are both perpendicular to a third line, then those two lines are parallel to each other. This is because they have the same slope (the perpendicular direction).\n\nThe third possibility—two lines being the same line—doesn't usually count as separate lines. So in Euclidean geometry, two distinct lines are either intersecting (meeting at one point) or parallel (never meeting). This binary nature is fundamental to understanding geometry.",
+    "key_points": [
+      "Intersecting lines meet at exactly one point called the intersection point; most pairs of lines intersect",
+      "Parallel lines never intersect; they maintain constant distance apart and have the same slope or direction",
+      "Notation: if line l is parallel to line m, we write l || m",
+      "If two lines are both perpendicular to the same line, then those two lines are parallel to each other",
+      "The distance between two parallel lines is constant—measured perpendicular from any point on one line to the other"
+    ]
+  },
+  "ncert_example_walkthrough": {
+    "example_reference": "NCERT Concept Verification Example",
+    "problem_statement": "Two lines m and n both make a 90° angle with line p. Are lines m and n parallel? Explain.",
+    "solution_steps": [
+      "Line m is perpendicular to line p, so m makes a 90° angle with p",
+      "Line n is perpendicular to line p, so n also makes a 90° angle with p",
+      "Both m and n have the same slope relative to p—they both tilt in the same direction and at the same angle",
+      "By the property that 'two lines perpendicular to the same line are parallel to each other,' lines m and n are parallel",
+      "Conclusion: m || n"
+    ],
+    "final_answer": "Yes, lines m and n are parallel. Both are perpendicular to the same line p, which means they have identical slopes and never meet."
+  },
+  "common_mistakes": [
+    "Thinking parallel lines are the same line: parallel lines are distinct (separate) lines that never meet. If two lines are identical, they're not usually counted as 'two lines.'",
+    "Confusing 'never meet' with other properties: parallel lines never intersect, but this doesn't mean they're perpendicular or have any special angle relationship—they're just 'tilted the same way.'",
+    "Forgetting that parallelism is about the plane: two lines in three-dimensional space can be skew (not in the same plane and never meeting). In a plane, non-intersecting means parallel."
+  ],
+  "summary": [
+    "Two distinct lines in a plane either intersect at exactly one point or are parallel (never intersect)",
+    "Parallel lines, denoted l || m, maintain constant perpendicular distance and never meet, no matter how far extended",
+    "If two lines are both perpendicular to a third line, those two lines are parallel to each other",
+    "The intersection point is the single point where two intersecting lines meet; parallel lines have no such point"
+  ]
+}

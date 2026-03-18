@@ -1,0 +1,43 @@
+{
+  "chapter_number": 4,
+  "chapter_name": "Linear Equations in Two Variables",
+  "topic_section": "4.2",
+  "topic_name": "Linear Equations",
+  "hook": {
+    "type": "real_world_example",
+    "content": "A fruit vendor sells apples and oranges. If apples cost 2 rupees each and oranges cost 3 rupees each, how many of each can you buy with 12 rupees? This isn't a single-variable problem—it involves two quantities (apples and oranges) and creates a relationship between them: 2x + 3y = 12. Such relationships, expressed in the form ax + by + c = 0, are called linear equations in two variables. They're fundamental in modeling real-world scenarios with multiple factors."
+  },
+  "concept_explanation": {
+    "plain_english": "A linear equation in two variables has the standard form ax + by + c = 0, where a, b, and c are real numbers and at least one of a or b is non-zero (we need at least one variable with a non-zero coefficient). The variables x and y appear only to the first power—no squares, cubes, or products like xy. Examples include 2x + 3y - 6 = 0, x - y + 1 = 0, and even 5x + 2 = 0 (where b = 0). We can rewrite equations in equivalent forms: 2x + 3y - 6 = 0 is the same as 2x + 3y = 6. A key theorem states that a linear equation in two variables has infinitely many solutions. No single pair (x, y) satisfies it exclusively; instead, many pairs work. For example, in 2x + 3y = 6, the pairs (0, 2), (3, 0), (1.5, 1), and infinitely more all satisfy the equation. We can express equations in various forms: standard form (ax + by + c = 0), slope-intercept form (y = mx + b), or intercept form. Being comfortable with all these forms helps solve systems of equations and graph linear relationships.",
+    "key_points": [
+      "Linear equation in two variables: ax + by + c = 0, where a, b, c are real numbers and a² + b² ≠ 0 (at least one of a, b is non-zero)",
+      "Standard form: ax + by + c = 0; can be rewritten as ax + by = -c",
+      "A linear equation in two variables has infinitely many solutions",
+      "Each solution is an ordered pair (x, y) that satisfies the equation",
+      "Variables x and y appear only to the first power; the equation is linear (not quadratic or higher)",
+      "Equivalent equations: 2x + 3y - 6 = 0 and 2x + 3y = 6 represent the same relationship",
+      "Can express in different forms: general form, slope-intercept form, intercept form, etc."
+    ]
+  },
+  "ncert_example_walkthrough": {
+    "example_reference": "NCERT Example 1: Express equations in standard form ax + by + c = 0",
+    "problem_statement": "Express the following statements as linear equations in two variables and convert to standard form ax + by + c = 0: (i) The cost of a notebook is twice the cost of a pen. (ii) Two years ago, a father was three times as old as his son.",
+    "solution_steps": [
+      "For (i), let x = cost of pen (in rupees) and y = cost of notebook (in rupees). The statement 'notebook cost is twice pen cost' translates to: y = 2x. Rearrange to standard form: y - 2x = 0, or in the form ax + by + c = 0: -2x + y + 0 = 0 (here a = -2, b = 1, c = 0).",
+      "For (ii), let x = father's current age and y = son's current age. Two years ago, father's age was (x - 2) and son's age was (y - 2). The statement says: (x - 2) = 3(y - 2). Expand: x - 2 = 3y - 6. Rearrange: x - 3y - 2 + 6 = 0, giving x - 3y + 4 = 0 (here a = 1, b = -3, c = 4).",
+      "Verify by checking that both equations have two variables with first-degree terms: (i) -2x + y + 0 = 0 has x and y to the first power. (ii) x - 3y + 4 = 0 has x and y to the first power."
+    ],
+    "final_answer": "(i) y = 2x, or -2x + y + 0 = 0. (ii) x - 2 = 3(y - 2), or x - 3y + 4 = 0."
+  },
+  "common_mistakes": [
+    "Treating it as a single-variable equation. Mistake: from 2x + 3y = 6, solving for x only to get x = 3 - 1.5y and declaring x = 3. Correction: in two-variable equations, there are infinitely many solutions (x, y). You need either another equation or to recognize that both x and y are variables without unique values.",
+    "Forgetting to rearrange to standard form. Mistake: writing the equation as y = 2x and stopping, without converting to ax + by + c = 0. Correction: always rearrange all terms to one side: -2x + y + 0 = 0 or equivalently -2x + y = 0.",
+    "Assuming the equation has no solution or a unique solution. Mistake: thinking 2x + 3y = 6 has only one solution, like (0, 2). Correction: understand the theorem: a linear equation in two variables has infinitely many solutions. Every point on the line (when graphed) is a solution."
+  ],
+  "summary": [
+    "A linear equation in two variables has the form ax + by + c = 0 with at least one of a or b non-zero.",
+    "A linear equation in two variables always has infinitely many solutions (no unique solution).",
+    "Each solution is an ordered pair (x, y) that satisfies the equation; the set of all solutions forms a straight line when graphed.",
+    "Rearrange any equation to standard form ax + by + c = 0 for consistency and clarity."
+  ]
+}

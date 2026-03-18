@@ -1,0 +1,509 @@
+{
+  "metadata": {
+    "description": "Prerequisite graph for NCERT Class 9 Mathematics. For each chapter, lists prior-class topics (Class 6-8) and within-Class-9 ordering dependencies.",
+    "generated_from": "class9_maths_chapters.json + NCERT Class 6-8 Mathematics content",
+    "class6_chapters_referenced": [
+      "Ch 1: Patterns in Mathematics",
+      "Ch 2: Lines and Angles",
+      "Ch 3: Number Play (HCF, LCM, divisibility rules)",
+      "Ch 4: Data Handling and Presentation",
+      "Ch 5: Prime Time (prime numbers, factorization)",
+      "Ch 6: Perimeter and Area",
+      "Ch 7: Fractions",
+      "Ch 8: Playing with Constructions",
+      "Ch 9: Symmetry",
+      "Ch 10: The Other Side of Zero (negative numbers, integers)"
+    ],
+    "class7_chapters_referenced": [
+      "Ch 1: Large Numbers Around Us",
+      "Ch 2: Arithmetic Expressions (BODMAS)",
+      "Ch 3: A Peek Beyond the Point (decimal numbers)",
+      "Ch 4: Algebraic Expressions",
+      "Ch 5: Intersecting Lines (angles, parallel lines, transversals)",
+      "Ch 6: Number Play",
+      "Ch 7: Triangles (properties, angle sum)",
+      "Ch 8: Fractions (multiplication and division)",
+      "Ch 9: Congruence",
+      "Ch 10: Integers (operations)",
+      "Ch 11: Primes and Factorization",
+      "Ch 12: Beyond the Point (rational numbers on number line)",
+      "Ch 13: Data and Statistics",
+      "Ch 14: Constructions and Tilings",
+      "Ch 15: Equations and Unknowns (linear equations in one variable)"
+    ],
+    "class8_chapters_referenced": [
+      "Ch 1: Squares and Cubes (square roots, cube roots)",
+      "Ch 2: Power Play (laws of exponents)",
+      "Ch 3: A Story of Numbers (rational numbers)",
+      "Ch 4: Quadrilaterals (types, properties, angle sum)",
+      "Ch 5: Number Patterns",
+      "Ch 6: Algebraic Expressions (distributive law, factorisation)",
+      "Ch 7: Proportional Reasoning 1 (ratio and proportion)",
+      "Ch 8: Percentages (profit, loss, simple interest)",
+      "Ch 9: Baudhayana-Pythagoras Theorem",
+      "Ch 10: Proportional Reasoning 2",
+      "Ch 11: Geometric Themes (constructions, circles, geometric proofs)",
+      "Ch 12: Statistics (data, frequency, bar graphs, histograms)",
+      "Ch 13: Linear Equations and Algebra",
+      "Ch 14: Area (triangles, quadrilaterals, composite figures)"
+    ]
+  },
+  "prerequisite_graph": [
+    {
+      "chapter_number": 1,
+      "chapter_name": "Number Systems",
+      "prior_class_prerequisites": [
+        {
+          "class": 6,
+          "chapter_name": "The Other Side of Zero",
+          "reason": "Understanding negative numbers and integers is foundational for working with real numbers on a number line."
+        },
+        {
+          "class": 7,
+          "chapter_name": "Integers",
+          "reason": "Operations with integers are essential before studying real numbers and their properties."
+        },
+        {
+          "class": 7,
+          "chapter_name": "Beyond the Point (Rational Numbers)",
+          "reason": "Rational numbers are the foundational concept for distinguishing irrational numbers and understanding the real number system."
+        },
+        {
+          "class": 8,
+          "chapter_name": "Squares and Cubes",
+          "reason": "Square roots and cube roots are directly used in Chapter 1 for working with irrational numbers."
+        },
+        {
+          "class": 8,
+          "chapter_name": "Power Play",
+          "reason": "Laws of exponents are essential for understanding rational exponents and fractional powers in real numbers."
+        }
+      ],
+      "class9_prerequisites": [],
+      "key_concepts_needed": [
+        "Integer operations (addition, subtraction, multiplication, division)",
+        "Rational numbers and fraction representation (p/q form)",
+        "Perfect squares and square roots",
+        "Perfect cubes and cube roots",
+        "Laws of exponents and power notation",
+        "Number line representation",
+        "Decimal notation and place value",
+        "Divisibility and number properties"
+      ]
+    },
+    {
+      "chapter_number": 2,
+      "chapter_name": "Polynomials",
+      "prior_class_prerequisites": [
+        {
+          "class": 7,
+          "chapter_name": "Algebraic Expressions",
+          "reason": "Algebraic expressions are the foundation for understanding polynomials as special algebraic expressions."
+        },
+        {
+          "class": 7,
+          "chapter_name": "Arithmetic Expressions (BODMAS)",
+          "reason": "Order of operations is essential for evaluating and simplifying polynomial expressions."
+        },
+        {
+          "class": 8,
+          "chapter_name": "Algebraic Expressions",
+          "reason": "Expanding, factorising, and the distributive law are prerequisite skills for working with polynomials."
+        },
+        {
+          "class": 8,
+          "chapter_name": "Linear Equations and Algebra",
+          "reason": "Algebraic manipulation skills from linear equations are needed for polynomial operations and the Factor Theorem."
+        }
+      ],
+      "class9_prerequisites": [
+        {
+          "chapter_number": 1,
+          "chapter_name": "Number Systems",
+          "reason": "Understanding real numbers is necessary since polynomial coefficients and constants are real numbers."
+        }
+      ],
+      "key_concepts_needed": [
+        "Algebraic expressions and variables",
+        "Like and unlike terms",
+        "Addition and subtraction of algebraic expressions",
+        "Multiplication of expressions using distributive law",
+        "Order of operations (BODMAS)",
+        "Substitution of values in expressions",
+        "Real numbers and their operations",
+        "Basic factorisation techniques"
+      ]
+    },
+    {
+      "chapter_number": 3,
+      "chapter_name": "Coordinate Geometry",
+      "prior_class_prerequisites": [
+        {
+          "class": 6,
+          "chapter_name": "Lines and Angles",
+          "reason": "Understanding perpendicular lines and angle concepts is foundational for the Cartesian coordinate system with perpendicular axes."
+        },
+        {
+          "class": 7,
+          "chapter_name": "Intersecting Lines",
+          "reason": "Intersecting and perpendicular lines concepts are needed for understanding coordinate axes and quadrants."
+        }
+      ],
+      "class9_prerequisites": [],
+      "key_concepts_needed": [
+        "Perpendicular lines and right angles",
+        "Distance measurement along a line",
+        "Number line representation (positive and negative)",
+        "Ordered pairs and notation",
+        "Positive and negative directions",
+        "Basic understanding of horizontal and vertical"
+      ]
+    },
+    {
+      "chapter_number": 4,
+      "chapter_name": "Linear Equations in Two Variables",
+      "prior_class_prerequisites": [
+        {
+          "class": 7,
+          "chapter_name": "Equations and Unknowns",
+          "reason": "Simple linear equations in one variable are the foundation for extending to linear equations in two variables."
+        },
+        {
+          "class": 8,
+          "chapter_name": "Linear Equations and Algebra",
+          "reason": "Solving and manipulating linear equations in one variable is essential before working with two variables."
+        }
+      ],
+      "class9_prerequisites": [
+        {
+          "chapter_number": 2,
+          "chapter_name": "Polynomials",
+          "reason": "Understanding algebraic expressions and manipulation is prerequisite for working with linear equations."
+        },
+        {
+          "chapter_number": 3,
+          "chapter_name": "Coordinate Geometry",
+          "reason": "The coordinate plane is essential for graphing solutions of linear equations in two variables."
+        }
+      ],
+      "key_concepts_needed": [
+        "Solving linear equations in one variable",
+        "Algebraic operations and manipulation",
+        "Ordered pairs and the Cartesian coordinate system",
+        "Plotting points on a coordinate plane",
+        "Concept of infinite solutions",
+        "Understanding straight line graphs"
+      ]
+    },
+    {
+      "chapter_number": 5,
+      "chapter_name": "Introduction to Euclid's Geometry",
+      "prior_class_prerequisites": [
+        {
+          "class": 6,
+          "chapter_name": "Lines and Angles",
+          "reason": "Understanding basic geometric elements (points, lines, rays, angles) is foundational for Euclid's definitions and postulates."
+        },
+        {
+          "class": 6,
+          "chapter_name": "Playing with Constructions",
+          "reason": "Basic geometric constructions provide practical experience before formalizing with Euclid's axiomatic approach."
+        },
+        {
+          "class": 7,
+          "chapter_name": "Intersecting Lines",
+          "reason": "Properties of intersecting and parallel lines are relevant to Euclid's geometric framework and postulates."
+        },
+        {
+          "class": 8,
+          "chapter_name": "Geometric Themes",
+          "reason": "Constructions and basic geometric proofs develop the reasoning skills needed for Euclidean axiomatic geometry."
+        }
+      ],
+      "class9_prerequisites": [],
+      "key_concepts_needed": [
+        "Point, line, and plane concepts",
+        "Line segments and rays",
+        "Angle concepts and types",
+        "Perpendicular and parallel lines",
+        "Collinear and non-collinear points",
+        "Basic geometric constructions with compass and straightedge",
+        "Logical reasoning and deductive proof structure",
+        "Equality concepts in geometry"
+      ]
+    },
+    {
+      "chapter_number": 6,
+      "chapter_name": "Lines and Angles",
+      "prior_class_prerequisites": [
+        {
+          "class": 6,
+          "chapter_name": "Lines and Angles",
+          "reason": "Class 6 covers basic angle definitions, line types, and elementary properties that are formally proven and extended in Class 9."
+        },
+        {
+          "class": 7,
+          "chapter_name": "Intersecting Lines",
+          "reason": "Angles formed by intersecting lines, parallel lines, and transversals are prerequisite topics for Class 9 angle theorems."
+        }
+      ],
+      "class9_prerequisites": [
+        {
+          "chapter_number": 5,
+          "chapter_name": "Introduction to Euclid's Geometry",
+          "reason": "Euclidean axioms and the axiomatic method provide the logical framework for formally proving theorems about lines and angles."
+        }
+      ],
+      "key_concepts_needed": [
+        "Acute, right, obtuse, straight, and reflex angles",
+        "Complementary and supplementary angles",
+        "Adjacent angles and linear pairs",
+        "Vertically opposite angles",
+        "Intersecting and non-intersecting (parallel) lines",
+        "Transversals and angle pairs (alternate interior, co-interior, corresponding)",
+        "Axiomatic reasoning and proof structure"
+      ]
+    },
+    {
+      "chapter_number": 7,
+      "chapter_name": "Triangles",
+      "prior_class_prerequisites": [
+        {
+          "class": 6,
+          "chapter_name": "Lines and Angles",
+          "reason": "Understanding angle types, angle pairs, and basic geometric relationships is essential for studying congruence and triangle properties."
+        },
+        {
+          "class": 7,
+          "chapter_name": "Triangles",
+          "reason": "Class 7 covers basic triangle properties and angle sum property; Class 9 builds on these with congruence criteria and formal proofs."
+        },
+        {
+          "class": 7,
+          "chapter_name": "Congruence",
+          "reason": "Introductory congruence concepts from Class 7 are formalized and extended with proofs in Class 9 triangles chapter."
+        },
+        {
+          "class": 8,
+          "chapter_name": "Quadrilaterals",
+          "reason": "Understanding geometric figure properties and the use of symmetry supports learning triangle properties and congruence rules."
+        }
+      ],
+      "class9_prerequisites": [
+        {
+          "chapter_number": 5,
+          "chapter_name": "Introduction to Euclid's Geometry",
+          "reason": "Axiomatic reasoning from Euclid's geometry is required for writing formal triangle congruence proofs."
+        },
+        {
+          "chapter_number": 6,
+          "chapter_name": "Lines and Angles",
+          "reason": "Angle relationships (vertically opposite, supplementary, parallel line angles) are used in triangle proofs."
+        }
+      ],
+      "key_concepts_needed": [
+        "Angle types and angle pair relationships",
+        "Angle sum property of triangles (180°)",
+        "Classification of triangles (scalene, isosceles, equilateral, right-angled)",
+        "Basic triangle congruence intuition",
+        "Parallel lines and transversal angle properties",
+        "Logical reasoning and proof writing",
+        "Understanding of sides opposite to angles",
+        "CPCT (Corresponding Parts of Congruent Triangles)"
+      ]
+    },
+    {
+      "chapter_number": 8,
+      "chapter_name": "Quadrilaterals",
+      "prior_class_prerequisites": [
+        {
+          "class": 6,
+          "chapter_name": "Lines and Angles",
+          "reason": "Properties of parallel lines and angles formed by transversals are fundamental to proving parallelogram theorems."
+        },
+        {
+          "class": 7,
+          "chapter_name": "Intersecting Lines",
+          "reason": "Alternate interior angles and co-interior angles with parallel lines are used directly in quadrilateral proofs."
+        },
+        {
+          "class": 8,
+          "chapter_name": "Quadrilaterals",
+          "reason": "Class 8 introduces types of quadrilaterals and their basic properties; Class 9 extends with formal theorem proofs."
+        }
+      ],
+      "class9_prerequisites": [
+        {
+          "chapter_number": 7,
+          "chapter_name": "Triangles",
+          "reason": "All quadrilateral theorems are proved by dividing quadrilaterals into triangles and applying congruence rules; CPCT is essential."
+        }
+      ],
+      "key_concepts_needed": [
+        "Triangle congruence criteria (SAS, ASA, AAS, SSS, RHS)",
+        "CPCT and its application in proofs",
+        "Properties of parallel lines (alternate interior, co-interior, corresponding angles)",
+        "Angle sum property of quadrilaterals (360°)",
+        "Definitions of parallelogram, rectangle, rhombus, square, trapezium",
+        "Mid-point of a line segment",
+        "Diagonal properties and bisection"
+      ]
+    },
+    {
+      "chapter_number": 9,
+      "chapter_name": "Circles",
+      "prior_class_prerequisites": [
+        {
+          "class": 6,
+          "chapter_name": "Lines and Angles",
+          "reason": "Angle measurement, angle at a point, and angle relationships are foundational for circle theorems about subtended angles."
+        },
+        {
+          "class": 8,
+          "chapter_name": "Quadrilaterals",
+          "reason": "Properties of quadrilaterals are needed for cyclic quadrilateral theorems, which form a major part of the chapter."
+        },
+        {
+          "class": 8,
+          "chapter_name": "Geometric Themes",
+          "reason": "Circle constructions and basic circle properties provide foundational knowledge for formal circle theorems."
+        }
+      ],
+      "class9_prerequisites": [
+        {
+          "chapter_number": 7,
+          "chapter_name": "Triangles",
+          "reason": "Triangle congruence rules and properties are used extensively in proving circle theorems about chords and angles."
+        },
+        {
+          "chapter_number": 6,
+          "chapter_name": "Lines and Angles",
+          "reason": "Angle relationships (linear pair, vertically opposite, supplementary) are used throughout circle theorem proofs."
+        }
+      ],
+      "key_concepts_needed": [
+        "Angle measurement and angles at a point",
+        "Perpendicular bisector and its properties",
+        "Triangle congruence and CPCT",
+        "Angle sum property of triangles",
+        "Definition of chord, arc, and segment of a circle",
+        "Properties of cyclic quadrilaterals (angle sum = 180°)",
+        "Concept of angle in the same segment",
+        "Angle subtended by an arc at centre vs at circumference"
+      ]
+    },
+    {
+      "chapter_number": 10,
+      "chapter_name": "Heron's Formula",
+      "prior_class_prerequisites": [
+        {
+          "class": 6,
+          "chapter_name": "Perimeter and Area",
+          "reason": "Basic understanding of area calculation and perimeter measurement is essential for Heron's formula applications."
+        },
+        {
+          "class": 8,
+          "chapter_name": "Squares and Cubes",
+          "reason": "Square roots and radical operations are necessary to apply Heron's formula, which involves square root calculations."
+        },
+        {
+          "class": 8,
+          "chapter_name": "Area",
+          "reason": "Area formulas for basic shapes and triangle area concepts from Class 8 form the direct foundation for Chapter 10."
+        }
+      ],
+      "class9_prerequisites": [
+        {
+          "chapter_number": 1,
+          "chapter_name": "Number Systems",
+          "reason": "Radical simplification and real number operations are essential for calculating and simplifying Heron's formula expressions."
+        }
+      ],
+      "key_concepts_needed": [
+        "Triangle types and properties",
+        "Perimeter calculation for triangles",
+        "Semi-perimeter concept (s = (a+b+c)/2)",
+        "Square root operations and simplification",
+        "Real number operations",
+        "Algebraic substitution in formulas",
+        "Area of basic triangles using base × height / 2"
+      ]
+    },
+    {
+      "chapter_number": 11,
+      "chapter_name": "Surface Areas and Volumes",
+      "prior_class_prerequisites": [
+        {
+          "class": 6,
+          "chapter_name": "Perimeter and Area",
+          "reason": "Basic area and perimeter formulas for 2D shapes form the foundation for surface area of 3D shapes."
+        },
+        {
+          "class": 8,
+          "chapter_name": "Squares and Cubes",
+          "reason": "Understanding cubes and 3D shape basics is necessary for volume calculations and solid geometry."
+        },
+        {
+          "class": 8,
+          "chapter_name": "Baudhayana-Pythagoras Theorem",
+          "reason": "Pythagoras theorem is directly used to find the slant height of cones: l² = r² + h²."
+        },
+        {
+          "class": 8,
+          "chapter_name": "Area",
+          "reason": "Circular area (πr²) and circumference (2πr) formulas are prerequisite for cone and sphere surface area."
+        }
+      ],
+      "class9_prerequisites": [
+        {
+          "chapter_number": 1,
+          "chapter_name": "Number Systems",
+          "reason": "Real number operations and radical simplification are needed in surface area and volume calculations."
+        }
+      ],
+      "key_concepts_needed": [
+        "Pythagoras theorem: l² = r² + h²",
+        "Circle area (πr²) and circumference (2πr)",
+        "Basic area formulas for 2D shapes (triangle, rectangle, circle)",
+        "Understanding of 3D shapes: cone, sphere, hemisphere",
+        "Radius, diameter, height, and slant height",
+        "Real number and radical simplification",
+        "Substitution into formulas",
+        "Concept of curved vs total surface area"
+      ]
+    },
+    {
+      "chapter_number": 12,
+      "chapter_name": "Statistics",
+      "prior_class_prerequisites": [
+        {
+          "class": 6,
+          "chapter_name": "Data Handling and Presentation",
+          "reason": "Class 6 introduces data handling fundamentals and basic graphs; Class 9 extends these with histograms and frequency distributions."
+        },
+        {
+          "class": 7,
+          "chapter_name": "Data and Statistics",
+          "reason": "Class 7 covers basic statistics and graphical representation; Class 9 formalizes grouped data representation."
+        },
+        {
+          "class": 8,
+          "chapter_name": "Statistics",
+          "reason": "Class 8 introduces frequency distributions and bar graphs; Class 9 directly extends these to histograms and frequency polygons."
+        }
+      ],
+      "class9_prerequisites": [],
+      "key_concepts_needed": [
+        "Bar graph construction and interpretation",
+        "Tally marks and frequency tables",
+        "Class intervals, class width, and class limits",
+        "Class mark (mid-point of class interval)",
+        "Histogram construction and interpretation",
+        "Frequency polygon and its relationship to histograms",
+        "Grouped vs ungrouped data",
+        "Frequency density for unequal class widths",
+        "Data collection and organization"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "chapter_number": 12,
+  "chapter_name": "Statistics",
+  "topic_section": "12.1.B",
+  "topic_name": "Histograms",
+  "hook": {
+    "type": "real_world_example",
+    "content": "A school measures the heights of all 9th-grade students. Heights range from 140 cm to 180 cm, so they group heights into ranges: 140–150 cm, 150–160 cm, 160–170 cm, 170–180 cm. A histogram displays these ranges as connected bars, showing the distribution of heights instantly."
+  },
+  "concept_explanation": {
+    "plain_english": "A histogram is used to show the distribution of continuous data (data that can take any value within a range, like height, weight, or temperature) grouped into class intervals. Unlike bar graphs with separate categories, histograms have touching bars because the data flows continuously from one interval to the next.\n\nKey principle: Area of each bar represents frequency. If all class intervals have the same width, then bar height directly shows frequency. But if class widths are unequal (like 0–10, 10–20, 20–35, 35–50), you must use frequency density: Frequency Density = Frequency / Class Width. Then the height of the bar equals the frequency density, and the area (height × width) correctly shows the frequency.\n\nFor example, if one interval 0–10 has 20 students and another 20–40 has 40 students, the second interval isn't twice as tall because it's twice as wide. The second bar's height = 40 / 20 = 2, while the first bar's height = 20 / 10 = 2—they have equal heights, showing equal density of data.",
+    "key_points": [
+      "Histograms display continuous data grouped into class intervals",
+      "Bars are touching (no gaps) because data is continuous",
+      "For equal class widths: bar height = frequency directly",
+      "For unequal class widths: frequency density = frequency / class width; bar height = frequency density; area of bar = frequency"
+    ]
+  },
+  "ncert_example_walkthrough": {
+    "example_reference": "NCERT Example — Variable Width Histogram",
+    "problem_statement": "The following data shows mathematics scores of 50 students in two sections: 0–20 (5 students), 20–30 (15 students), 30–40 (20 students), 40–50 (7 students), 50–70 (3 students). Draw a histogram with these unequal class widths.",
+    "solution_steps": [
+      "Step 1: Identify class intervals and widths. Intervals: 0–20 (width 20), 20–30 (width 10), 30–40 (width 10), 40–50 (width 10), 50–70 (width 20).",
+      "Step 2: Calculate frequency density. Frequency Density = Frequency / Class Width.",
+      "  - 0–20: 5 / 20 = 0.25",
+      "  - 20–30: 15 / 10 = 1.5",
+      "  - 30–40: 20 / 10 = 2.0",
+      "  - 40–50: 7 / 10 = 0.7",
+      "  - 50–70: 3 / 20 = 0.15",
+      "Step 3: Draw horizontal axis with class intervals (0, 20, 30, 40, 50, 70). Draw vertical axis labeled 'Frequency Density'.",
+      "Step 4: Draw bars with heights equal to frequency density, not frequency. Bar widths match class widths.",
+      "Step 5: Verify areas: Area of 0–20 bar = 0.25 × 20 = 5 ✓; Area of 20–30 = 1.5 × 10 = 15 ✓; and so on."
+    ],
+    "final_answer": "Histogram with 5 bars of varying heights determined by frequency density, not raw frequency."
+  },
+  "common_mistakes": [
+    "Using frequency as bar height when class widths are unequal—this distorts the data! You must use frequency density. A class with width 20 and frequency 20 should not be taller than a class with width 10 and frequency 15.",
+    "Leaving gaps between bars—histograms show continuous data, so bars must touch. If there are gaps, it's a bar graph, not a histogram.",
+    "Confusing area with height—remember, area represents frequency, not height. For unequal widths, always calculate frequency density and use that for height."
+  ],
+  "summary": [
+    "Histograms display continuous grouped data with touching bars",
+    "For equal class widths, use frequency directly for bar height",
+    "For unequal class widths, always use frequency density = frequency / class width for bar height, ensuring area correctly represents frequency"
+  ]
+}

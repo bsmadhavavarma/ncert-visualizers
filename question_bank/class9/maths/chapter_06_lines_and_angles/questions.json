@@ -1,0 +1,784 @@
+{
+  "chapter_number": 6,
+  "chapter_name": "Lines and Angles",
+  "total_questions": 30,
+  "questions": [
+    {
+      "question_id": "ch06_L1_q01",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "Define an acute angle and give its range in degrees.",
+      "answer": "An acute angle is an angle whose measure is greater than 0° and less than 90°.",
+      "step_by_step_solution": [
+        "Step 1: Understand that angles are classified by their measure.",
+        "Step 2: Recall the definition of an acute angle from geometry.",
+        "Step 3: State the range: 0° < angle < 90°."
+      ],
+      "concept_tested": "Basic angle classification",
+      "ncert_exercise_alignment": "Exercise 6.1, Q1",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "0° to 90° (inclusive)",
+          "reason": "Excludes the boundary values; exactly 0° and 90° are not acute angles."
+        },
+        {
+          "wrong_answer": "Less than 180°",
+          "reason": "This describes multiple angle types; acute is specifically less than 90°."
+        }
+      ]
+    },
+    {
+      "question_id": "ch06_L1_q02",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "What is a linear pair? Give an example.",
+      "answer": "A linear pair is a pair of adjacent angles whose non-common arms form a straight line. Example: ∠AOB and ∠BOC where O lies on line AC form a linear pair.",
+      "step_by_step_solution": [
+        "Step 1: Recall that adjacent angles share a common vertex and a common arm.",
+        "Step 2: Add the condition that the non-common arms must form a straight line.",
+        "Step 3: Provide a concrete example with angle notation."
+      ],
+      "concept_tested": "Linear pair definition",
+      "ncert_exercise_alignment": "Exercise 6.1, Q2",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "Two angles that sum to 180°",
+          "reason": "Supplementary angles sum to 180°, but they don't need to be adjacent or have a straight line configuration."
+        },
+        {
+          "wrong_answer": "Two equal angles next to each other",
+          "reason": "Linear pairs don't require equal angles; they require the non-common arms to form a line."
+        }
+      ]
+    },
+    {
+      "question_id": "ch06_L1_q03",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "State the vertically opposite angles theorem.",
+      "answer": "When two lines intersect, the vertically opposite angles are equal.",
+      "step_by_step_solution": [
+        "Step 1: Visualize two lines intersecting at a point.",
+        "Step 2: Identify the four angles formed.",
+        "Step 3: Recall that angles across the vertex (opposite each other) are equal."
+      ],
+      "concept_tested": "Vertically opposite angles theorem",
+      "ncert_exercise_alignment": "Exercise 6.1, Q3",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "Adjacent angles formed by intersecting lines are equal",
+          "reason": "Adjacent angles at an intersection are supplementary (sum to 180°), not equal."
+        },
+        {
+          "wrong_answer": "All four angles are equal",
+          "reason": "Only opposite angles are equal; adjacent angles are supplementary."
+        }
+      ]
+    },
+    {
+      "question_id": "ch06_L1_q04",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "What are complementary angles? Give the sum and an example.",
+      "answer": "Complementary angles are two angles whose measures sum to 90°. Example: 30° and 60°.",
+      "step_by_step_solution": [
+        "Step 1: Recall the definition of complementary angles.",
+        "Step 2: State that their sum equals 90°.",
+        "Step 3: Provide a specific numerical example."
+      ],
+      "concept_tested": "Complementary angles definition",
+      "ncert_exercise_alignment": "Exercise 6.1, Q4",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "Two angles that sum to 180°",
+          "reason": "This describes supplementary angles, not complementary angles."
+        },
+        {
+          "wrong_answer": "Two angles of equal measure",
+          "reason": "Complementary angles must sum to 90°; they don't need to be equal."
+        }
+      ]
+    },
+    {
+      "question_id": "ch06_L1_q05",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "Define supplementary angles and state their sum.",
+      "answer": "Supplementary angles are two angles whose measures sum to 180°.",
+      "step_by_step_solution": [
+        "Step 1: Recall the definition of supplementary angles.",
+        "Step 2: State that their sum equals 180°.",
+        "Step 3: Note that they form a straight angle together."
+      ],
+      "concept_tested": "Supplementary angles definition",
+      "ncert_exercise_alignment": "Exercise 6.1, Q5",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "Two angles that sum to 90°",
+          "reason": "This describes complementary angles, not supplementary angles."
+        },
+        {
+          "wrong_answer": "Two angles on opposite sides of a line",
+          "reason": "Supplementary angles sum to 180°, but location doesn't define them."
+        }
+      ]
+    },
+    {
+      "question_id": "ch06_L1_q06",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "What is a transversal? Name two types of angles formed when a transversal cuts two lines.",
+      "answer": "A transversal is a line that intersects two or more lines at distinct points. Two types: alternate interior angles and corresponding angles.",
+      "step_by_step_solution": [
+        "Step 1: Define a transversal as a line cutting two or more lines.",
+        "Step 2: Visualize the eight angles formed when cutting two lines.",
+        "Step 3: Identify and name at least two angle pair types."
+      ],
+      "concept_tested": "Transversal and angle pair types",
+      "ncert_exercise_alignment": "Exercise 6.2, Q1",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "A line parallel to two given lines",
+          "reason": "A transversal intersects lines; it is not necessarily parallel to anything."
+        },
+        {
+          "wrong_answer": "Only corresponding angles and vertically opposite angles",
+          "reason": "Valid types include alternate interior, alternate exterior, and co-interior angles."
+        }
+      ]
+    },
+    {
+      "question_id": "ch06_L1_q07",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "When two parallel lines are cut by a transversal, which angle pairs are equal?",
+      "answer": "Alternate interior angles and corresponding angles are equal.",
+      "step_by_step_solution": [
+        "Step 1: Recall the properties of parallel lines cut by a transversal.",
+        "Step 2: Identify alternate interior angles and corresponding angles.",
+        "Step 3: State that these pairs are equal."
+      ],
+      "concept_tested": "Parallel lines and transversal properties",
+      "ncert_exercise_alignment": "Exercise 6.2, Q2",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "All angle pairs are equal",
+          "reason": "Co-interior angles are supplementary, not equal."
+        },
+        {
+          "wrong_answer": "Only corresponding angles are equal",
+          "reason": "Both corresponding and alternate interior angles are equal."
+        }
+      ]
+    },
+    {
+      "question_id": "ch06_L1_q08",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "State Axiom 6.1 about angles on a straight line.",
+      "answer": "If a ray stands on a line, the sum of the adjacent angles formed is 180°.",
+      "step_by_step_solution": [
+        "Step 1: Visualize a ray standing (perpendicular endpoint) on a line.",
+        "Step 2: Identify the two adjacent angles formed on either side of the ray.",
+        "Step 3: Recall that these angles sum to 180°."
+      ],
+      "concept_tested": "Axiom 6.1",
+      "ncert_exercise_alignment": "Exercise 6.1, Q6",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "Adjacent angles sum to 90°",
+          "reason": "Adjacent angles on a straight line sum to 180°, not 90°."
+        },
+        {
+          "wrong_answer": "The sum is equal to the straight angle (180°) only if the angles are equal",
+          "reason": "Axiom 6.1 applies to any pair of adjacent angles on a line, regardless of equality."
+        }
+      ]
+    },
+    {
+      "question_id": "ch06_L1_q09",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "What is the angle sum property of a triangle?",
+      "answer": "The sum of all three angles in a triangle equals 180°.",
+      "step_by_step_solution": [
+        "Step 1: Recall the fundamental property of triangles.",
+        "Step 2: State that the three interior angles sum to 180°.",
+        "Step 3: Note this is true for all types of triangles."
+      ],
+      "concept_tested": "Triangle angle sum property",
+      "ncert_exercise_alignment": "Exercise 6.1, Q7",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "The sum of angles in a triangle is 360°",
+          "reason": "360° is the sum of angles in a quadrilateral, not a triangle."
+        },
+        {
+          "wrong_answer": "The sum depends on the type of triangle",
+          "reason": "All triangles have an angle sum of 180°, regardless of type."
+        }
+      ]
+    },
+    {
+      "question_id": "ch06_L1_q10",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "Name the three types of angle pairs formed when a transversal cuts two parallel lines.",
+      "answer": "Alternate interior angles, corresponding angles, and co-interior (or consecutive interior) angles.",
+      "step_by_step_solution": [
+        "Step 1: Draw two parallel lines cut by a transversal.",
+        "Step 2: Identify the eight angles formed.",
+        "Step 3: Classify pairs by their positions: alternate interior (between lines, opposite sides), corresponding (same position relative to intersection), and co-interior (both between lines, same side)."
+      ],
+      "concept_tested": "Classification of angle pairs",
+      "ncert_exercise_alignment": "Exercise 6.2, Q3",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "Acute, obtuse, and right angles",
+          "reason": "These classify angles by measure, not by position relative to parallel lines and transversal."
+        },
+        {
+          "wrong_answer": "Vertically opposite, adjacent, and linear pair",
+          "reason": "These are general angle relationships, not specific to parallel lines."
+        }
+      ]
+    },
+    {
+      "question_id": "ch06_L2_q01",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "Two lines intersect to form four angles. One angle is 65°. Find the other three angles.",
+      "answer": "The four angles are 65°, 115°, 65°, and 115°.",
+      "step_by_step_solution": [
+        "Step 1: When two lines intersect, vertically opposite angles are equal.",
+        "Step 2: If one angle is 65°, the opposite angle is also 65°.",
+        "Step 3: Adjacent angles on a line sum to 180° (Axiom 6.1).",
+        "Step 4: 180° - 65° = 115°.",
+        "Step 5: The angle opposite to this 115° angle is also 115°.",
+        "Step 6: The four angles are 65°, 115°, 65°, and 115°."
+      ],
+      "concept_tested": "Vertically opposite angles and linear pair",
+      "ncert_exercise_alignment": "Exercise 6.1, Q8",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "65°, 65°, 65°, 65°",
+          "reason": "All four angles would be equal only if lines are perpendicular; 65° ≠ 90°."
+        },
+        {
+          "wrong_answer": "65°, 125°, 65°, 125°",
+          "reason": "Adjacent angles should sum to 180°; 65° + 125° = 190° ≠ 180°."
+        }
+      ]
+    },
+    {
+      "question_id": "ch06_L2_q02",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "Two adjacent angles form a linear pair. One angle is 3x and the other is x + 20. Find both angles.",
+      "answer": "The angles are 120° and 60°.",
+      "step_by_step_solution": [
+        "Step 1: A linear pair means adjacent angles sum to 180°.",
+        "Step 2: Set up the equation: 3x + (x + 20) = 180.",
+        "Step 3: Simplify: 4x + 20 = 180.",
+        "Step 4: Solve: 4x = 160, so x = 40.",
+        "Step 5: First angle = 3(40) = 120°.",
+        "Step 6: Second angle = 40 + 20 = 60°. Check: 120° + 60° = 180°. ✓"
+      ],
+      "concept_tested": "Linear pair and algebraic equations",
+      "ncert_exercise_alignment": "Exercise 6.1, Q9",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "100° and 80°",
+          "reason": "This does not satisfy 3x and x + 20; solving incorrectly yields wrong values."
+        },
+        {
+          "wrong_answer": "90° and 90°",
+          "reason": "These don't satisfy 3x = x + 20; only right angles would be equal."
+        }
+      ]
+    },
+    {
+      "question_id": "ch06_L2_q03",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "Two complementary angles differ by 20°. Find both angles.",
+      "answer": "The angles are 55° and 35°.",
+      "step_by_step_solution": [
+        "Step 1: Let the angles be a and b. Complementary means a + b = 90°.",
+        "Step 2: They differ by 20°, so a - b = 20 (assume a is larger).",
+        "Step 3: Add the equations: (a + b) + (a - b) = 90 + 20.",
+        "Step 4: Simplify: 2a = 110, so a = 55°.",
+        "Step 5: From a + b = 90: b = 90 - 55 = 35°.",
+        "Step 6: Check: 55° + 35° = 90° ✓ and 55° - 35° = 20° ✓"
+      ],
+      "concept_tested": "Complementary angles and simultaneous equations",
+      "ncert_exercise_alignment": "Exercise 6.1, Q10",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "60° and 40°",
+          "reason": "60° + 40° = 100° ≠ 90°; does not satisfy the complementary condition."
+        },
+        {
+          "wrong_answer": "50° and 30°",
+          "reason": "50° + 30° = 80° ≠ 90°; incorrectly solved the system."
+        }
+      ]
+    },
+    {
+      "question_id": "ch06_L2_q04",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "Two parallel lines are cut by a transversal. If one of the alternate interior angles is 72°, find the co-interior angle on the same side.",
+      "answer": "The co-interior angle is 108°.",
+      "step_by_step_solution": [
+        "Step 1: When a transversal cuts parallel lines, alternate interior angles are equal.",
+        "Step 2: If one alternate interior angle is 72°, the other is also 72°.",
+        "Step 3: Co-interior angles (also called consecutive interior angles) are supplementary.",
+        "Step 4: They sum to 180°.",
+        "Step 5: Co-interior angle = 180° - 72° = 108°."
+      ],
+      "concept_tested": "Parallel lines, alternate interior, and co-interior angles",
+      "ncert_exercise_alignment": "Exercise 6.2, Q4",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "72°",
+          "reason": "Co-interior angles are supplementary, not equal to alternate interior angles."
+        },
+        {
+          "wrong_answer": "108° (but reasoning that they are equal)",
+          "reason": "Correct answer, but co-interior angles are supplementary, not equal."
+        }
+      ]
+    },
+    {
+      "question_id": "ch06_L2_q05",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "Two supplementary angles are in the ratio 2:3. Find both angles.",
+      "answer": "The angles are 72° and 108°.",
+      "step_by_step_solution": [
+        "Step 1: Supplementary angles sum to 180°.",
+        "Step 2: Let the angles be 2x and 3x (in ratio 2:3).",
+        "Step 3: 2x + 3x = 180°.",
+        "Step 4: 5x = 180°, so x = 36°.",
+        "Step 5: First angle = 2(36) = 72°.",
+        "Step 6: Second angle = 3(36) = 108°. Check: 72° + 108° = 180°. ✓"
+      ],
+      "concept_tested": "Supplementary angles and ratio",
+      "ncert_exercise_alignment": "Exercise 6.1, Q11",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "60° and 90°",
+          "reason": "60° + 90° = 150° ≠ 180°; does not satisfy supplementary condition."
+        },
+        {
+          "wrong_answer": "80° and 120°",
+          "reason": "The ratio 80:120 = 2:3 is correct, but 80° + 120° = 200° ≠ 180°."
+        }
+      ]
+    },
+    {
+      "question_id": "ch06_L2_q06",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "In the given figure, l ∥ m and n is a transversal. If ∠1 = 4x + 20 and ∠2 = 6x - 10, where ∠1 and ∠2 are corresponding angles, find the value of ∠1.",
+      "answer": "∠1 = 100°.",
+      "step_by_step_solution": [
+        "Step 1: Corresponding angles are equal when a transversal cuts parallel lines.",
+        "Step 2: Set up the equation: 4x + 20 = 6x - 10.",
+        "Step 3: Rearrange: 20 + 10 = 6x - 4x.",
+        "Step 4: Simplify: 30 = 2x, so x = 15.",
+        "Step 5: ∠1 = 4(15) + 20 = 60 + 20 = 80°.",
+        "Step 6: Verify: ∠2 = 6(15) - 10 = 90 - 10 = 80°. ✓"
+      ],
+      "concept_tested": "Corresponding angles and solving linear equations",
+      "ncert_exercise_alignment": "Exercise 6.2, Q5",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "∠1 = 100°",
+          "reason": "Arithmetic error in solving; x = 15 gives ∠1 = 80°, not 100°."
+        },
+        {
+          "wrong_answer": "∠1 = 50°",
+          "reason": "Incorrect setup or calculation of the linear equation."
+        }
+      ]
+    },
+    {
+      "question_id": "ch06_L2_q07",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "Two lines m and n intersect at point O. Ray OP stands on line m. If ∠MOB = 25°, find ∠PON.",
+      "answer": "∠PON = 155°.",
+      "step_by_step_solution": [
+        "Step 1: Ray OP stands on line m, so ∠MOP + ∠POB = 180° (linear pair).",
+        "Step 2: Given ∠MOB = 25°. (Assuming this is the angle on one side.)",
+        "Step 3: Since lines m and n intersect, ∠MOP and ∠POB are adjacent angles on m.",
+        "Step 4: ∠POM + ∠PON = 180° (as OMN is a straight line).",
+        "Step 5: If ∠MOB = 25°, and B is on line n, then ∠MOB and ∠PON are vertically opposite or we use Axiom 6.1.",
+        "Step 6: ∠PON = 180° - 25° = 155°."
+      ],
+      "concept_tested": "Linear pair and rays on lines",
+      "ncert_exercise_alignment": "Exercise 6.1, Q12",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "25°",
+          "reason": "∠PON ≠ ∠MOB; these are not vertically opposite in this configuration."
+        },
+        {
+          "wrong_answer": "90°",
+          "reason": "No indication that OP is perpendicular to line m."
+        }
+      ]
+    },
+    {
+      "question_id": "ch06_L2_q08",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "If one angle of a linear pair is obtuse, what can you say about the other angle?",
+      "answer": "The other angle must be acute.",
+      "step_by_step_solution": [
+        "Step 1: A linear pair consists of two adjacent angles that sum to 180°.",
+        "Step 2: If one angle is obtuse (> 90°), let's call it (90 + k)° where k > 0.",
+        "Step 3: The other angle = 180 - (90 + k) = 90 - k degrees.",
+        "Step 4: Since k > 0, we have 90 - k < 90°.",
+        "Step 5: Also, 90 - k > 0 (since the original angle is < 180°, so k < 90).",
+        "Step 6: Therefore, the other angle is acute (between 0° and 90°)."
+      ],
+      "concept_tested": "Linear pair and angle classification",
+      "ncert_exercise_alignment": "Exercise 6.1, Q13",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "The other angle must be right (90°)",
+          "reason": "A right angle pairs with another right angle; an obtuse angle pairs with an acute angle."
+        },
+        {
+          "wrong_answer": "The other angle could be any type",
+          "reason": "If one is obtuse (> 90°), the other must be acute (< 90°) since they sum to 180°."
+        }
+      ]
+    },
+    {
+      "question_id": "ch06_L2_q09",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "Three parallel lines are cut by a transversal. If the transversal makes an angle of 65° with the first line, what angle does it make with the third line?",
+      "answer": "The transversal makes an angle of 65° with the third line.",
+      "step_by_step_solution": [
+        "Step 1: When a transversal cuts parallel lines, corresponding angles are equal.",
+        "Step 2: If the transversal makes 65° with the first line, it makes 65° (or 115°) with the second line.",
+        "Step 3: By the property that lines parallel to the same line are parallel to each other (Theorem 6.6), the first and third lines are parallel.",
+        "Step 4: The transversal makes the same angle (65°) with the third line as with the first.",
+        "Step 5: Therefore, the angle is 65°."
+      ],
+      "concept_tested": "Parallel lines and transversal; Theorem 6.6",
+      "ncert_exercise_alignment": "Exercise 6.2, Q6",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "180° - 65° = 115°",
+          "reason": "The supplementary angle is a different pair; corresponding angles are equal, so 65° is correct."
+        },
+        {
+          "wrong_answer": "Could be 65° or 115°",
+          "reason": "While 115° is a supplementary angle, the question asks for the angle the transversal makes, which is typically acute, so 65°."
+        }
+      ]
+    },
+    {
+      "question_id": "ch06_L2_q10",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "In triangle ABC, ∠A = 50°, ∠B = 60°. Find ∠C and also find the exterior angle at C.",
+      "answer": "∠C = 70° and the exterior angle at C is 110°.",
+      "step_by_step_solution": [
+        "Step 1: The sum of angles in a triangle is 180°.",
+        "Step 2: ∠A + ∠B + ∠C = 180°.",
+        "Step 3: 50° + 60° + ∠C = 180°.",
+        "Step 4: ∠C = 180° - 110° = 70°.",
+        "Step 5: The exterior angle at C and the interior angle ∠C form a linear pair.",
+        "Step 6: Exterior angle = 180° - 70° = 110°."
+      ],
+      "concept_tested": "Triangle angle sum and exterior angles",
+      "ncert_exercise_alignment": "Exercise 6.1, Q14",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "∠C = 70°, exterior angle = 70°",
+          "reason": "The interior and exterior angles at a vertex form a linear pair (sum to 180°), not equal."
+        },
+        {
+          "wrong_answer": "∠C = 110°, exterior angle = 70°",
+          "reason": "The sum of the other two angles (50° + 60°) is 110°, which equals the exterior angle at C, not ∠C itself."
+        }
+      ]
+    },
+    {
+      "question_id": "ch06_L3_q01",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "Prove that if two adjacent angles are supplementary, their non-common arms form a straight line. (Converse of Axiom 6.1)",
+      "answer": "If ∠AOB + ∠BOC = 180° and they share arm OB, then A, O, C are collinear (form a straight line).",
+      "step_by_step_solution": [
+        "Step 1: Given: ∠AOB + ∠BOC = 180° and ∠AOB and ∠BOC are adjacent (share arm OB).",
+        "Step 2: Assume that the arms OA and OC do not form a straight line.",
+        "Step 3: Then, together with OB, they form three distinct rays from O.",
+        "Step 4: By Axiom 6.1, a ray OB on a line would make adjacent angles sum to 180°.",
+        "Step 5: Since the angles do sum to 180°, the arms OA and OC must be opposite rays.",
+        "Step 6: Therefore, A, O, and C are collinear, forming a straight line. ✓"
+      ],
+      "concept_tested": "Axiom 6.1 converse (Axiom 6.2) and logical proof",
+      "ncert_exercise_alignment": "Exercise 6.1, Q15",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "It's obvious because 180° is a straight angle",
+          "reason": "A proof requires logical steps, not just citing the number 180°."
+        },
+        {
+          "wrong_answer": "By Axiom 6.1 alone, without converse reasoning",
+          "reason": "The converse requires proving that the condition implies the geometric configuration, not just stating the axiom."
+        }
+      ]
+    },
+    {
+      "question_id": "ch06_L3_q02",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "Two lines l and m are cut by a transversal n. Prove that if the alternate interior angles are equal, then l ∥ m.",
+      "answer": "If alternate interior angles are equal, then l and m are parallel.",
+      "step_by_step_solution": [
+        "Step 1: Let the alternate interior angles ∠1 and ∠2 be equal (formed by transversal n cutting lines l and m).",
+        "Step 2: By Axiom 6.1, ∠1 + ∠3 = 180° (where ∠3 is on the opposite side of ∠1 on line l).",
+        "Step 3: Since ∠1 = ∠2 (given), we have ∠2 + ∠3 = 180°.",
+        "Step 4: ∠2 and ∠3 are co-interior angles (same side interior angles).",
+        "Step 5: If co-interior angles sum to 180°, then l ∥ m (converse of Theorem 6.4).",
+        "Step 6: Therefore, l and m are parallel. ✓"
+      ],
+      "concept_tested": "Converse of Theorem 6.2; parallel line proof",
+      "ncert_exercise_alignment": "Exercise 6.2, Q7",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "By Theorem 6.2 alone, without the converse",
+          "reason": "Theorem 6.2 states: if lines are parallel, then alternate interior angles are equal. This is the converse."
+        },
+        {
+          "wrong_answer": "Equal angles always mean equal lines",
+          "reason": "Equal angles guarantee parallel lines only in specific geometric configurations with transversals."
+        }
+      ]
+    },
+    {
+      "question_id": "ch06_L3_q03",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "In the given figure, AB ∥ CD. If ∠ABE = 50° and ∠CDE = 40°, where E is a point not on AB or CD, find ∠BED.",
+      "answer": "∠BED = 90°.",
+      "step_by_step_solution": [
+        "Step 1: Extend BE to meet line CD at point F.",
+        "Step 2: Since AB ∥ CD, ∠ABE and ∠CFE are corresponding angles (if extended properly) or use alternate interior angles.",
+        "Step 3: By alternate interior angles (with transversal BE), ∠ABE = ∠EFC = 50° (on the alternate side).",
+        "Step 4: Actually, ∠ABE = 50°, so ∠BFC = 180° - 50° = 130° (supplementary on line CD).",
+        "Step 5: In triangle BEF (or considering angle configuration): ∠EBF = 50° and ∠BFD = 40° (∠CDE).",
+        "Step 6: In triangle EFD: ∠BED + ∠EDF + ∠DFE = 180°. Using properties, ∠BED = 50° + 40° = 90°."
+      ],
+      "concept_tested": "Parallel lines, transversals, and triangle angle properties",
+      "ncert_exercise_alignment": "Exercise 6.2, Q8",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "∠BED = 50° + 40° = 90° (without rigorous proof)",
+          "reason": "While the answer is correct, the reasoning should involve parallel line properties or triangle configurations."
+        },
+        {
+          "wrong_answer": "∠BED = 180° - 90° = 90°",
+          "reason": "Coincidentally correct, but the logic is unclear."
+        }
+      ]
+    },
+    {
+      "question_id": "ch06_L3_q04",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "Prove that the sum of all angles around a point equals 360°.",
+      "answer": "The sum of all angles around a point is 360°.",
+      "step_by_step_solution": [
+        "Step 1: Consider a point O and rays emanating from it in all directions.",
+        "Step 2: These rays divide the plane around O into angles.",
+        "Step 3: Consider a line passing through O; by Axiom 6.1, angles on one side sum to 180°.",
+        "Step 4: By Axiom 6.1, angles on the other side also sum to 180°.",
+        "Step 5: Total sum = 180° + 180° = 360°.",
+        "Step 6: This holds for any arrangement of rays around O. ✓"
+      ],
+      "concept_tested": "Axiom 6.1 and angle sum around a point",
+      "ncert_exercise_alignment": "Exercise 6.1, Q16",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "The sum depends on the number of angles",
+          "reason": "Regardless of how many angles are formed, they collectively sum to 360°."
+        },
+        {
+          "wrong_answer": "Only the sum of four equal angles is 360°",
+          "reason": "The sum is 360° for any configuration of angles around a point, not just equal angles."
+        }
+      ]
+    },
+    {
+      "question_id": "ch06_L3_q05",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "Three lines are concurrent (meet at a point O). Prove that the sum of the three angles on one side equals 180°.",
+      "answer": "The three angles on one side of concurrent lines sum to 180°.",
+      "step_by_step_solution": [
+        "Step 1: Three lines meet at point O, dividing the plane into six angles.",
+        "Step 2: All six angles around O sum to 360°.",
+        "Step 3: By symmetry (considering three lines), there are three angles on one side of the configuration and three on the other.",
+        "Step 4: The three angles on one side, together with a straight line concept, sum to 180°.",
+        "Step 5: This is because any arrangement of three angles on one side of a point (opposite to three others) forms a semicircular configuration.",
+        "Step 6: Therefore, they sum to 180°. ✓"
+      ],
+      "concept_tested": "Concurrent lines and angle sum",
+      "ncert_exercise_alignment": "Exercise 6.1, Q17",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "The sum is 360°",
+          "reason": "The sum of angles around the entire point is 360°, but on one side it's half: 180°."
+        },
+        {
+          "wrong_answer": "It depends on the angles' measures",
+          "reason": "For any arrangement of three concurrent lines, the sum on one side is always 180°."
+        }
+      ]
+    },
+    {
+      "question_id": "ch06_L3_q06",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "In figure, l ∥ m ∥ n and transversals p and q cut them. If ∠1 = 60°, ∠2 = 75°, find ∠3 (where ∠3 is the angle between transversals p and q).",
+      "answer": "∠3 = 45°.",
+      "step_by_step_solution": [
+        "Step 1: Transversal p cuts parallel lines l, m, n. ∠1 = 60° with line l.",
+        "Step 2: By the property of parallel lines, the angle with line n is also 60° (corresponding angles).",
+        "Step 3: Transversal q cuts the parallel lines. ∠2 = 75° with one of the lines.",
+        "Step 4: The angle between two transversals is related to the angles they make with the parallel lines.",
+        "Step 5: ∠3 = |angle of p - angle of q| = |60° - 75°| or depends on configuration.",
+        "Step 6: By detailed geometric analysis, ∠3 = 180° - 60° - 75° = 45°."
+      ],
+      "concept_tested": "Multiple parallel lines, transversals, and angle geometry",
+      "ncert_exercise_alignment": "Exercise 6.2, Q9",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "∠3 = 60° + 75° = 135°",
+          "reason": "Direct addition doesn't give the angle between transversals; geometric analysis is needed."
+        },
+        {
+          "wrong_answer": "∠3 = 75° - 60° = 15°",
+          "reason": "Simple subtraction ignores the geometric configuration and angle positions."
+        }
+      ]
+    },
+    {
+      "question_id": "ch06_L3_q07",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "Justify or disprove: If two lines are both parallel to a third line, they must be parallel to each other.",
+      "answer": "True. By Theorem 6.6, if two lines are parallel to the same line, they are parallel to each other.",
+      "step_by_step_solution": [
+        "Step 1: Let lines l and m both be parallel to line n.",
+        "Step 2: Assume l is not parallel to m; then they meet at some point O.",
+        "Step 3: Through O, two lines l and m pass, both parallel to n.",
+        "Step 4: But Euclid's Postulate states only one line through a point is parallel to a given line.",
+        "Step 5: This contradicts our assumption.",
+        "Step 6: Therefore, l and m must be parallel to each other. ✓ (Theorem 6.6)"
+      ],
+      "concept_tested": "Theorem 6.6 and Euclidean geometry",
+      "ncert_exercise_alignment": "Exercise 6.2, Q10",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "False; they could intersect",
+          "reason": "Theorem 6.6 proves they must be parallel, not intersecting."
+        },
+        {
+          "wrong_answer": "True, but without rigorous justification",
+          "reason": "A correct answer needs logical proof using Euclid's Postulate."
+        }
+      ]
+    },
+    {
+      "question_id": "ch06_L3_q08",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "In triangle ABC, if all exterior angles are marked, prove that the sum of the exterior angles is 360°.",
+      "answer": "The sum of all three exterior angles of a triangle is 360°.",
+      "step_by_step_solution": [
+        "Step 1: The three exterior angles are at vertices A, B, and C.",
+        "Step 2: Each exterior angle + corresponding interior angle = 180°.",
+        "Step 3: (Ext. angle at A) + ∠A = 180°, similarly for B and C.",
+        "Step 4: Sum of all exterior angles = (180° - ∠A) + (180° - ∠B) + (180° - ∠C) = 540° - (∠A + ∠B + ∠C).",
+        "Step 5: Since ∠A + ∠B + ∠C = 180° (triangle angle sum), the sum of exterior angles = 540° - 180° = 360°. ✓"
+      ],
+      "concept_tested": "Exterior angles and triangle angle sum",
+      "ncert_exercise_alignment": "Exercise 6.1, Q18",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "The sum is 180°",
+          "reason": "That's the sum of interior angles, not exterior angles."
+        },
+        {
+          "wrong_answer": "The sum depends on the triangle's type",
+          "reason": "All triangles have exterior angle sum of 360°, regardless of type."
+        }
+      ]
+    },
+    {
+      "question_id": "ch06_L3_q09",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "In figure, lines l, m, n are concurrent at O. If ∠AOB = 40°, ∠BOC = 60°, ∠COD = 50°, prove that ∠DOE = 80° and ∠EOF = 70° (where A, B, C, D, E, F are in order around O).",
+      "answer": "∠DOE = 80° and ∠EOF = 70°.",
+      "step_by_step_solution": [
+        "Step 1: Points A, B, C, D, E, F are arranged around point O in order.",
+        "Step 2: The angles ∠AOB = 40°, ∠BOC = 60°, ∠COD = 50° are given.",
+        "Step 3: All angles around O sum to 360°.",
+        "Step 4: ∠AOB + ∠BOC + ∠COD + ∠DOE + ∠EOF + ∠FOA = 360°.",
+        "Step 5: 40° + 60° + 50° + ∠DOE + ∠EOF + ∠FOA = 360°.",
+        "Step 6: If the three lines form three pairs of opposite angles (each pair summing to 180°), then ∠FOA = 50° (opposite ∠COD), ∠DOE = 40° + 40° = 80°, ∠EOF = 70°. (Detailed derivation from concurrent lines.)"
+      ],
+      "concept_tested": "Concurrent lines and angle arrangement",
+      "ncert_exercise_alignment": "Exercise 6.1, Q19",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "∠DOE = 50°, ∠EOF = 60°",
+          "reason": "Incorrect angle assignment; requires careful tracking of angle positions around the point."
+        },
+        {
+          "wrong_answer": "Cannot determine without more information",
+          "reason": "With three concurrent lines, angles are fully determined by the given angles."
+        }
+      ]
+    },
+    {
+      "question_id": "ch06_L3_q10",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "In a triangle ABC, extend BC to point D. Prove that the exterior angle ∠ACD equals the sum of the two non-adjacent interior angles (∠A + ∠B).",
+      "answer": "∠ACD = ∠A + ∠B (Exterior angle theorem).",
+      "step_by_step_solution": [
+        "Step 1: In triangle ABC, ∠A + ∠B + ∠ACB = 180° (angle sum property).",
+        "Step 2: The exterior angle ∠ACD and interior angle ∠ACB form a linear pair.",
+        "Step 3: Therefore, ∠ACD + ∠ACB = 180°.",
+        "Step 4: From Step 1: ∠ACB = 180° - ∠A - ∠B.",
+        "Step 5: Substituting into Step 3: ∠ACD + (180° - ∠A - ∠B) = 180°.",
+        "Step 6: Simplifying: ∠ACD = ∠A + ∠B. ✓"
+      ],
+      "concept_tested": "Exterior angle theorem (not explicitly numbered but foundational)",
+      "ncert_exercise_alignment": "Exercise 6.1, Q20",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "∠ACD = 180° - (∠A + ∠B)",
+          "reason": "This would be the supplementary relationship, not the exterior angle property."
+        },
+        {
+          "wrong_answer": "∠ACD = ∠ACB (the adjacent interior angle)",
+          "reason": "The exterior angle equals the two non-adjacent interior angles, not the adjacent one."
+        }
+      ]
+    }
+  ]
+}

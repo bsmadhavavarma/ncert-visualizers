@@ -1,0 +1,42 @@
+{
+  "chapter_number": 6,
+  "chapter_name": "Lines and Angles",
+  "topic_section": "6.2",
+  "topic_name": "Basic Terms and Definitions",
+  "hook": {
+    "type": "real_world_example",
+    "content": "When carpenters build a shelf, they check that it's level (perpendicular to gravity) and that two rails are parallel (never meeting). When architects design buildings, they work with rays of light and angles of sight. Understanding angles and lines isn't just abstract math—it's the language of construction, design, and how we measure space."
+  },
+  "concept_explanation": {
+    "plain_english": "Lines and angles are the building blocks of shapes and spatial relationships. A line segment is a piece of a line with two endpoints—like a ruler with fixed ends. A ray starts at one point and extends forever in one direction, like a beam of light from a flashlight. When points lie on the same line, we call them collinear; if they don't, they're non-collinear.\n\nAngles measure the opening between two rays that share a starting point. A tiny opening is an acute angle (less than 90°). A perfect corner is a right angle (exactly 90°). A wider opening is an obtuse angle (between 90° and 180°). A straight line creates a straight angle (180°), and if you go past that, you get a reflex angle (between 180° and 360°). When two angles add to 90°, they're complementary. When they add to 180°, they're supplementary. Adjacent angles share a side and a vertex. A linear pair is two adjacent angles whose other sides form a straight line—always supplementary.\n\nThese definitions are the vocabulary for discussing how lines meet, how shapes are formed, and how to solve geometry problems. Every concept builds on understanding what these terms mean precisely.",
+    "key_points": [
+      "Line segment: part of a line with two fixed endpoints; ray: starts at a point and extends infinitely in one direction",
+      "Collinear points all lie on the same line; non-collinear points do not",
+      "Angles are measured in degrees: acute (<90°), right (=90°), obtuse (90°–180°), straight (=180°), reflex (180°–360°)",
+      "Complementary angles sum to 90°; supplementary angles sum to 180°",
+      "Adjacent angles share a vertex and a side; a linear pair is two adjacent angles forming a straight line (always sum to 180°)"
+    ]
+  },
+  "ncert_example_walkthrough": {
+    "example_reference": "NCERT Exercise 6.1 (Representative Example)",
+    "problem_statement": "Identify and name the line segments, rays, and angles in a diagram where point O is the center and rays extend in multiple directions.",
+    "solution_steps": [
+      "Identify all line segments by locating pairs of endpoints; name them with two capital letters (e.g., AB, CD)",
+      "Identify all rays by noting a starting point and the direction; name them with the starting point first and another point on the ray (e.g., OA, OB)",
+      "Identify all angles by finding pairs of rays with a common vertex; name them with three letters, vertex in the middle (e.g., ∠AOB)",
+      "Classify each angle as acute, right, obtuse, or straight by comparing its measure to 90° and 180°"
+    ],
+    "final_answer": "Systematic naming: line segments use two endpoints; rays use starting point + direction point; angles use three letters with vertex in the middle. Classification follows from angle measurement."
+  },
+  "common_mistakes": [
+    "Confusing rays with line segments: a ray has one fixed endpoint and extends infinitely; a segment has two endpoints. Ray AB is different from ray BA (different starting points).",
+    "Mixing up complementary and supplementary: complementary sums to 90° (think 'c for corner'), supplementary sums to 180° (think 's for straight line'). Use this memory trick to avoid swapping them.",
+    "Thinking adjacent angles must be equal: adjacent angles simply share a vertex and side—they can be any size. Only when they form a linear pair do they sum to 180°."
+  ],
+  "summary": [
+    "Line segments have two fixed endpoints; rays have one endpoint and extend infinitely; lines extend infinitely in both directions",
+    "Angles are classified by size: acute (0°–90°), right (90°), obtuse (90°–180°), straight (180°), reflex (180°–360°)",
+    "Complementary angles sum to 90°; supplementary angles sum to 180°; adjacent angles share a vertex and one side",
+    "A linear pair is always supplementary (sums to 180°) because the two sides form a straight line"
+  ]
+}

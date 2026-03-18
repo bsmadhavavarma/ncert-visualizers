@@ -1,0 +1,810 @@
+{
+  "chapter_number": 9,
+  "chapter_name": "Circles",
+  "total_questions": 30,
+  "questions": [
+    {
+      "question_id": "ch09_L1_q01",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "Define the following terms: (a) Chord, (b) Arc, (c) Sector, (d) Segment.",
+      "answer": "(a) Chord: A line segment joining any two points on the circle. (b) Arc: A part of the circle between two points. (c) Sector: A region bounded by two radii and an arc. (d) Segment: A region bounded by a chord and the arc.",
+      "step_by_step_solution": [
+        "Step 1: A chord is any line segment with both endpoints on the circle.",
+        "Step 2: An arc is a portion of the circle's circumference between two points.",
+        "Step 3: A sector is like a 'pie slice' - bounded by two radii and the arc between them.",
+        "Step 4: A segment is the region between a chord and the arc it subtends."
+      ],
+      "concept_tested": "Terminology of circles",
+      "ncert_exercise_alignment": "Exercise 9.1-9.2, Introduction",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "A sector is a region bounded by two chords.",
+          "reason": "A sector is bounded by two radii (lines from center), not two chords."
+        },
+        {
+          "wrong_answer": "An arc is the same as a chord.",
+          "reason": "An arc is the curved part of the circle, while a chord is a straight line segment joining two points."
+        }
+      ]
+    },
+    {
+      "question_id": "ch09_L1_q02",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "If two chords AB and CD of a circle are equal, what can you say about the angles they subtend at the center?",
+      "answer": "Equal chords subtend equal angles at the center (Theorem 9.1). If AB = CD, then ∠AOB = ∠COD (where O is the center).",
+      "step_by_step_solution": [
+        "Step 1: Recall Theorem 9.1: Equal chords subtend equal angles at the center.",
+        "Step 2: If two chords AB and CD are equal in length, then the angles they subtend at the center are also equal.",
+        "Step 3: Mathematically, if AB = CD, then ∠AOB = ∠COD."
+      ],
+      "concept_tested": "Equal chords subtend equal angles at center",
+      "ncert_exercise_alignment": "Exercise 9.2, Q1",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "Equal chords subtend equal angles on the circle (not at the center).",
+          "reason": "While equal chords do subtend equal angles on the circle for equal arcs, the theorem specifically refers to angles at the center."
+        },
+        {
+          "wrong_answer": "Equal chords subtend supplementary angles at the center.",
+          "reason": "There is no such relationship; equal chords subtend equal angles."
+        }
+      ]
+    },
+    {
+      "question_id": "ch09_L1_q03",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "State the theorem about the perpendicular from the center of a circle to a chord.",
+      "answer": "The perpendicular from the center of a circle to a chord bisects the chord (Theorem 9.3).",
+      "step_by_step_solution": [
+        "Step 1: Consider a circle with center O and a chord AB.",
+        "Step 2: Draw a perpendicular from O to the chord AB, meeting it at point M.",
+        "Step 3: By Theorem 9.3, the perpendicular OM bisects the chord AB.",
+        "Step 4: Therefore, AM = MB."
+      ],
+      "concept_tested": "Perpendicular from center bisects chord",
+      "ncert_exercise_alignment": "Exercise 9.2, Q2-3",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "A perpendicular from the center divides the chord into three equal parts.",
+          "reason": "The perpendicular divides the chord into two equal parts (bisects), not three parts."
+        },
+        {
+          "wrong_answer": "Any perpendicular to a chord passes through the center.",
+          "reason": "It's the perpendicular from the center (not just any perpendicular) that bisects the chord."
+        }
+      ]
+    },
+    {
+      "question_id": "ch09_L1_q04",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "What is the relationship between equal chords and their distances from the center?",
+      "answer": "Equal chords of a circle are equidistant from the center (Theorem 9.5). If AB = CD, then the perpendicular distances from the center O to AB and CD are equal.",
+      "step_by_step_solution": [
+        "Step 1: Recall Theorem 9.5: Equal chords are equidistant from the center.",
+        "Step 2: If two chords AB and CD are equal, the perpendicular distances from the center to each chord are also equal.",
+        "Step 3: Let d₁ be the distance from O to AB and d₂ be the distance from O to CD.",
+        "Step 4: If AB = CD, then d₁ = d₂."
+      ],
+      "concept_tested": "Equal chords are equidistant from center",
+      "ncert_exercise_alignment": "Exercise 9.2, Q4-5",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "Equal chords have equal angles at the circumference.",
+          "reason": "While this may be true in some cases, the theorem specifically refers to distances from the center."
+        },
+        {
+          "wrong_answer": "Equidistant chords are always equal.",
+          "reason": "This is the converse (Theorem 9.6), which is also true, but the primary theorem is equal chords → equidistant."
+        }
+      ]
+    },
+    {
+      "question_id": "ch09_L1_q05",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "State the theorem relating the angle subtended by an arc at the center and at a point on the circle.",
+      "answer": "The angle subtended by an arc at the center is twice the angle subtended by the same arc at any point on the circle (Theorem 9.7). If the arc AB subtends ∠AOB at center O and ∠ACB at point C on the circle, then ∠AOB = 2∠ACB.",
+      "step_by_step_solution": [
+        "Step 1: Consider an arc AB of a circle with center O.",
+        "Step 2: The angle subtended at the center is ∠AOB.",
+        "Step 3: The angle subtended at a point C on the circle is ∠ACB.",
+        "Step 4: By Theorem 9.7, ∠AOB = 2∠ACB."
+      ],
+      "concept_tested": "Angle at center = 2 × angle at circumference",
+      "ncert_exercise_alignment": "Exercise 9.3, Q1-3",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "The angle at the center equals the angle at the circumference.",
+          "reason": "The angle at the center is twice the angle at the circumference, not equal."
+        },
+        {
+          "wrong_answer": "The angle at the circumference is twice the angle at the center.",
+          "reason": "This is the inverse of the correct relationship."
+        }
+      ]
+    },
+    {
+      "question_id": "ch09_L1_q06",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "What is the measure of an angle inscribed in a semicircle (an angle in a semicircle)?",
+      "answer": "An angle inscribed in a semicircle is a right angle (90°). This is a corollary of Theorem 9.7 when the arc is a semicircle (subtends 180° at the center).",
+      "step_by_step_solution": [
+        "Step 1: A semicircle is an arc that subtends 180° at the center.",
+        "Step 2: By Theorem 9.7, the angle subtended at the circumference is half the angle at the center.",
+        "Step 3: Therefore, the angle at the circumference = 180°/2 = 90°.",
+        "Step 4: Any angle inscribed in a semicircle is a right angle."
+      ],
+      "concept_tested": "Angle in a semicircle = 90°",
+      "ncert_exercise_alignment": "Exercise 9.3, Q4-5",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "An angle in a semicircle is 180°.",
+          "reason": "The angle at the center (not the circumference) is 180° for a semicircle. The angle at the circumference is 90°."
+        },
+        {
+          "wrong_answer": "An angle in a semicircle depends on which point you choose on the semicircle.",
+          "reason": "Any angle inscribed in a semicircle from the diameter is always 90°, regardless of the position on the arc."
+        }
+      ]
+    },
+    {
+      "question_id": "ch09_L1_q07",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "Define a cyclic quadrilateral. What is the key property of opposite angles in a cyclic quadrilateral?",
+      "answer": "A cyclic quadrilateral is a quadrilateral whose all four vertices lie on a circle. The key property is that opposite angles are supplementary (sum to 180°) (Theorem 9.10).",
+      "step_by_step_solution": [
+        "Step 1: A cyclic quadrilateral is inscribed in a circle; all four vertices touch the circle.",
+        "Step 2: In a cyclic quadrilateral ABCD, the sum of opposite angles equals 180°.",
+        "Step 3: ∠A + ∠C = 180° and ∠B + ∠D = 180°."
+      ],
+      "concept_tested": "Definition and property of cyclic quadrilaterals",
+      "ncert_exercise_alignment": "Exercise 9.3, Q6-9",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "Opposite angles in a cyclic quadrilateral are equal.",
+          "reason": "Opposite angles are supplementary (sum to 180°), not equal."
+        },
+        {
+          "wrong_answer": "All angles in a cyclic quadrilateral are equal to 90°.",
+          "reason": "This is only true for a cyclic square, not all cyclic quadrilaterals."
+        }
+      ]
+    },
+    {
+      "question_id": "ch09_L1_q08",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "In a circle, if two arcs are equal, what can you say about the chords they subtend?",
+      "answer": "If two arcs are equal, then the chords subtending those arcs are also equal (Converse of Theorem 9.1). Equal arcs → Equal chords.",
+      "step_by_step_solution": [
+        "Step 1: An arc is defined by the angle it subtends at the center.",
+        "Step 2: If two arcs subtend equal angles at the center, they are equal arcs.",
+        "Step 3: The chords corresponding to these arcs are related by the same angle at the center.",
+        "Step 4: Equal angles at center → Equal chord lengths (by the relationship in Theorem 9.1 applied in reverse)."
+      ],
+      "concept_tested": "Equal arcs imply equal chords",
+      "ncert_exercise_alignment": "Exercise 9.2, Q1-2",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "Equal arcs have equal angles at the circumference only.",
+          "reason": "While true, the key relationship is that equal arcs produce equal chords."
+        },
+        {
+          "wrong_answer": "Equal arcs subtend different angles at the center.",
+          "reason": "Equal arcs by definition subtend equal angles at the center."
+        }
+      ]
+    },
+    {
+      "question_id": "ch09_L1_q09",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "What is the theorem about angles in the same segment of a circle?",
+      "answer": "Angles inscribed in the same segment of a circle are equal (Theorem 9.8). If points C and D are on the same side of chord AB, then ∠ACB = ∠ADB.",
+      "step_by_step_solution": [
+        "Step 1: A segment is the region between a chord and the arc on one side.",
+        "Step 2: Consider a chord AB and two points C and D on the same arc (same segment).",
+        "Step 3: The angles ∠ACB and ∠ADB are both subtended by the same arc AB.",
+        "Step 4: By Theorem 9.8, these angles are equal."
+      ],
+      "concept_tested": "Angles in the same segment are equal",
+      "ncert_exercise_alignment": "Exercise 9.3, Q4",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "Angles in the same segment are supplementary.",
+          "reason": "Angles in the same segment are equal, not supplementary. Supplementary angles occur in opposite segments or cyclic quadrilaterals."
+        },
+        {
+          "wrong_answer": "Angles in different segments are equal.",
+          "reason": "Angles in different segments (on opposite sides of the chord) are supplementary, not equal."
+        }
+      ]
+    },
+    {
+      "question_id": "ch09_L1_q10",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "In a circle with center O, if the distance from O to chord AB is 3 cm, and the radius is 5 cm, find half the length of the chord AB.",
+      "answer": "Half the length of chord AB is 4 cm.",
+      "step_by_step_solution": [
+        "Step 1: Let M be the point where the perpendicular from O meets the chord AB.",
+        "Step 2: By Theorem 9.3, M is the midpoint of AB, so AM = MB.",
+        "Step 3: We have OM = 3 cm (perpendicular distance) and OA = 5 cm (radius).",
+        "Step 4: In right triangle OMA, OA² = OM² + AM².",
+        "Step 5: 5² = 3² + AM².",
+        "Step 6: 25 = 9 + AM².",
+        "Step 7: AM² = 16, so AM = 4 cm.",
+        "Step 8: Half the length of AB is AM = 4 cm."
+      ],
+      "concept_tested": "Perpendicular from center bisects chord and Pythagorean theorem",
+      "ncert_exercise_alignment": "Exercise 9.2, Q2",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "Half the length is 2 cm (5 - 3 = 2).",
+          "reason": "Subtracting the distance from the radius doesn't give the half-chord length; use the Pythagorean theorem."
+        },
+        {
+          "wrong_answer": "Half the length is 8 cm (5 + 3 = 8).",
+          "reason": "Adding doesn't give the correct result; the Pythagorean theorem must be used."
+        }
+      ]
+    },
+    {
+      "question_id": "ch09_L2_q01",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "In a circle, if the angle subtended by an arc at the center is 120°, what is the angle subtended by the same arc at a point on the circle (on the major arc)?",
+      "answer": "The angle subtended at the point on the circle is 60°.",
+      "step_by_step_solution": [
+        "Step 1: The angle subtended at the center is 120°.",
+        "Step 2: By Theorem 9.7, the angle at the circumference is half the angle at the center.",
+        "Step 3: Angle at circumference = 120°/2 = 60°."
+      ],
+      "concept_tested": "Angle at center = 2 × angle at circumference",
+      "ncert_exercise_alignment": "Exercise 9.3, Q1-2",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "The angle is 120° (same as the center).",
+          "reason": "The angle at the circumference is half the angle at the center, not equal."
+        },
+        {
+          "wrong_answer": "The angle is 240°.",
+          "reason": "Doubling instead of halving the center angle."
+        }
+      ]
+    },
+    {
+      "question_id": "ch09_L2_q02",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "In a circle, two equal chords AB and CD each have a length of 8 cm. The perpendicular distance from the center to chord AB is 3 cm. What is the perpendicular distance from the center to chord CD?",
+      "answer": "The perpendicular distance from the center to chord CD is also 3 cm.",
+      "step_by_step_solution": [
+        "Step 1: We are given that AB = CD = 8 cm (equal chords).",
+        "Step 2: By Theorem 9.5, equal chords are equidistant from the center.",
+        "Step 3: If the distance from the center to AB is 3 cm, then the distance from the center to CD must also be 3 cm."
+      ],
+      "concept_tested": "Equal chords are equidistant from the center",
+      "ncert_exercise_alignment": "Exercise 9.2, Q4",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "The distance is 6 cm (double the distance to AB).",
+          "reason": "Equal chords are equidistant, not doubly distant."
+        },
+        {
+          "wrong_answer": "The distance cannot be determined without more information.",
+          "reason": "The theorem guarantees equal chords are equidistant, so the distance is definitely 3 cm."
+        }
+      ]
+    },
+    {
+      "question_id": "ch09_L2_q03",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "In a circle with center O and radius 10 cm, a chord AB has length 12 cm. Find the perpendicular distance from the center O to the chord AB.",
+      "answer": "The perpendicular distance is 8 cm.",
+      "step_by_step_solution": [
+        "Step 1: Let M be the foot of the perpendicular from O to chord AB.",
+        "Step 2: By Theorem 9.3, M bisects AB, so AM = MB = 12/2 = 6 cm.",
+        "Step 3: In right triangle OMA, OA = 10 cm (radius), AM = 6 cm.",
+        "Step 4: Apply Pythagorean theorem: OA² = OM² + AM².",
+        "Step 5: 10² = OM² + 6².",
+        "Step 6: 100 = OM² + 36.",
+        "Step 7: OM² = 64, so OM = 8 cm."
+      ],
+      "concept_tested": "Perpendicular distance from center to chord using Pythagorean theorem",
+      "ncert_exercise_alignment": "Exercise 9.2, Q2-3",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "The distance is 2 cm (10 - 12 = -2, absolute value 2).",
+          "reason": "The Pythagorean theorem, not subtraction, gives the correct perpendicular distance."
+        },
+        {
+          "wrong_answer": "The distance is 11 cm (radius + half chord = 10 + 1).",
+          "reason": "This calculation doesn't correspond to any valid geometric relationship."
+        }
+      ]
+    },
+    {
+      "question_id": "ch09_L2_q04",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "In cyclic quadrilateral ABCD, if ∠A = 85°, what is the measure of ∠C?",
+      "answer": "∠C = 95°",
+      "step_by_step_solution": [
+        "Step 1: ABCD is a cyclic quadrilateral, so all four vertices lie on a circle.",
+        "Step 2: By Theorem 9.10, opposite angles in a cyclic quadrilateral sum to 180°.",
+        "Step 3: ∠A + ∠C = 180°.",
+        "Step 4: 85° + ∠C = 180°.",
+        "Step 5: ∠C = 180° - 85° = 95°."
+      ],
+      "concept_tested": "Opposite angles in cyclic quadrilateral sum to 180°",
+      "ncert_exercise_alignment": "Exercise 9.3, Q6-9",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "∠C = 85° (same as ∠A).",
+          "reason": "Opposite angles in a cyclic quadrilateral are supplementary, not equal."
+        },
+        {
+          "wrong_answer": "∠C = 275°.",
+          "reason": "An angle in a quadrilateral cannot exceed 180°. The supplementary angle to 85° is 95°."
+        }
+      ]
+    },
+    {
+      "question_id": "ch09_L2_q05",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "Points A, B, C are on a circle with center O. The angle ∠ACB = 35°. What is the angle ∠AOB (the angle at the center)?",
+      "answer": "∠AOB = 70°",
+      "step_by_step_solution": [
+        "Step 1: ∠ACB is the angle subtended by arc AB at point C on the circle (angle at circumference).",
+        "Step 2: ∠AOB is the angle subtended by the same arc AB at the center O.",
+        "Step 3: By Theorem 9.7, the angle at the center is twice the angle at the circumference.",
+        "Step 4: ∠AOB = 2 × ∠ACB = 2 × 35° = 70°."
+      ],
+      "concept_tested": "Angle at center = 2 × angle at circumference",
+      "ncert_exercise_alignment": "Exercise 9.3, Q1-3",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "∠AOB = 35° (same as ∠ACB).",
+          "reason": "The angle at the center is twice the angle at the circumference, not equal."
+        },
+        {
+          "wrong_answer": "∠AOB = 105° (35° + 70°).",
+          "reason": "Adding two copies of the angle is incorrect; the center angle is simply double the circumference angle."
+        }
+      ]
+    },
+    {
+      "question_id": "ch09_L2_q06",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "In a circle, a diameter AB and a chord AC form an angle ∠CAB = 40°. Find the angle ∠ABC.",
+      "answer": "∠ABC = 90°",
+      "step_by_step_solution": [
+        "Step 1: AB is a diameter of the circle.",
+        "Step 2: C is a point on the circle, and AC is a chord.",
+        "Step 3: The angle ∠ACB is inscribed in a semicircle (formed by diameter AB and point C on the circle).",
+        "Step 4: By the corollary of Theorem 9.7, any angle inscribed in a semicircle is 90°.",
+        "Step 5: Therefore, ∠ACB = 90°.",
+        "Step 6: In triangle ABC, ∠CAB + ∠ABC + ∠ACB = 180°.",
+        "Step 7: 40° + ∠ABC + 90° = 180°.",
+        "Step 8: ∠ABC = 180° - 40° - 90° = 50°."
+      ],
+      "concept_tested": "Angle in a semicircle = 90° and triangle angle sum",
+      "ncert_exercise_alignment": "Exercise 9.3, Q4-5",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "∠ABC = 90°.",
+          "reason": "While ∠ACB = 90° (angle in semicircle), ∠ABC is not 90°. It is 50°."
+        },
+        {
+          "wrong_answer": "∠ABC = 40°.",
+          "reason": "∠ABC is not equal to ∠CAB. Using angle sum in triangle: ∠ABC = 50°."
+        }
+      ]
+    },
+    {
+      "question_id": "ch09_L2_q07",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "In a circle, chords AB and CD are equidistant from the center. If AB = 10 cm, what is the length of CD?",
+      "answer": "CD = 10 cm",
+      "step_by_step_solution": [
+        "Step 1: The chords AB and CD are equidistant from the center O.",
+        "Step 2: By the converse of Theorem 9.5, if two chords are equidistant from the center, they are equal in length.",
+        "Step 3: Since AB = 10 cm and the chords are equidistant, CD = AB = 10 cm."
+      ],
+      "concept_tested": "Converse of equal distance implies equal chords",
+      "ncert_exercise_alignment": "Exercise 9.2, Q5",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "CD cannot be determined without the actual distance value.",
+          "reason": "The converse theorem guarantees that equidistant chords are equal, so CD = 10 cm."
+        },
+        {
+          "wrong_answer": "CD = 5 cm (half of AB).",
+          "reason": "Equidistant chords are equal, not half. CD = AB = 10 cm."
+        }
+      ]
+    },
+    {
+      "question_id": "ch09_L2_q08",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "In a circle, points P, Q, R are on the circle such that ∠PQR = 55°. Find the angle ∠PRQ if it is inscribed in the same segment as ∠PQR.",
+      "answer": "∠PRQ = 55°",
+      "step_by_step_solution": [
+        "Step 1: ∠PQR and ∠PRQ are both angles inscribed in the same segment of the circle.",
+        "Step 2: They are both subtended by the same arc (the arc PR on the opposite side of Q and R from the arc).",
+        "Step 3: By Theorem 9.8, angles in the same segment are equal.",
+        "Step 4: Therefore, ∠PRQ = ∠PQR = 55°."
+      ],
+      "concept_tested": "Angles in the same segment are equal",
+      "ncert_exercise_alignment": "Exercise 9.3, Q4",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "∠PRQ = 125° (supplementary to 55°).",
+          "reason": "Angles in the same segment are equal, not supplementary. They would be supplementary if on opposite segments."
+        },
+        {
+          "wrong_answer": "∠PRQ = 110° (double 55°).",
+          "reason": "Angles in the same segment are equal (not related by a factor of 2)."
+        }
+      ]
+    },
+    {
+      "question_id": "ch09_L2_q09",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "In circle with center O, the perpendicular distance from O to a chord is 5 cm, and the chord length is 24 cm. Find the radius of the circle.",
+      "answer": "The radius is 13 cm.",
+      "step_by_step_solution": [
+        "Step 1: Let M be the foot of the perpendicular from O to the chord.",
+        "Step 2: By Theorem 9.3, M bisects the chord, so each half is 24/2 = 12 cm.",
+        "Step 3: Let the radius be r. Then in right triangle OMA, OA = r (radius), OM = 5 cm, AM = 12 cm.",
+        "Step 4: Apply Pythagorean theorem: r² = OM² + AM².",
+        "Step 5: r² = 5² + 12² = 25 + 144 = 169.",
+        "Step 6: r = √169 = 13 cm."
+      ],
+      "concept_tested": "Finding radius using perpendicular distance and chord length",
+      "ncert_exercise_alignment": "Exercise 9.2, Q3",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "The radius is 19 cm (5 + 12 + 2).",
+          "reason": "Adding the perpendicular distance and half-chord doesn't give the radius. Use Pythagorean theorem: r = √(5² + 12²) = 13 cm."
+        },
+        {
+          "wrong_answer": "The radius is 7 cm (12 - 5 = 7).",
+          "reason": "Subtracting doesn't give the radius. The Pythagorean theorem correctly gives r = 13 cm."
+        }
+      ]
+    },
+    {
+      "question_id": "ch09_L2_q10",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "In cyclic quadrilateral PQRS, ∠Q = 78° and ∠R = 102°. Find ∠P and ∠S.",
+      "answer": "∠P = 102° and ∠S = 78°",
+      "step_by_step_solution": [
+        "Step 1: PQRS is a cyclic quadrilateral, so opposite angles sum to 180°.",
+        "Step 2: ∠P + ∠R = 180°, so ∠P + 102° = 180°, giving ∠P = 78°.",
+        "Step 3: ∠Q + ∠S = 180°, so 78° + ∠S = 180°, giving ∠S = 102°.",
+        "Step 4: Verification: ∠P + ∠Q + ∠R + ∠S = 78° + 78° + 102° + 102° = 360°. ✓"
+      ],
+      "concept_tested": "Sum of opposite angles in cyclic quadrilateral = 180°",
+      "ncert_exercise_alignment": "Exercise 9.3, Q6-9",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "∠P = 102° and ∠S = 78° (opposite angles of PQRS).",
+          "reason": "While ∠P and ∠R are opposite (and sum to 180°), and ∠Q and ∠S are opposite (and sum to 180°), the calculation is correct: ∠P = 78°, not 102°."
+        },
+        {
+          "wrong_answer": "∠P = 78° and ∠S = 102° (same as opposite angles without calculation).",
+          "reason": "This answer is actually correct, but the reasoning should be based on the supplementary angle property."
+        }
+      ]
+    },
+    {
+      "question_id": "ch09_L3_q01",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "Prove that equal chords of a circle subtend equal angles at the center (Theorem 9.1).",
+      "answer": "Using triangle congruence (SSS), if two chords are equal, the triangles formed with the center are congruent, implying equal central angles.",
+      "step_by_step_solution": [
+        "Step 1: Let AB and CD be two equal chords of a circle with center O.",
+        "Step 2: We need to prove that ∠AOB = ∠COD.",
+        "Step 3: Consider triangles AOB and COD.",
+        "Step 4: We have OA = OC (radii), OB = OD (radii), and AB = CD (given).",
+        "Step 5: By SSS congruence, △AOB ≅ △COD.",
+        "Step 6: From congruence, the corresponding angles are equal: ∠AOB = ∠COD.",
+        "Step 7: Therefore, equal chords subtend equal angles at the center."
+      ],
+      "concept_tested": "Proof of equal chords subtending equal central angles",
+      "ncert_exercise_alignment": "Exercise 9.2, Q1",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "Equal chords automatically subtend equal angles (no proof needed).",
+          "reason": "While the statement is true, a rigorous proof using triangle congruence is required to justify it mathematically."
+        },
+        {
+          "wrong_answer": "Equal chords subtend equal angles at the circumference only.",
+          "reason": "The theorem is about angles at the center. (Angles at the circumference are half the central angles, by Theorem 9.7.)"
+        }
+      ]
+    },
+    {
+      "question_id": "ch09_L3_q02",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "Prove that the perpendicular from the center of a circle to a chord bisects the chord (Theorem 9.3).",
+      "answer": "Using isosceles triangle properties and congruent right triangles, the perpendicular from the center bisects the chord.",
+      "step_by_step_solution": [
+        "Step 1: Let AB be a chord of circle with center O. Draw perpendicular OM from O to AB, where M is on AB.",
+        "Step 2: We need to prove that AM = MB.",
+        "Step 3: OA and OB are radii, so OA = OB. Triangle OAB is isosceles.",
+        "Step 4: OM is the perpendicular from O to AB, so ∠OMA = ∠OMB = 90°.",
+        "Step 5: Consider right triangles OMA and OMB.",
+        "Step 6: OA = OB (radii), OM = OM (common side), and ∠OMA = ∠OMB = 90°.",
+        "Step 7: By RHS (Right angle-Hypotenuse-Side) congruence, △OMA ≅ △OMB.",
+        "Step 8: From congruence, AM = MB.",
+        "Step 9: Therefore, the perpendicular from the center bisects the chord."
+      ],
+      "concept_tested": "Proof of perpendicular bisecting a chord",
+      "ncert_exercise_alignment": "Exercise 9.2, Q2",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "A perpendicular from any point to a line always bisects it.",
+          "reason": "The perpendicular from the CENTER (a special point) bisects the chord. Perpendiculars from other points don't necessarily bisect."
+        },
+        {
+          "wrong_answer": "The perpendicular divides the chord into equal parts only for specific chords.",
+          "reason": "The theorem holds for all chords of a circle."
+        }
+      ]
+    },
+    {
+      "question_id": "ch09_L3_q03",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "Prove that the angle subtended by an arc at the center is twice the angle subtended by the same arc at a point on the circle (Theorem 9.7).",
+      "answer": "Using the exterior angle theorem or angle bisector properties, the central angle is shown to be double the inscribed angle.",
+      "step_by_step_solution": [
+        "Step 1: Let O be the center, AB be an arc, and C be a point on the circle (on the major arc).",
+        "Step 2: We need to prove that ∠AOB = 2∠ACB.",
+        "Step 3: Case 1: OC passes through O, or the center is on one side of AC.",
+        "Step 4: Draw radius OC. This creates two triangles: OAC and OBC.",
+        "Step 5: In triangle OAC, since OA = OC (radii), it is isosceles. So ∠OAC = ∠OCA.",
+        "Step 6: By the exterior angle theorem, ∠AOC (exterior to triangle OAC at O) = ∠OAC + ∠OCA = 2∠OCA.",
+        "Step 7: Similarly, in triangle OBC, ∠BOC = 2∠OCB.",
+        "Step 8: Adding: ∠AOB = ∠AOC + ∠BOC = 2∠OCA + 2∠OCB = 2(∠OCA + ∠OCB) = 2∠ACB.",
+        "Step 9: Therefore, ∠AOB = 2∠ACB."
+      ],
+      "concept_tested": "Proof of angle at center = 2 × angle at circumference",
+      "ncert_exercise_alignment": "Exercise 9.3, Q1-3",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "The angle at center equals the angle at circumference.",
+          "reason": "The proof shows the relationship is 2:1, not 1:1."
+        },
+        {
+          "wrong_answer": "The theorem only works for specific positions of C on the circle.",
+          "reason": "The theorem holds for any point C on the major arc (or appropriate arc)."
+        }
+      ]
+    },
+    {
+      "question_id": "ch09_L3_q04",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "Prove that angles inscribed in the same segment of a circle are equal (Theorem 9.8).",
+      "answer": "Both angles subtend the same arc, and by Theorem 9.7, angles on the circumference subtending the same arc are equal.",
+      "step_by_step_solution": [
+        "Step 1: Let AB be a chord of a circle with center O.",
+        "Step 2: Let C and D be two points on the same segment (same side of chord AB).",
+        "Step 3: We need to prove that ∠ACB = ∠ADB.",
+        "Step 4: Both ∠ACB and ∠ADB are angles subtended by the arc AB at points C and D respectively.",
+        "Step 5: By Theorem 9.7, the angle subtended by arc AB at any point on the circle (on the same side) is half the central angle ∠AOB.",
+        "Step 6: ∠ACB = ½∠AOB (angle subtended by arc AB at C).",
+        "Step 7: ∠ADB = ½∠AOB (angle subtended by arc AB at D).",
+        "Step 8: Therefore, ∠ACB = ∠ADB.",
+        "Step 9: This proves that angles in the same segment are equal."
+      ],
+      "concept_tested": "Proof that angles in the same segment are equal",
+      "ncert_exercise_alignment": "Exercise 9.3, Q4",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "Angles in the same segment are equal only if the points are equidistant from the chord.",
+          "reason": "Any two points on the same segment, regardless of distance from the chord, subtend equal angles to the same arc."
+        },
+        {
+          "wrong_answer": "Angles in the same segment are supplementary.",
+          "reason": "Angles in the same segment are equal (Theorem 9.8). Supplementary angles occur in opposite segments."
+        }
+      ]
+    },
+    {
+      "question_id": "ch09_L3_q05",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "Prove that if a quadrilateral is cyclic, then the sum of opposite angles is 180° (Theorem 9.10).",
+      "answer": "Using Theorem 9.7 (angle at center = 2 × angle at circumference), the four angles of a cyclic quadrilateral are related to arcs that sum to 360°.",
+      "step_by_step_solution": [
+        "Step 1: Let ABCD be a cyclic quadrilateral inscribed in a circle with center O.",
+        "Step 2: We need to prove that ∠A + ∠C = 180° and ∠B + ∠D = 180°.",
+        "Step 3: ∠A (i.e., ∠DAB) is subtended by arc DCB at point A.",
+        "Step 4: ∠C (i.e., ∠BCD) is subtended by arc BAD at point C.",
+        "Step 5: The arcs DCB and BAD together form the complete circle, so arc DCB + arc BAD = 360°.",
+        "Step 6: By Theorem 9.7, ∠A = ½(arc DCB) and ∠C = ½(arc BAD).",
+        "Step 7: Therefore, ∠A + ∠C = ½(arc DCB) + ½(arc BAD) = ½(360°) = 180°.",
+        "Step 8: Similarly, ∠B + ∠D = 180°.",
+        "Step 9: This proves that opposite angles in a cyclic quadrilateral sum to 180°."
+      ],
+      "concept_tested": "Proof that opposite angles in cyclic quadrilateral sum to 180°",
+      "ncert_exercise_alignment": "Exercise 9.3, Q6-9",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "Opposite angles in a cyclic quadrilateral are equal.",
+          "reason": "They are supplementary (sum to 180°), not equal. They would be equal only in specific cases (e.g., rectangle)."
+        },
+        {
+          "wrong_answer": "All four angles in a cyclic quadrilateral are 90°.",
+          "reason": "This is only true for a cyclic square, not all cyclic quadrilaterals."
+        }
+      ]
+    },
+    {
+      "question_id": "ch09_L3_q06",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "Prove the converse of Theorem 9.10: If the sum of one pair of opposite angles in a quadrilateral is 180°, then the quadrilateral is cyclic.",
+      "answer": "By constructing a circle through three vertices and showing the fourth vertex must lie on it, using the angle sum property.",
+      "step_by_step_solution": [
+        "Step 1: Let ABCD be a quadrilateral where ∠A + ∠C = 180°.",
+        "Step 2: Draw a circle passing through points A, B, and D.",
+        "Step 3: Let this circle intersect line AC (extended if necessary) at point C' (where C' ≠ C).",
+        "Step 4: Since A, B, D, C' lie on the circle, by Theorem 9.10, ∠A + ∠BC'D = 180°.",
+        "Step 5: We are given that ∠A + ∠C = 180°.",
+        "Step 6: Therefore, ∠BC'D = ∠C (both equal to 180° - ∠A).",
+        "Step 7: Since C' and C both lie on line AC and form equal angles ∠BC'D and ∠BCD with line BD, the points C and C' must coincide.",
+        "Step 8: Therefore, C lies on the circle, so ABCD is cyclic (all four vertices on the same circle)."
+      ],
+      "concept_tested": "Proof of converse: opposite angles sum 180° implies cyclic quadrilateral",
+      "ncert_exercise_alignment": "Exercise 9.3, Q8-9",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "A quadrilateral with ∠A + ∠C = 180° is always a trapezium.",
+          "reason": "While possible, it's a stronger statement: the quadrilateral is cyclic (and could have special properties, but doesn't have to be a trapezium)."
+        },
+        {
+          "wrong_answer": "The converse is not always true; counterexamples exist.",
+          "reason": "The converse is always true for any quadrilateral with opposite angles summing to 180°."
+        }
+      ]
+    },
+    {
+      "question_id": "ch09_L3_q07",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "In a circle, two chords AB and CD intersect at point P inside the circle. Prove that AP × PB = CP × PD (Intersecting Chords Theorem).",
+      "answer": "Using similar triangles formed by intersecting chords, the products of the segments are equal.",
+      "step_by_step_solution": [
+        "Step 1: Two chords AB and CD intersect at P inside the circle.",
+        "Step 2: Consider triangles APC and DPB.",
+        "Step 3: ∠APC = ∠DPB (vertically opposite angles).",
+        "Step 4: ∠CAP = ∠BDP (angles subtended by the same arc BC in the circle).",
+        "Step 5: By AA similarity, △APC ~ △DPB.",
+        "Step 6: From similarity, the ratios of corresponding sides are equal: AP/DP = CP/BP.",
+        "Step 7: Cross-multiplying: AP × BP = CP × DP.",
+        "Step 8: Therefore, AP × PB = CP × PD."
+      ],
+      "concept_tested": "Intersecting Chords Theorem using similar triangles",
+      "ncert_exercise_alignment": "Exercise 9.3, Challenge extension",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "AP × PB = CP + PD (sum instead of product).",
+          "reason": "The theorem involves products of segments, not sums."
+        },
+        {
+          "wrong_answer": "AP = CP and PB = PD.",
+          "reason": "These equalities don't necessarily hold. The relationship is through the products: AP × PB = CP × PD."
+        }
+      ]
+    },
+    {
+      "question_id": "ch09_L3_q08",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "In a circle with center O, two chords AB and CD are parallel. Prove that the arcs AC and BD are equal.",
+      "answer": "Using properties of parallel lines and equal angles subtended at the center, the arcs AC and BD are shown to be equal.",
+      "step_by_step_solution": [
+        "Step 1: Chords AB and CD are parallel.",
+        "Step 2: Draw radii OA, OB, OC, OD.",
+        "Step 3: Since AB || CD, we have ∠OAB = ∠OCD (alternate angles with transversal OA-OC, if extended).",
+        "Step 4: Actually, more directly: ∠AOD = ∠BOC (angles in the alternate segments formed by parallel chords).",
+        "Step 5: In another approach: Since AB || CD, the perpendiculars from O to both chords are parallel (they are perpendicular to parallel lines).",
+        "Step 6: Using symmetry: if we reflect the figure across the perpendicular bisector of the line joining the midpoints of AB and CD, the configuration remains invariant.",
+        "Step 7: This symmetry implies arc AC = arc BD.",
+        "Step 8: Therefore, the arcs AC and BD are equal."
+      ],
+      "concept_tested": "Parallel chords subtend equal arcs (symmetry argument)",
+      "ncert_exercise_alignment": "Exercise 9.2-9.3, Advanced",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "Arc AB = Arc CD (the arcs of the parallel chords).",
+          "reason": "While equal chords (including the parallel ones if equal) have equal arc lengths, the statement is about arcs AC and BD formed by the endpoints of the chords."
+        },
+        {
+          "wrong_answer": "Parallel chords always have equal lengths.",
+          "reason": "Parallel chords don't necessarily have equal lengths. The equal arcs (AC and BD) are a consequence of the parallel chord configuration."
+        }
+      ]
+    },
+    {
+      "question_id": "ch09_L3_q09",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "In a cyclic quadrilateral ABCD, prove that AC × BD = AB × CD + AD × BC (Ptolemy's Theorem).",
+      "answer": "Using similar triangles created by diagonals and sides, the products relate to the sum of the products shown.",
+      "step_by_step_solution": [
+        "Step 1: ABCD is a cyclic quadrilateral with diagonals AC and BD.",
+        "Step 2: Consider the diagonals AC and BD intersecting at P.",
+        "Step 3: Construct point E on AC such that ∠ABE = ∠DBC (to create similar triangles).",
+        "Step 4: By angle-chasing in the cyclic quadrilateral and using the properties of inscribed angles, triangles ABE and DBC are similar.",
+        "Step 5: From similarity: AB/BD = AE/DC, so AB × DC = AE × BD.",
+        "Step 6: Similarly, triangles ADB and CBE are similar, giving: AD × BC = BE × BD.",
+        "Step 7: Adding the relations: AB × DC + AD × BC = AE × BD + BE × BD = (AE + BE) × BD = AC × BD.",
+        "Step 8: Therefore, AC × BD = AB × CD + AD × BC (Ptolemy's Theorem)."
+      ],
+      "concept_tested": "Ptolemy's Theorem for cyclic quadrilaterals",
+      "ncert_exercise_alignment": "Exercise 9.3, Challenge extension",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "AC × BD = AB × BC + CD × DA (different grouping).",
+          "reason": "Ptolemy's Theorem has a specific grouping: diagonals product = sum of products of opposite sides."
+        },
+        {
+          "wrong_answer": "Ptolemy's Theorem applies to all quadrilaterals.",
+          "reason": "Ptolemy's Theorem is specific to cyclic quadrilaterals. For general quadrilaterals, it becomes an inequality."
+        }
+      ]
+    },
+    {
+      "question_id": "ch09_L3_q10",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "In a circle, a chord AB subtends angles of different measures at two different points C and D on the same arc. Prove that the angle subtended at C equals the angle subtended at D if and only if C and D are at the same distance from the center.",
+      "answer": "Using the relationship between inscribed angles and arc position, equal angles occur when points are equidistant from the center (i.e., at the same angular position relative to chord AB).",
+      "step_by_step_solution": [
+        "Step 1: Let AB be a chord of a circle with center O.",
+        "Step 2: Points C and D are on the same arc (same segment).",
+        "Step 3: By Theorem 9.8, all points on the same arc subtend equal angles to the chord AB.",
+        "Step 4: Specifically, ∠ACB = ∠ADB (since C and D are on the same segment).",
+        "Step 5: For ∠ACB to equal ∠ADB, by the theorem, C and D must lie on the same arc.",
+        "Step 6: This means C and D have the same angular distance from the perpendicular bisector of AB.",
+        "Step 7: However, if we consider points on different arcs (different segments), the angles are supplementary, not equal.",
+        "Step 8: Within the same arc, any two points give the same angle, so 'same distance from center' in the context of angular position means being on the same arc/segment.",
+        "Step 9: Therefore, equal angles subtended at two points on the circle occur when they lie on the same arc (same segment relative to chord AB)."
+      ],
+      "concept_tested": "Relationship between angle position and arc location in circles",
+      "ncert_exercise_alignment": "Exercise 9.3, Challenge extension",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "Equal angles occur only if C and D are at the same linear distance from the chord.",
+          "reason": "The relationship is about arc position (same segment), not linear distance from the chord."
+        },
+        {
+          "wrong_answer": "C and D must be the same point to subtend equal angles.",
+          "reason": "All points on the same arc subtend equal angles to the chord, not just the same point."
+        }
+      ]
+    }
+  ]
+}

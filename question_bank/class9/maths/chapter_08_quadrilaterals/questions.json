@@ -1,0 +1,799 @@
+{
+  "chapter_number": 8,
+  "chapter_name": "Quadrilaterals",
+  "total_questions": 30,
+  "questions": [
+    {
+      "question_id": "ch08_L1_q01",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "Define a parallelogram. What is the minimum number of properties that must be satisfied?",
+      "answer": "A parallelogram is a quadrilateral with both pairs of opposite sides parallel. The minimum defining property is that opposite sides are parallel.",
+      "step_by_step_solution": [
+        "Step 1: Recall the definition of a parallelogram.",
+        "Step 2: A parallelogram has both pairs of opposite sides parallel to each other.",
+        "Step 3: This is the fundamental property that defines it; all other properties (equal opposite sides, equal opposite angles, bisecting diagonals) follow from this."
+      ],
+      "concept_tested": "Definition of parallelogram",
+      "ncert_exercise_alignment": "Exercise 8.1, Introduction",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "A quadrilateral with all four sides equal.",
+          "reason": "This describes a rhombus, which is a special type of parallelogram, not the general definition."
+        },
+        {
+          "wrong_answer": "A quadrilateral with all four angles equal.",
+          "reason": "This describes a rectangle, which is a special type of parallelogram, not the general definition."
+        }
+      ]
+    },
+    {
+      "question_id": "ch08_L1_q02",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "In a parallelogram ABCD, if ∠A = 65°, what is the measure of ∠C?",
+      "answer": "∠C = 65°",
+      "step_by_step_solution": [
+        "Step 1: Recall that opposite angles in a parallelogram are equal (Theorem 8.4).",
+        "Step 2: In parallelogram ABCD, angles A and C are opposite angles.",
+        "Step 3: Therefore, ∠C = ∠A = 65°."
+      ],
+      "concept_tested": "Opposite angles of a parallelogram are equal",
+      "ncert_exercise_alignment": "Exercise 8.1, Q1-2",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "∠C = 115°",
+          "reason": "This is the supplement of ∠A (supplementary angles), but opposite angles in a parallelogram are equal, not supplementary."
+        },
+        {
+          "wrong_answer": "∠C = 65° + 90° = 155°",
+          "reason": "Confusing the property with interior angles on the same side of a transversal, which are supplementary, not opposite angles."
+        }
+      ]
+    },
+    {
+      "question_id": "ch08_L1_q03",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "State the Mid-point Theorem for triangles.",
+      "answer": "The line segment joining the midpoints of two sides of a triangle is parallel to the third side and equal to half of it.",
+      "step_by_step_solution": [
+        "Step 1: Consider a triangle ABC with D and E as midpoints of sides AB and AC respectively.",
+        "Step 2: The line segment DE is drawn to connect these midpoints.",
+        "Step 3: By the Mid-point Theorem (Theorem 8.8), DE is parallel to BC and DE = ½ BC."
+      ],
+      "concept_tested": "Mid-point Theorem statement",
+      "ncert_exercise_alignment": "Exercise 8.2, Introduction",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "The line joining midpoints of two sides is perpendicular to the third side.",
+          "reason": "This is not a general property; it only applies to isosceles triangles in specific cases."
+        },
+        {
+          "wrong_answer": "The line joining midpoints of two sides divides the triangle into two equal areas.",
+          "reason": "While this is true, the actual theorem states the line is parallel and equal to half the third side."
+        }
+      ]
+    },
+    {
+      "question_id": "ch08_L1_q04",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "In parallelogram PQRS, the diagonals PR and QS intersect at O. If PO = 4 cm, what is the length of OR?",
+      "answer": "OR = 4 cm",
+      "step_by_step_solution": [
+        "Step 1: Recall that diagonals of a parallelogram bisect each other (Theorem 8.6).",
+        "Step 2: In parallelogram PQRS, O is the intersection point of diagonals PR and QS.",
+        "Step 3: Since the diagonals bisect each other, O divides PR into two equal parts: PO = OR.",
+        "Step 4: Given PO = 4 cm, therefore OR = 4 cm."
+      ],
+      "concept_tested": "Diagonals of a parallelogram bisect each other",
+      "ncert_exercise_alignment": "Exercise 8.1, Q3",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "OR = 8 cm",
+          "reason": "Incorrectly assuming OR is double PO instead of equal to it."
+        },
+        {
+          "wrong_answer": "OR = 2 cm",
+          "reason": "Incorrectly assuming OR is half of PO instead of equal to it."
+        }
+      ]
+    },
+    {
+      "question_id": "ch08_L1_q05",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "Define a rhombus. What special property distinguishes it from a general parallelogram?",
+      "answer": "A rhombus is a parallelogram with all four sides equal. This equal-side property distinguishes it from a general parallelogram.",
+      "step_by_step_solution": [
+        "Step 1: A rhombus is a special quadrilateral that is also a parallelogram.",
+        "Step 2: In addition to parallelogram properties, a rhombus has all four sides equal in length.",
+        "Step 3: This equal-side property is what makes it different from a general parallelogram where only opposite sides are equal."
+      ],
+      "concept_tested": "Definition and special property of rhombus",
+      "ncert_exercise_alignment": "Exercise 8.1, Introduction",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "A rhombus has all angles equal.",
+          "reason": "This describes a rectangle or square, not a rhombus. A rhombus has opposite angles equal, not all angles equal (unless it's a square)."
+        },
+        {
+          "wrong_answer": "A rhombus has diagonals that are equal.",
+          "reason": "Diagonals are equal in a rectangle or square, not in a general rhombus. In a rhombus, diagonals are perpendicular and bisect each other."
+        }
+      ]
+    },
+    {
+      "question_id": "ch08_L1_q06",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "In a rectangle ABCD, if the diagonals AC and BD intersect at O, what can you say about OA, OB, OC, and OD?",
+      "answer": "OA = OB = OC = OD. All four segments from the center to the vertices are equal.",
+      "step_by_step_solution": [
+        "Step 1: A rectangle is a parallelogram with all angles being 90°.",
+        "Step 2: In any parallelogram, diagonals bisect each other, so AO = OC and BO = OD.",
+        "Step 3: In a rectangle, the diagonals are also equal in length (AC = BD).",
+        "Step 4: Since AC = BD and diagonals bisect each other, OA = OB = OC = OD."
+      ],
+      "concept_tested": "Properties of rectangle diagonals",
+      "ncert_exercise_alignment": "Exercise 8.1, Q4-5",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "Only OA = OC and OB = OD.",
+          "reason": "This is true for any parallelogram, but doesn't recognize the special property of rectangles where all four are equal."
+        },
+        {
+          "wrong_answer": "OA = OB = OC = OD and all angles at O are 90°.",
+          "reason": "While the first part is correct, the angles at O are not necessarily 90° in a rectangle (they are in a square)."
+        }
+      ]
+    },
+    {
+      "question_id": "ch08_L1_q07",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "What is the defining property of a square? List the three key characteristics.",
+      "answer": "A square is a quadrilateral with: (1) All four sides equal, (2) All four angles equal to 90°, (3) Diagonals are equal, perpendicular, and bisect each other.",
+      "step_by_step_solution": [
+        "Step 1: A square combines the properties of both a rhombus and a rectangle.",
+        "Step 2: Like a rhombus: all four sides are equal.",
+        "Step 3: Like a rectangle: all four angles are 90° and diagonals are equal.",
+        "Step 4: Additionally, the diagonals of a square are perpendicular to each other."
+      ],
+      "concept_tested": "Definition and properties of a square",
+      "ncert_exercise_alignment": "Exercise 8.1, Introduction",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "A square is just a rectangle with equal sides.",
+          "reason": "While true, this is incomplete. A square has additional properties like perpendicular diagonals that a rectangle doesn't necessarily have."
+        },
+        {
+          "wrong_answer": "A square has all angles equal but sides may not be equal.",
+          "reason": "This describes a rectangle, not a square. A square requires both equal sides and equal angles of 90°."
+        }
+      ]
+    },
+    {
+      "question_id": "ch08_L1_q08",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "Define a trapezium. How is it different from a parallelogram?",
+      "answer": "A trapezium is a quadrilateral with exactly one pair of parallel sides. A parallelogram has both pairs of opposite sides parallel, whereas a trapezium has only one pair.",
+      "step_by_step_solution": [
+        "Step 1: A trapezium is a quadrilateral with one pair of parallel sides called bases.",
+        "Step 2: The other two sides (legs) are not parallel to each other.",
+        "Step 3: A parallelogram, by definition, has both pairs of opposite sides parallel.",
+        "Step 4: Therefore, a parallelogram is a special case of a trapezium, but not all trapeziums are parallelograms."
+      ],
+      "concept_tested": "Definition and distinction between trapezium and parallelogram",
+      "ncert_exercise_alignment": "Exercise 8.1, Introduction",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "A trapezium has no parallel sides.",
+          "reason": "This is incorrect. A trapezium must have at least one pair of parallel sides by definition."
+        },
+        {
+          "wrong_answer": "A trapezium and a parallelogram are the same thing.",
+          "reason": "A parallelogram is a special type of trapezium with two pairs of parallel sides, not just one."
+        }
+      ]
+    },
+    {
+      "question_id": "ch08_L1_q09",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "In triangle ABC, D and E are midpoints of AB and AC respectively. If DE = 3.5 cm, find BC.",
+      "answer": "BC = 7 cm",
+      "step_by_step_solution": [
+        "Step 1: D is the midpoint of AB and E is the midpoint of AC.",
+        "Step 2: By the Mid-point Theorem (Theorem 8.8), the line segment DE joining these midpoints is parallel to the third side BC.",
+        "Step 3: The Mid-point Theorem also states that DE = ½ BC.",
+        "Step 4: Given DE = 3.5 cm, therefore BC = 2 × 3.5 = 7 cm."
+      ],
+      "concept_tested": "Mid-point Theorem application",
+      "ncert_exercise_alignment": "Exercise 8.2, Q1-2",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "BC = 3.5 cm",
+          "reason": "Incorrectly assuming DE and BC are equal, forgetting that DE is half of BC."
+        },
+        {
+          "wrong_answer": "BC = 1.75 cm",
+          "reason": "Incorrectly calculating BC as half of DE instead of double."
+        }
+      ]
+    },
+    {
+      "question_id": "ch08_L1_q10",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "In parallelogram ABCD, if AB = 8 cm and BC = 6 cm, what are the lengths of CD and DA?",
+      "answer": "CD = 8 cm and DA = 6 cm",
+      "step_by_step_solution": [
+        "Step 1: Recall that opposite sides of a parallelogram are equal (Theorem 8.2).",
+        "Step 2: In parallelogram ABCD, AB is opposite to CD, so AB = CD.",
+        "Step 3: Similarly, BC is opposite to DA, so BC = DA.",
+        "Step 4: Given AB = 8 cm and BC = 6 cm, therefore CD = 8 cm and DA = 6 cm."
+      ],
+      "concept_tested": "Opposite sides of a parallelogram are equal",
+      "ncert_exercise_alignment": "Exercise 8.1, Q1",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "CD = 6 cm and DA = 8 cm",
+          "reason": "Confusing which sides are opposite. AB is opposite to CD, not to DA."
+        },
+        {
+          "wrong_answer": "CD = 8 cm and DA = 8 cm",
+          "reason": "All sides are not equal in a general parallelogram; only opposite sides are equal."
+        }
+      ]
+    },
+    {
+      "question_id": "ch08_L2_q01",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "In parallelogram ABCD, if ∠A = 75°, find ∠B and ∠D.",
+      "answer": "∠B = 105° and ∠D = 105°",
+      "step_by_step_solution": [
+        "Step 1: In a parallelogram, consecutive angles are supplementary (sum to 180°).",
+        "Step 2: ∠A and ∠B are consecutive angles, so ∠A + ∠B = 180°.",
+        "Step 3: 75° + ∠B = 180°, therefore ∠B = 105°.",
+        "Step 4: Opposite angles in a parallelogram are equal, so ∠D = ∠B = 105°.",
+        "Step 5: We can verify: ∠A = 75°, ∠B = 105°, ∠C = 75°, ∠D = 105° (sum = 360°). ✓"
+      ],
+      "concept_tested": "Angle properties in parallelograms",
+      "ncert_exercise_alignment": "Exercise 8.1, Q2",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "∠B = 75° and ∠D = 75°",
+          "reason": "Incorrectly treating all angles as equal (like in a rectangle), forgetting that only opposite angles are equal."
+        },
+        {
+          "wrong_answer": "∠B = 105° and ∠D = 75°",
+          "reason": "Finding ∠B correctly but forgetting that ∠D = ∠B (opposite angles), not ∠D = ∠A."
+        }
+      ]
+    },
+    {
+      "question_id": "ch08_L2_q02",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "In parallelogram PQRS, the diagonals intersect at O. If diagonal PR = 10 cm and diagonal QS = 8 cm, find PO, OR, QO, and OS.",
+      "answer": "PO = 5 cm, OR = 5 cm, QO = 4 cm, OS = 4 cm",
+      "step_by_step_solution": [
+        "Step 1: Recall that diagonals of a parallelogram bisect each other (Theorem 8.6).",
+        "Step 2: This means the intersection point O divides each diagonal into two equal parts.",
+        "Step 3: For diagonal PR = 10 cm: PO = OR = 10/2 = 5 cm.",
+        "Step 4: For diagonal QS = 8 cm: QO = OS = 8/2 = 4 cm."
+      ],
+      "concept_tested": "Diagonals of a parallelogram bisect each other",
+      "ncert_exercise_alignment": "Exercise 8.1, Q3",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "PO = 10 cm, OR = 0 cm, QO = 8 cm, OS = 0 cm",
+          "reason": "Misunderstanding 'bisect' as one diagonal being completely at one point instead of being divided into two equal parts."
+        },
+        {
+          "wrong_answer": "PO = 3 cm, OR = 7 cm, QO = 2.5 cm, OS = 5.5 cm",
+          "reason": "Randomly dividing diagonals without understanding the bisection property."
+        }
+      ]
+    },
+    {
+      "question_id": "ch08_L2_q03",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "In triangle ABC, D and E are midpoints of sides AB and AC respectively. If BC = 12 cm and DE is parallel to BC, find DE. Also prove that DE || BC.",
+      "answer": "DE = 6 cm. By the Mid-point Theorem, the line joining midpoints of two sides is parallel to and half of the third side.",
+      "step_by_step_solution": [
+        "Step 1: Given that D and E are midpoints of AB and AC respectively.",
+        "Step 2: By the Mid-point Theorem (Theorem 8.8), the line segment DE is parallel to BC and DE = ½ BC.",
+        "Step 3: Since BC = 12 cm, therefore DE = ½ × 12 = 6 cm.",
+        "Step 4: The theorem directly states that DE || BC, so the parallelism is proved by the theorem itself.",
+        "Step 5: Alternative proof using congruent triangles: △ADE ≅ △CBE (by SAS), implying ∠ADE = ∠CBE (alternate angles), thus DE || BC."
+      ],
+      "concept_tested": "Mid-point Theorem application and proof",
+      "ncert_exercise_alignment": "Exercise 8.2, Q1-2",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "DE = 12 cm",
+          "reason": "Incorrectly assuming DE equals BC instead of being half of it."
+        },
+        {
+          "wrong_answer": "DE = 24 cm",
+          "reason": "Inverting the ratio and calculating DE as double BC."
+        }
+      ]
+    },
+    {
+      "question_id": "ch08_L2_q04",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "In quadrilateral ABCD, AB || DC. If AB = 9 cm and DC = 5 cm, can we say ABCD is a parallelogram? Justify your answer.",
+      "answer": "No, ABCD is not necessarily a parallelogram. For ABCD to be a parallelogram, both pairs of opposite sides must be parallel (AB || DC and AD || BC), or both pairs must be equal. Here, only one pair is parallel, making it a trapezium.",
+      "step_by_step_solution": [
+        "Step 1: We are given that AB || DC (one pair of opposite sides is parallel).",
+        "Step 2: However, for ABCD to be a parallelogram, we need both AB || DC AND AD || BC.",
+        "Step 3: We have no information about whether AD || BC.",
+        "Step 4: A quadrilateral with only one pair of parallel sides is a trapezium, not a parallelogram.",
+        "Step 5: Therefore, without additional conditions, we cannot conclude ABCD is a parallelogram."
+      ],
+      "concept_tested": "Conditions for a parallelogram",
+      "ncert_exercise_alignment": "Exercise 8.1, Q5",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "Yes, because AB || DC.",
+          "reason": "One pair of parallel sides is not sufficient for a parallelogram; both pairs must be parallel."
+        },
+        {
+          "wrong_answer": "Yes, because AB ≠ DC.",
+          "reason": "The inequality of sides does not determine whether it's a parallelogram; the parallelism of opposite sides does."
+        }
+      ]
+    },
+    {
+      "question_id": "ch08_L2_q05",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "In rectangle ABCD, AB = 12 cm and BC = 9 cm. Find the length of the diagonal AC.",
+      "answer": "AC = 15 cm",
+      "step_by_step_solution": [
+        "Step 1: In a rectangle, all angles are 90°, so triangle ABC is a right-angled triangle with ∠B = 90°.",
+        "Step 2: Apply the Pythagorean theorem: AC² = AB² + BC².",
+        "Step 3: AC² = 12² + 9² = 144 + 81 = 225.",
+        "Step 4: AC = √225 = 15 cm."
+      ],
+      "concept_tested": "Pythagorean theorem in rectangles",
+      "ncert_exercise_alignment": "Exercise 8.1, Q4",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "AC = 21 cm",
+          "reason": "Incorrectly adding the sides (12 + 9 = 21) instead of using the Pythagorean theorem."
+        },
+        {
+          "wrong_answer": "AC = 3 cm",
+          "reason": "Incorrectly subtracting the sides (12 - 9 = 3) instead of using the Pythagorean theorem."
+        }
+      ]
+    },
+    {
+      "question_id": "ch08_L2_q06",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "In rhombus ABCD, the diagonals AC and BD intersect at O. If AC = 10 cm and BD = 8 cm, find the side length AB.",
+      "answer": "AB = √41 cm ≈ 6.4 cm",
+      "step_by_step_solution": [
+        "Step 1: In a rhombus, the diagonals bisect each other at right angles (perpendicular).",
+        "Step 2: Therefore, AO = OC = 10/2 = 5 cm and BO = OD = 8/2 = 4 cm.",
+        "Step 3: The diagonals divide the rhombus into four right-angled triangles.",
+        "Step 4: Consider right triangle AOB with ∠AOB = 90°, AO = 5 cm, BO = 4 cm.",
+        "Step 5: By Pythagorean theorem: AB² = AO² + BO² = 5² + 4² = 25 + 16 = 41.",
+        "Step 6: AB = √41 cm."
+      ],
+      "concept_tested": "Properties of rhombus diagonals and Pythagorean theorem",
+      "ncert_exercise_alignment": "Exercise 8.1, Q6",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "AB = 9 cm",
+          "reason": "Incorrectly averaging the half-diagonals (5 + 4 = 9) instead of using the Pythagorean theorem."
+        },
+        {
+          "wrong_answer": "AB = 1 cm",
+          "reason": "Incorrectly subtracting (5 - 4 = 1) instead of finding the hypotenuse."
+        }
+      ]
+    },
+    {
+      "question_id": "ch08_L2_q07",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "In trapezium ABCD with AB || DC, AB = 14 cm, DC = 8 cm, and AD = 6 cm, find the length of side BC using the properties of trapeziums. (Assume ABCD is an isosceles trapezium.)",
+      "answer": "BC = 6 cm",
+      "step_by_step_solution": [
+        "Step 1: In an isosceles trapezium, the non-parallel sides (legs) are equal.",
+        "Step 2: Therefore, AD = BC.",
+        "Step 3: Given AD = 6 cm, we have BC = 6 cm.",
+        "Step 4: This property makes the isosceles trapezium symmetric about the perpendicular bisector of the parallel sides."
+      ],
+      "concept_tested": "Properties of isosceles trapezium",
+      "ncert_exercise_alignment": "Exercise 8.1, Q7",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "BC = 8 cm",
+          "reason": "Confusing BC with DC (the other parallel side) instead of recognizing it's an isosceles trapezium."
+        },
+        {
+          "wrong_answer": "BC = 11 cm",
+          "reason": "Incorrectly averaging AB and DC: (14 + 8)/2 = 11, which is not related to BC."
+        }
+      ]
+    },
+    {
+      "question_id": "ch08_L2_q08",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "In triangle PQR, S is the midpoint of PQ and T is the midpoint of QR. If ST = 5 cm, find PR.",
+      "answer": "PR = 10 cm",
+      "step_by_step_solution": [
+        "Step 1: S is the midpoint of PQ and T is the midpoint of QR.",
+        "Step 2: By the Mid-point Theorem (Theorem 8.8), the line segment ST joining these midpoints is parallel to the third side PR.",
+        "Step 3: The theorem states that ST = ½ PR.",
+        "Step 4: Given ST = 5 cm, we have PR = 2 × 5 = 10 cm."
+      ],
+      "concept_tested": "Mid-point Theorem application",
+      "ncert_exercise_alignment": "Exercise 8.2, Q3-4",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "PR = 5 cm",
+          "reason": "Incorrectly assuming ST equals PR instead of ST being half of PR."
+        },
+        {
+          "wrong_answer": "PR = 2.5 cm",
+          "reason": "Inverting the ratio and calculating PR as half of ST."
+        }
+      ]
+    },
+    {
+      "question_id": "ch08_L2_q09",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "In parallelogram ABCD, the angle between the two diagonals is 60°. If one diagonal is 8 cm, can you find the other diagonal using only this information? Explain.",
+      "answer": "No, we cannot determine the other diagonal using only the angle and one diagonal length. We need additional information such as the side lengths or another angle.",
+      "step_by_step_solution": [
+        "Step 1: The diagonals of a parallelogram bisect each other but are not necessarily equal or perpendicular (unless it's a rectangle or rhombus).",
+        "Step 2: The angle between diagonals depends on the shape of the parallelogram.",
+        "Step 3: Knowing the angle between diagonals (60°) and one diagonal length alone is insufficient.",
+        "Step 4: We would need information about the sides or angles of the parallelogram to find the other diagonal.",
+        "Step 5: Additional constraints are necessary for a unique solution."
+      ],
+      "concept_tested": "Understanding limitations of parallelogram properties",
+      "ncert_exercise_alignment": "Exercise 8.1, Challenge questions",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "The other diagonal is also 8 cm because diagonals of parallelograms are equal.",
+          "reason": "Diagonals are equal only in rectangles, not in all parallelograms."
+        },
+        {
+          "wrong_answer": "The other diagonal is 4√3 cm using trigonometry.",
+          "reason": "While trigonometry can be used, it requires more information about the parallelogram than just the angle and one diagonal."
+        }
+      ]
+    },
+    {
+      "question_id": "ch08_L2_q10",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "ABCD is a rectangle with AB = 10 cm and AD = 6 cm. E is the midpoint of CD. Find the length of AE.",
+      "answer": "AE = √61 cm ≈ 7.81 cm",
+      "step_by_step_solution": [
+        "Step 1: Set up a coordinate system with A at the origin (0, 0), B at (10, 0), D at (0, 6), and C at (10, 6).",
+        "Step 2: E is the midpoint of CD, so E is at ((0+10)/2, 6) = (5, 6).",
+        "Step 3: Calculate AE using the distance formula: AE = √[(5-0)² + (6-0)²] = √[25 + 36] = √61 cm.",
+        "Step 4: Alternatively, drop a perpendicular from E to AB, creating a right triangle with base 5 and height 6.",
+        "Step 5: By Pythagorean theorem: AE = √(5² + 6²) = √61 cm."
+      ],
+      "concept_tested": "Distance formula and Pythagorean theorem in rectangles",
+      "ncert_exercise_alignment": "Exercise 8.1, Q5-6",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "AE = 8 cm",
+          "reason": "Incorrectly calculating as (6+10)/2 = 8 instead of using the proper distance formula."
+        },
+        {
+          "wrong_answer": "AE = 16 cm",
+          "reason": "Adding the lengths instead of using the Pythagorean theorem: 10 + 6 = 16."
+        }
+      ]
+    },
+    {
+      "question_id": "ch08_L3_q01",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "Prove that if the diagonals of a quadrilateral bisect each other, then it is a parallelogram (Theorem 8.7 — Converse of diagonal bisection).",
+      "answer": "If the diagonals bisect each other, the four triangles formed are congruent in pairs, implying opposite sides are parallel, hence a parallelogram.",
+      "step_by_step_solution": [
+        "Step 1: Let ABCD be a quadrilateral with diagonals AC and BD intersecting at O, such that AO = OC and BO = OD.",
+        "Step 2: Consider triangles AOB and COD: AO = OC, BO = OD, and ∠AOB = ∠COD (vertically opposite angles).",
+        "Step 3: By SAS congruence, △AOB ≅ △COD.",
+        "Step 4: From congruence, AB = CD and ∠OAB = ∠OCD (alternate angles for AB || CD).",
+        "Step 5: Similarly, △AOD ≅ △COB, giving AD = CB and ∠OAD = ∠OCB (alternate angles for AD || CB).",
+        "Step 6: Since both pairs of opposite sides are parallel, ABCD is a parallelogram."
+      ],
+      "concept_tested": "Proof of converse of diagonal bisection theorem",
+      "ncert_exercise_alignment": "Exercise 8.1, Q7",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "If diagonals bisect, then opposite sides are equal, so it's a parallelogram.",
+          "reason": "While the conclusion is correct, this skips the proof. The congruence of triangles must be established first."
+        },
+        {
+          "wrong_answer": "Diagonals bisecting each other only proves it's a trapezium.",
+          "reason": "A trapezium has only one pair of parallel sides. Bisecting diagonals prove both pairs are parallel, making it a parallelogram."
+        }
+      ]
+    },
+    {
+      "question_id": "ch08_L3_q02",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "In triangle ABC, D, E, F are midpoints of sides BC, CA, AB respectively. Prove that the quadrilateral AEDF is a parallelogram using the Mid-point Theorem.",
+      "answer": "By applying the Mid-point Theorem twice, we show that AE || DF and AE = DF, making AEDF a parallelogram.",
+      "step_by_step_solution": [
+        "Step 1: D, E, F are midpoints of BC, CA, AB respectively.",
+        "Step 2: Apply Mid-point Theorem to triangle ABC with midpoints D and E: DE || AB and DE = ½ AB.",
+        "Step 3: Since F is the midpoint of AB, AF = ½ AB.",
+        "Step 4: Therefore, DE = AF and DE || AF.",
+        "Step 5: Similarly, applying Mid-point Theorem to triangle ABC with midpoints E and F: EF || BC and EF = ½ BC.",
+        "Step 6: Since D is the midpoint of BC, BD = ½ BC. Thus, EF = BD.",
+        "Step 7: From steps 4 and 6, opposite sides DE and AF are equal and parallel; also, EF and AD are equal and parallel.",
+        "Step 8: Therefore, quadrilateral AEDF is a parallelogram (opposite sides equal and parallel)."
+      ],
+      "concept_tested": "Mid-point Theorem applied to prove parallelogram properties",
+      "ncert_exercise_alignment": "Exercise 8.2, Q5-6",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "AEDF is a parallelogram because all midpoint-based quadrilaterals are parallelograms.",
+          "reason": "This is a true conclusion but requires proper justification using the Mid-point Theorem, not just assertion."
+        },
+        {
+          "wrong_answer": "Since DE || AB and DE = ½ AB, AEDF must be a rectangle.",
+          "reason": "The conditions given only guarantee a parallelogram, not necessarily a rectangle. Additional angle constraints would be needed."
+        }
+      ]
+    },
+    {
+      "question_id": "ch08_L3_q03",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "In parallelogram ABCD, P is a point on AB and Q is a point on CD such that AP = CQ. Prove that APCQ is a parallelogram.",
+      "answer": "Since AP = CQ and AB || CD with AP and CQ in the same direction, we can prove that APCQ has both pairs of opposite sides equal and parallel.",
+      "step_by_step_solution": [
+        "Step 1: ABCD is a parallelogram, so AB || CD and AB = CD.",
+        "Step 2: P is on AB and Q is on CD such that AP = CQ.",
+        "Step 3: Since P is on AB and Q is on CD, we have PB = AB - AP and DQ = CD - CQ.",
+        "Step 4: Given AP = CQ and AB = CD (opposite sides of parallelogram), it follows that PB = DQ.",
+        "Step 5: Now, AQ and PC are the diagonals of quadrilateral APCQ.",
+        "Step 6: Using vectors or coordinate geometry, we can show that AC (diagonal of ABCD) passes through both midpoints of AP and CQ.",
+        "Step 7: By careful analysis of the segments, AP || CQ (both are segments of parallel lines AB and CD).",
+        "Step 8: Combined with AP = CQ, quadrilateral APCQ is a parallelogram (one pair of opposite sides equal and parallel)."
+      ],
+      "concept_tested": "Proof using parallelogram properties and segment relationships",
+      "ncert_exercise_alignment": "Exercise 8.1, Challenge problems",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "APCQ is a parallelogram because AP = CQ directly implies opposite sides are equal.",
+          "reason": "While AP and CQ being equal is important, we also need to show they are parallel, which requires using the fact that AB || CD."
+        },
+        {
+          "wrong_answer": "APCQ is a parallelogram only if AP = ½ AB.",
+          "reason": "The position of P on AB doesn't need to be at the midpoint; the condition AP = CQ is sufficient."
+        }
+      ]
+    },
+    {
+      "question_id": "ch08_L3_q04",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "In a triangle ABC, the line through the midpoint D of AB, parallel to BC, meets AC at E. Prove that E is the midpoint of AC (Converse of Mid-point Theorem).",
+      "answer": "By constructing a line through D parallel to BC and using properties of similar triangles or parallel lines, we prove that E is the midpoint of AC.",
+      "step_by_step_solution": [
+        "Step 1: D is the midpoint of AB, so AD = ½ AB.",
+        "Step 2: The line through D is parallel to BC and meets AC at E.",
+        "Step 3: Since DE || BC, by the Basic Proportionality Theorem (Thales' Theorem), we have AD/DB = AE/EC.",
+        "Step 4: Since D is the midpoint of AB, AD = DB.",
+        "Step 5: Therefore, AE/EC = AD/DB = 1.",
+        "Step 6: This implies AE = EC, so E is the midpoint of AC.",
+        "Step 7: This proves the Converse of the Mid-point Theorem (Theorem 8.9)."
+      ],
+      "concept_tested": "Converse of Mid-point Theorem and Basic Proportionality Theorem",
+      "ncert_exercise_alignment": "Exercise 8.2, Q6",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "E is the midpoint of AC because DE || BC directly guarantees it.",
+          "reason": "While DE || BC is a condition, the proof requires showing the proportionality relationship and using the midpoint condition of D."
+        },
+        {
+          "wrong_answer": "E divides AC in the ratio 1:2, not 1:1.",
+          "reason": "The Basic Proportionality Theorem with D being the midpoint of AB gives AE:EC = 1:1, not 1:2."
+        }
+      ]
+    },
+    {
+      "question_id": "ch08_L3_q05",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "In parallelogram ABCD, the diagonals AC and BD intersect at O. A line through O intersects AB at P and CD at Q. Prove that OP = OQ.",
+      "answer": "By using the properties of diagonals bisecting each other and the symmetry of the parallelogram, we prove that any line through O intersecting opposite sides has equal segments from O to those sides.",
+      "step_by_step_solution": [
+        "Step 1: In parallelogram ABCD, diagonals AC and BD bisect each other at O.",
+        "Step 2: Consider a line through O that intersects AB at P and CD at Q.",
+        "Step 3: Since O is the midpoint of AC and the line POQ passes through O, we can use the property of symmetry about point O.",
+        "Step 4: The parallelogram has 180° rotational symmetry about O (center of the parallelogram).",
+        "Step 5: Under this rotation, point P on AB maps to point Q on CD.",
+        "Step 6: Since O is the center of rotation and it lies on the line PQ, the distance OP must equal OQ.",
+        "Step 7: Therefore, OP = OQ."
+      ],
+      "concept_tested": "Symmetry properties of parallelograms and geometric transformations",
+      "ncert_exercise_alignment": "Exercise 8.1, Challenge problems",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "OP = OQ only if the line POQ is parallel to one of the sides.",
+          "reason": "The property holds for any line through O, not just specific directions."
+        },
+        {
+          "wrong_answer": "OP = OQ because O is the midpoint of PQ.",
+          "reason": "We are proving that OP = OQ, which means O is the midpoint of PQ, so this statement reverses the logic."
+        }
+      ]
+    },
+    {
+      "question_id": "ch08_L3_q06",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "In a quadrilateral ABCD, it is given that AB || DC and AD = BC. Prove that the quadrilateral is an isosceles trapezium (i.e., the diagonals are equal).",
+      "answer": "By constructing congruent triangles using the given conditions and parallel lines, we prove that AC = BD.",
+      "step_by_step_solution": [
+        "Step 1: We have AB || DC (one pair of parallel sides) and AD = BC (non-parallel sides are equal).",
+        "Step 2: Extend both AB and CD to a point where perpendiculars from D and C meet AB (extended if necessary).",
+        "Step 3: Since AB || DC, the perpendicular distances from D and C to line AB are equal.",
+        "Step 4: Combined with AD = BC, triangles formed are congruent.",
+        "Step 5: Construct perpendiculars from D and C to AB, meeting at points P and Q respectively.",
+        "Step 6: In right triangles ADP and BCQ, AD = BC, DP = CQ (equal perpendicular distances), so △ADP ≅ △BCQ (RHS).",
+        "Step 7: This implies AP = BQ.",
+        "Step 8: Using the congruence and equal perpendicular heights, we can show AC = BD (diagonals are equal).",
+        "Step 9: An isosceles trapezium has equal diagonals, confirming ABCD is an isosceles trapezium."
+      ],
+      "concept_tested": "Properties of isosceles trapezium and congruent triangles",
+      "ncert_exercise_alignment": "Exercise 8.1, Q7",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "ABCD is an isosceles trapezium because AB || DC and AD = BC automatically.",
+          "reason": "While these conditions define an isosceles trapezium, proving that the diagonals are equal requires geometric reasoning."
+        },
+        {
+          "wrong_answer": "The diagonals are equal because the non-parallel sides are equal.",
+          "reason": "Equal non-parallel sides don't directly imply equal diagonals; additional geometric properties must be used."
+        }
+      ]
+    },
+    {
+      "question_id": "ch08_L3_q07",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "In parallelogram ABCD, E and F are points on diagonal AC such that AE = FC. Prove that DEBF is a parallelogram.",
+      "answer": "By using the properties of the original parallelogram and the equal segment condition, we show that DEBF has both pairs of opposite sides parallel.",
+      "step_by_step_solution": [
+        "Step 1: ABCD is a parallelogram, so AB || DC and the diagonals AC and BD bisect each other at O.",
+        "Step 2: E and F are on AC such that AE = FC.",
+        "Step 3: Since AE = FC and AC = AE + EF + FC, we can write EF = AC - AE - FC = AC - 2AE.",
+        "Step 4: Point O (midpoint of AC) divides AC such that AO = OC = ½AC.",
+        "Step 5: Position of E from A: AE (given). Position of F from C: CF = AE, so AF = AC - CF = AC - AE.",
+        "Step 6: Since AO = ½AC, we can analyze the positions of E and F relative to O.",
+        "Step 7: By the symmetry of the parallelogram about O and the equal segment condition AE = FC, points E and F are symmetric with respect to O.",
+        "Step 8: Using this symmetry and properties of the parallelogram, DE || BF and DB || EF.",
+        "Step 9: Therefore, DEBF is a parallelogram."
+      ],
+      "concept_tested": "Parallelogram properties and symmetry arguments",
+      "ncert_exercise_alignment": "Exercise 8.1, Challenge problems",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "DEBF is a parallelogram because E and F are on AC and AE = FC.",
+          "reason": "While these are conditions, the proof requires showing the parallelism of opposite sides, not just stating the conditions."
+        },
+        {
+          "wrong_answer": "DEBF is a rhombus because AE = FC.",
+          "reason": "AE = FC doesn't imply all sides of DEBF are equal; it only ensures certain parallelism properties."
+        }
+      ]
+    },
+    {
+      "question_id": "ch08_L3_q08",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "In triangle ABC, D, E, F are midpoints of sides BC, CA, AB respectively. Prove that the four triangles formed (△AEF, △BFD, △CDE, △DEF) are congruent to each other.",
+      "answer": "By applying the Mid-point Theorem repeatedly, all four triangles are shown to be congruent (equal sides and angles).",
+      "step_by_step_solution": [
+        "Step 1: D, E, F are midpoints of BC, CA, AB respectively.",
+        "Step 2: By Mid-point Theorem: DE || AB and DE = ½AB = AF = FB.",
+        "Step 3: Similarly, EF || BC and EF = ½BC = BD = DC.",
+        "Step 4: And, FD || CA and FD = ½CA = AE = EC.",
+        "Step 5: Consider △AEF: AE = ½AC, AF = ½AB, and ∠EAF = ∠CAB.",
+        "Step 6: Consider △BFD: BF = ½AB, BD = ½BC, and ∠FBD = ∠ABC.",
+        "Step 7: Consider △CDE: CD = ½BC, CE = ½AC, and ∠DCE = ∠BCA.",
+        "Step 8: Since the three angles of △ABC are equal to the angles of the three external triangles respectively, and the sides are in the same ratio (½), by SAS criterion: △AEF ≅ △BFD ≅ △CDE.",
+        "Step 9: For △DEF: DE = ½AB, EF = ½BC, FD = ½AC, which are half the sides of △ABC.",
+        "Step 10: By SSS, △DEF is also congruent to each of △AEF, △BFD, △CDE (all have sides in the ratio 1:1:1)."
+      ],
+      "concept_tested": "Mid-point Theorem and congruence of triangles formed by midpoints",
+      "ncert_exercise_alignment": "Exercise 8.2, Challenge problems",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "The four triangles are congruent only if △ABC is equilateral.",
+          "reason": "The congruence holds for any triangle, not just equilateral triangles."
+        },
+        {
+          "wrong_answer": "The four triangles are congruent but △DEF has a different area.",
+          "reason": "If triangles are congruent, they have the same area. Here, all four triangles have equal areas (each ¼ of △ABC)."
+        }
+      ]
+    },
+    {
+      "question_id": "ch08_L3_q09",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "In parallelogram ABCD, the angle bisectors of angles A and B meet at point P. Find the measure of ∠APB.",
+      "answer": "∠APB = 90°",
+      "step_by_step_solution": [
+        "Step 1: In parallelogram ABCD, consecutive angles are supplementary: ∠A + ∠B = 180°.",
+        "Step 2: Let ∠A = α and ∠B = β, so α + β = 180°.",
+        "Step 3: AP is the angle bisector of ∠A, so ∠PAB = α/2.",
+        "Step 4: BP is the angle bisector of ∠B, so ∠PBA = β/2.",
+        "Step 5: In triangle APB, the sum of angles is 180°: ∠PAB + ∠PBA + ∠APB = 180°.",
+        "Step 6: Substituting: α/2 + β/2 + ∠APB = 180°.",
+        "Step 7: Simplifying: (α + β)/2 + ∠APB = 180°.",
+        "Step 8: Since α + β = 180°, we have 180°/2 + ∠APB = 180°.",
+        "Step 9: Therefore, 90° + ∠APB = 180°, so ∠APB = 90°."
+      ],
+      "concept_tested": "Angle bisectors in parallelograms and supplementary angles",
+      "ncert_exercise_alignment": "Exercise 8.1, Challenge problems",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "∠APB = 60°",
+          "reason": "This would only be true for specific parallelograms with particular angle measures, not in general."
+        },
+        {
+          "wrong_answer": "∠APB = 180° - α - β = 0°",
+          "reason": "Incorrectly applying the angle sum without considering that P is outside or inside the parallelogram."
+        }
+      ]
+    },
+    {
+      "question_id": "ch08_L3_q10",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "In trapezium ABCD where AB || DC, let the non-parallel sides AD and BC extended meet at point P. If AB = 6 cm, DC = 4 cm, and PD = 8 cm, find PA.",
+      "answer": "PA = 12 cm",
+      "step_by_step_solution": [
+        "Step 1: In trapezium ABCD with AB || DC, the non-parallel sides AD and BC extended meet at P.",
+        "Step 2: Since AB || DC, triangles PAB and PDC are similar (AA similarity: ∠P is common, ∠PAB = ∠PDC, ∠PBA = ∠PCD).",
+        "Step 3: From similarity, we have PA/PD = AB/DC.",
+        "Step 4: Substituting the known values: PA/8 = 6/4.",
+        "Step 5: Simplifying: PA/8 = 3/2.",
+        "Step 6: Therefore, PA = 8 × (3/2) = 12 cm."
+      ],
+      "concept_tested": "Similar triangles in trapeziums and proportionality",
+      "ncert_exercise_alignment": "Exercise 8.1, Q7",
+      "common_wrong_answers": [
+        {
+          "wrong_answer": "PA = 4 cm",
+          "reason": "Inverting the proportion: PA/8 = 4/6 instead of 6/4."
+        },
+        {
+          "wrong_answer": "PA = 10 cm",
+          "reason": "Adding DC to PD instead of using the similarity ratio: 8 + 2 = 10 (incorrect)."
+        }
+      ]
+    }
+  ]
+}

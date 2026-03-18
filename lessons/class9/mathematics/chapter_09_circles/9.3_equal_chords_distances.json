@@ -1,0 +1,40 @@
+{
+  "chapter_number": 9,
+  "chapter_name": "Circles",
+  "topic_section": "9.3",
+  "topic_name": "Equal Chords and their Distances from the Centre",
+  "hook": {
+    "type": "puzzle",
+    "content": "In a circular dartboard, two equal-length chords are drawn at different positions. Which chord is closer to the centre? The surprising answer: if the chords are truly equal, they must be equally close to the centre. Distance doesn't matter—equal chords stay equidistant!"
+  },
+  "concept_explanation": {
+    "plain_english": "The distance from the centre of a circle to a chord is defined as the length of the perpendicular dropped from the centre to the chord. This distance is a number that tells you how 'far' the chord is from the centre.\n\nNow here's the key insight: if two chords in the same circle are equal in length, then they must be at equal distances from the centre. Conversely, if two chords are at equal distances from the centre, they must be equal in length. This creates a perfect correspondence.\n\nWhy? Using the perpendicular bisector property from the previous lesson: a perpendicular from the centre bisects any chord. If you have two equal chords, each perpendicular bisects its respective chord into two equal halves. The geometry of these right triangles (formed by the radius, half-chord, and perpendicular distance) ensures that equal chords produce equal perpendiculars. It's a beautiful chain of reasoning: equal chords → equal halves → equal perpendiculars.",
+    "key_points": [
+      "Distance from the centre to a chord = length of perpendicular from centre to that chord",
+      "Equal chords are equidistant from the centre (Theorem 9.5)",
+      "Chords equidistant from the centre are equal in length (Theorem 9.6—the converse)"
+    ]
+  },
+  "ncert_example_walkthrough": {
+    "example_reference": "Standard Problem — Comparing Chord Distances",
+    "problem_statement": "In a circle with centre O and radius 10 cm, two chords AB and CD are both 12 cm long. Find the distance of each chord from the centre.",
+    "solution_steps": [
+      "Let M be the foot of perpendicular from O to chord AB, and N be the foot of perpendicular from O to chord CD.",
+      "By Theorem 9.3, M bisects AB, so AM = MB = 12/2 = 6 cm. Similarly, CN = ND = 6 cm.",
+      "In right triangle OMA, we have OA = 10 cm (radius), AM = 6 cm, and ∠OMA = 90°.",
+      "Using the Pythagorean theorem: OA² = OM² + AM², so 10² = OM² + 6², giving OM² = 100 − 36 = 64, and OM = 8 cm.",
+      "By Theorem 9.5, since AB = CD (both are 12 cm), they are equidistant from the centre. Therefore, ON = OM = 8 cm."
+    ],
+    "final_answer": "Each chord is at a distance of 8 cm from the centre."
+  },
+  "common_mistakes": [
+    "Confusing 'distance from centre' with 'distance from circumference'—distance from centre is what matters for this theorem, measured perpendicular to the chord.",
+    "Forgetting to use the Pythagorean theorem correctly with the perpendicular—remember the perpendicular bisects the chord, creating right triangles with the radius as hypotenuse.",
+    "Assuming that chords at the same distance from centre are automatically equal without using Theorem 9.6—state the theorem explicitly when claiming equality based on distance."
+  ],
+  "summary": [
+    "The distance from the centre to a chord is always measured perpendicular to the chord",
+    "Equal chords in the same circle are equidistant from the centre—a key equivalence for comparing chords",
+    "Use these theorems combined with the Pythagorean theorem to find unknown distances or chord lengths in circle problems"
+  ]
+}

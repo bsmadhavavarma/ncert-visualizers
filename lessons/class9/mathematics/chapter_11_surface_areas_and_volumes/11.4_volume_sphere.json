@@ -1,0 +1,41 @@
+{
+  "chapter_number": 11,
+  "chapter_name": "Surface Areas and Volumes",
+  "topic_section": "11.4",
+  "topic_name": "Volume of a Sphere",
+  "hook": {
+    "type": "real_world_example",
+    "content": "A basketball manufacturer needs to calculate how much rubber is used to fill a ball. Or a geologist needs to estimate the mass of a spherical ore sample from its density. Both need the volume formula: V = (4/3)πr³. It's a number that appears everywhere from planets to atoms."
+  },
+  "concept_explanation": {
+    "plain_english": "The volume of a sphere with radius r is given by the formula V = (4/3)πr³. This formula is more complex than the cylinder or cone formulas because you're measuring space in all directions equally around a centre point.\n\nWhy the (4/3)? It comes from calculus, but intuitively, think of it as a scaling factor. While the surface area of a sphere scales with r² (area always depends on squared dimensions), volume scales with r³ (volume depends on three dimensions). The (4/3)π is the specific constant that balances these dimensions for a perfect sphere.\n\nFor a hemisphere (half a sphere), the volume is simply half of the sphere's volume: V = (2/3)πr³. This is straightforward—cut the sphere in half, get half the volume.\n\nThese formulas are essential in real-world applications: calculating the weight of a ball from its material density, estimating the volume of water in a spherical tank, or determining the mass of a planet.",
+    "key_points": [
+      "Volume of a sphere = (4/3)πr³, where r is the radius",
+      "Volume of a hemisphere = (2/3)πr³ (exactly half the sphere)",
+      "To find radius from volume, use r = ∛[3V/(4π)]"
+    ]
+  },
+  "ncert_example_walkthrough": {
+    "example_reference": "NCERT Example — Sphere Mass from Density",
+    "problem_statement": "A shot-put is a sphere with radius 4.9 cm. If the material has a density of 7.8 g/cm³, find the mass of the shot-put.",
+    "solution_steps": [
+      "Given: radius r = 4.9 cm, density = 7.8 g/cm³.",
+      "Step 1: Calculate volume. V = (4/3)πr³ = (4/3) × (22/7) × (4.9)³.",
+      "Step 2: Calculate (4.9)³. (4.9)³ = 117.649 cm³.",
+      "Step 3: Substitute. V = (4/3) × (22/7) × 117.649.",
+      "Step 4: Simplify. V = (4 × 22 × 117.649) / (3 × 7) = (88 × 117.649) / 21 = 10,353.112 / 21 ≈ 493.0 cm³.",
+      "Step 5: Calculate mass. Mass = Volume × Density = 493.0 × 7.8 ≈ 3,845.4 g ≈ 3.85 kg."
+    ],
+    "final_answer": "Volume ≈ 493 cm³; Mass ≈ 3.85 kg (or 3,845 g)."
+  },
+  "common_mistakes": [
+    "Using diameter instead of radius—the formula explicitly uses radius r, not diameter d. If given diameter, divide by 2 first.",
+    "Forgetting the cubic relationship—volume is r³, not r². A small error in radius makes a big difference when cubed: doubling the radius increases volume 8 times, not 4 times.",
+    "Confusing the 1/3 from cone volume with the 4/3 for sphere—they're different constants. Sphere has 4/3, cone has 1/3. Mixing them up is a classic mistake."
+  ],
+  "summary": [
+    "Volume of a sphere = (4/3)πr³—the cubic term reflects the 3D nature of space",
+    "A hemisphere has exactly half the volume of the full sphere: (2/3)πr³",
+    "These formulas are crucial for physics and real-world applications involving spheres, from shot-puts to planets"
+  ]
+}

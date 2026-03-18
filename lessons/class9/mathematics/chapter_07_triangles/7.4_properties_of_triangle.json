@@ -1,0 +1,45 @@
+{
+  "chapter_number": 7,
+  "chapter_name": "Triangles",
+  "topic_section": "7.4",
+  "topic_name": "Some Properties of a Triangle",
+  "hook": {
+    "type": "real_world_example",
+    "content": "In an isosceles triangle (like a roof truss), the two equal sides create two equal base angles. Flip this around: if you see a triangle where two angles are equal, you can conclude those sides are equal without measuring. Architects and engineers use this principle daily: equal angles guarantee equal sides, making structures predictable and strong."
+  },
+  "concept_explanation": {
+    "plain_english": "Isosceles and equilateral triangles have elegant relationships between sides and angles. Theorem 7.2 states: if a triangle has two equal sides (isosceles), then the angles opposite those sides are equal. For example, in triangle ABC where AB = AC, the angles ∠B and ∠C (opposite the equal sides) are equal. This is because if we draw a line from A perpendicular to BC, it bisects BC and creates two congruent right triangles, which forces the base angles to be equal.\n\nTheorem 7.3 is the converse: if two angles of a triangle are equal, then the sides opposite those angles are equal. So if ∠B = ∠C in triangle ABC, then AB = AC. Combined, these theorems tell us: in any triangle, equal sides and equal angles are on opposite sides of the relationship. An equilateral triangle, with all three sides equal, has all three angles equal—each measuring exactly 60° because the sum of angles in a triangle is 180° and 180° ÷ 3 = 60°.\n\nThese properties appear constantly in geometry: proving a triangle is isosceles, finding unknown angles, and constructing specific triangles all rely on this fundamental relationship between side equality and angle equality.",
+    "key_points": [
+      "Theorem 7.2: If two sides of a triangle are equal, the angles opposite those sides are equal (isosceles triangle property)",
+      "Theorem 7.3 (Converse): If two angles of a triangle are equal, the sides opposite those angles are equal",
+      "In an isosceles triangle, the two equal sides are called legs, and the third side is the base. The angles at the base are equal.",
+      "Equilateral triangle: all three sides equal, all three angles equal (each = 60°)",
+      "These properties allow us to prove a triangle is isosceles or equilateral by checking either sides or angles"
+    ]
+  },
+  "ncert_example_walkthrough": {
+    "example_reference": "NCERT Example 4 (Representative)",
+    "problem_statement": "In triangle ABC, the angle bisector AD from vertex A is perpendicular to side BC. Prove that triangle ABC is isosceles (AB = AC).",
+    "solution_steps": [
+      "Let D be the point where the angle bisector from A meets BC",
+      "Given: AD bisects ∠BAC, so ∠BAD = ∠CAD",
+      "Given: AD ⊥ BC, so ∠ADB = ∠ADC = 90°",
+      "In triangle ABD and triangle ACD: ∠BAD = ∠CAD (given), AD = AD (common side), and ∠ADB = ∠ADC (both 90°)",
+      "By ASA congruence: △ABD ≅ △ACD",
+      "By CPCT: AB = AC",
+      "Therefore, triangle ABC is isosceles"
+    ],
+    "final_answer": "△ABC is isosceles with AB = AC, proven by showing △ABD ≅ △ACD using the angle bisector and perpendicularity conditions"
+  },
+  "common_mistakes": [
+    "Assuming equal angles in any triangle means the triangle is isosceles: this is true only for the two angles in question. If ∠A = ∠B, then the sides opposite them (BC and AC) are equal, making AC = BC. The triangle is isosceles with respect to those angles, but might not be isosceles overall unless additional conditions apply.",
+    "Forgetting that the equal sides' property refers to opposite angles: the equal sides are opposite the equal angles, not adjacent. In isosceles △ABC with AB = AC, the equal angles are ∠B and ∠C (opposite the equal sides), not ∠A.",
+    "Confusing 'angle bisector is perpendicular' with 'perpendicular bisector': an angle bisector and a perpendicular bisector are different lines with different properties. Here, the angle bisector from the apex happens to be perpendicular, which is a special condition."
+  ],
+  "summary": [
+    "Theorem 7.2: Two equal sides in a triangle create two equal base angles (isosceles property)",
+    "Theorem 7.3: Two equal angles in a triangle create two equal opposite sides (converse of isosceles)",
+    "These theorems work together: equal sides ↔ equal opposite angles. Check either to identify or prove isosceles triangles.",
+    "Equilateral triangles (all sides equal) have all angles equal to 60°, combining both theorems perfectly"
+  ]
+}

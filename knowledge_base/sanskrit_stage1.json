@@ -1,0 +1,1286 @@
+{
+  "stage": {
+    "stage_id": 1,
+    "stage_name": "Sanskrit Foundations",
+    "class_level": 9,
+    "book": "Ruchira Part 1",
+    "description": "Start from zero — alphabet, genders, present tense verbs, basic sentences. Designed for English-only learners with language dyslexia.",
+    "estimated_time": "3-4 hours",
+    "modules": [
+      {
+        "module_id": "s1_m1",
+        "module_name": "Vowels (स्वराः)",
+        "grammar_topic": "Sanskrit vowel system — short and long pairs",
+        "grammar_explanation": "Sanskrit has 16 vowels arranged in 8 short/long pairs. Length changes meaning, just like the difference between 'ship' and 'sheep' in English. Every vowel has a short version (one beat) and a long version (two beats). The short forms are basic building blocks; the long forms are extensions of those same sounds, lasting twice as long when you say them aloud.",
+        "script_tip": "Short and long vowel pairs always look related visually. अ→आ adds a right-side vertical line. इ→ई adds a curly loop on top. उ→ऊ adds a curly loop below. Learn to spot this pattern — if you see the relationship, you've already learned both letters as a pair, not separately.",
+        "vocabulary": [
+          {
+            "devanagari": "अ",
+            "roman": "a",
+            "english": "short 'a' as in 'ago'",
+            "type": "vowel",
+            "memory_hook": "Think 'AGO' — the 'a' is clipped, one syllable beat"
+          },
+          {
+            "devanagari": "आ",
+            "roman": "aa",
+            "english": "long 'a' as in 'father'",
+            "type": "vowel",
+            "memory_hook": "FATHER — the 'a' is stretched out, two beat syllable — notice the extra line on the right side of अ"
+          },
+          {
+            "devanagari": "इ",
+            "roman": "i",
+            "english": "short 'i' as in 'bit'",
+            "type": "vowel",
+            "memory_hook": "Short sharp I sound — like a quick poke"
+          },
+          {
+            "devanagari": "ई",
+            "roman": "ii",
+            "english": "long 'ee' as in 'feet'",
+            "type": "vowel",
+            "memory_hook": "FEET — stretched out ee sound. Look for the curly loop on top of इ — that's the long marker"
+          },
+          {
+            "devanagari": "उ",
+            "roman": "u",
+            "english": "short 'u' as in 'put'",
+            "type": "vowel",
+            "memory_hook": "Put your lips in a U-shape — it's a quick, clipped sound"
+          },
+          {
+            "devanagari": "ऊ",
+            "roman": "uu",
+            "english": "long 'oo' as in 'food'",
+            "type": "vowel",
+            "memory_hook": "FOOD — round lips and hold the sound. See the loop on उ? That marks the long version"
+          },
+          {
+            "devanagari": "ऋ",
+            "roman": "ri",
+            "english": "'ri' as in 'river'",
+            "type": "vowel",
+            "memory_hook": "RIVER — the 'ri' sound. Unique vowel, curled shape looks like a question mark"
+          },
+          {
+            "devanagari": "ए",
+            "roman": "e",
+            "english": "'ay' as in 'day'",
+            "type": "vowel",
+            "memory_hook": "DAY — the 'ay' diphthong, triangle shape pointing right"
+          },
+          {
+            "devanagari": "ऐ",
+            "roman": "ai",
+            "english": "'eye' as in 'eye'",
+            "type": "vowel",
+            "memory_hook": "EYE — slightly longer than 'ay', wider triangle"
+          },
+          {
+            "devanagari": "ओ",
+            "roman": "o",
+            "english": "'o' as in 'go'",
+            "type": "vowel",
+            "memory_hook": "GO — lips round, one beat, oval shape"
+          },
+          {
+            "devanagari": "औ",
+            "roman": "au",
+            "english": "'ow' as in 'cow'",
+            "type": "vowel",
+            "memory_hook": "COW — longer, diphthong sound, wider oval"
+          },
+          {
+            "devanagari": "अं",
+            "roman": "am",
+            "english": "nasal hum, like 'hung' not 'hum'",
+            "type": "vowel",
+            "memory_hook": "Anusvara (colon dots) — nasal twang on any vowel, like humming through your nose"
+          },
+          {
+            "devanagari": "अः",
+            "roman": "ah",
+            "english": "soft exhale, like final 'h' in 'uh'",
+            "type": "vowel",
+            "memory_hook": "Visarga (two dots like colon) — whispered breath at the end, not a full vowel"
+          },
+          {
+            "devanagari": "ँ",
+            "roman": "m-nasal",
+            "english": "nasal marker on any vowel (candrabindu)",
+            "type": "vowel",
+            "memory_hook": "Candrabindu — crescent moon + dot, sits on top, makes vowel nasal like French 'on'"
+          }
+        ],
+        "key_sentences": [
+          {
+            "devanagari": "अहम्",
+            "roman": "aham",
+            "english": "I (subject)",
+            "grammar_note": "aham = a(short a) + ham(consonant ha + m-nasal). Subject pronoun, nominative singular."
+          },
+          {
+            "devanagari": "आगच्छति",
+            "roman": "aagacchati",
+            "english": "He/she comes",
+            "grammar_note": "aa(long a) + gacchati(comes). The long 'aa' signals different meaning than short 'a'. Verb in 3rd person singular present tense."
+          }
+        ],
+        "common_mistakes": [
+          "Confusing अ (short a) with आ (long a) — they mean different things! Short is 'ago', long is 'father'. Listen to the length.",
+          "Confusing इ (short i) with ई (long ii) — if you say 'bit' vs 'feet', you'll hear the difference. Same vowel, different length.",
+          "Treating anusvara (अं) and visarga (अः) as separate vowels — they're not vowels, they're modifiers that add sound after any vowel."
+        ],
+        "questions": [
+          {
+            "q_id": "s1_m1_q1",
+            "type": "mcq",
+            "question": "Which of these correctly shows the devanagari for the short 'a' sound (as in 'ago')?",
+            "options": [
+              "अ",
+              "आ",
+              "ऋ",
+              "ए"
+            ],
+            "answer": "अ",
+            "explanation": "अ is the short 'a' vowel. आ (with the extra line on the right) is the long version. Remember: short vowel, short shape.",
+            "hint": "Look for the simplest form without extra marks. Short sound = short shape."
+          },
+          {
+            "q_id": "s1_m1_q2",
+            "type": "mcq",
+            "question": "In Sanskrit, the long vowel अ (aa) and short vowel अ (a) are like 'father' and 'ago' in English. What changes when a vowel becomes long?",
+            "options": [
+              "The vowel sound stretches out to two beats",
+              "The vowel disappears completely",
+              "The vowel gains a consonant sound",
+              "Nothing changes; length doesn't matter"
+            ],
+            "answer": "The vowel sound stretches out to two beats",
+            "explanation": "Long vowels in Sanskrit last twice as long as short vowels. 'Father' has a long 'a' sound; 'ago' has a short one. In Sanskrit, this length difference changes the meaning of words.",
+            "hint": "Say 'ago' quickly, then 'father' slowly. Feel the difference in duration."
+          },
+          {
+            "q_id": "s1_m1_q3",
+            "type": "mcq",
+            "question": "Which vowel pair shows the short/long relationship with visual similarity?",
+            "options": [
+              "अ and आ — आ adds a vertical line on the right",
+              "इ and ऊ — completely different shapes",
+              "उ and ए — unrelated",
+              "ऐ and औ — mirror images"
+            ],
+            "answer": "अ and आ — आ adds a vertical line on the right",
+            "explanation": "Vowel pairs always keep visual relationship. अ→आ adds a right-side stroke. इ→ई adds a curly loop on top. This pattern helps you learn pairs together, not separately.",
+            "hint": "Look at the devanagari letters. Does the long form add something to the short form?"
+          },
+          {
+            "q_id": "s1_m1_q4",
+            "type": "mcq",
+            "question": "How many short/long vowel pairs are there in Sanskrit?",
+            "options": [
+              "4 pairs",
+              "8 pairs",
+              "12 pairs",
+              "16 pairs"
+            ],
+            "answer": "8 pairs",
+            "explanation": "Sanskrit has 8 short/long vowel pairs: a-aa, i-ii, u-uu, ri (no long pair), e-ai, o-au. Total = 14-16 vowels depending on how you count anusvara and visarga.",
+            "hint": "Count the vowels you learned. Each pair has a short form and a long form stretched twice as long."
+          },
+          {
+            "q_id": "s1_m1_q5",
+            "type": "mcq",
+            "question": "Which devanagari vowel matches the English pronunciation 'ee' as in 'feet'?",
+            "options": [
+              "इ",
+              "ई",
+              "ए",
+              "ऐ"
+            ],
+            "answer": "ई",
+            "explanation": "ई (long ii) is the stretched-out 'ee' sound in 'feet'. इ (short i) is the quick 'i' in 'bit'. ई has a curly loop on top — that's the long marker.",
+            "hint": "Say 'feet' and hold the 'ee' sound. That's a long vowel. Now say 'bit' — that's short."
+          }
+        ]
+      },
+      {
+        "module_id": "s1_m2",
+        "module_name": "Consonants (व्यञ्जनाः)",
+        "grammar_topic": "Sanskrit consonant system organized by mouth position",
+        "grammar_explanation": "Sanskrit's 35 consonants are organized by WHERE in your mouth you make the sound — from the back of the throat (ka-group) to the lips (pa-group). This built-in system is a memory tool: learn the 5 family groups of 5 consonants each, and the stragglers (semivowels, sibilants, h). Each family sounds similar because they come from the same mouth position, just with different amounts of breath or voice.",
+        "script_tip": "Each group of 5 shares visual DNA. The ka-group (क ख ग घ ङ) all share a curved stroke on the left side. The pa-group (प फ ब भ म) all have rounded bottoms. The ta-group consonants have angular shapes. Train your eye to spot family resemblance FIRST, then memorize individual details. This prevents confusion between similar-looking letters.",
+        "vocabulary": [
+          {
+            "devanagari": "क",
+            "roman": "ka",
+            "english": "k sound as in 'sky'",
+            "type": "consonant",
+            "memory_hook": "Throat-back sound. SKY. Simple curved shape — first member of the ka-family."
+          },
+          {
+            "devanagari": "ख",
+            "roman": "kha",
+            "english": "kh sound as in 'khal' (aspirated k)",
+            "type": "consonant",
+            "memory_hook": "Aspirated K — breathier version of क. Adding a breath changes the sound. Same family group."
+          },
+          {
+            "devanagari": "ग",
+            "roman": "ga",
+            "english": "g sound as in 'go'",
+            "type": "consonant",
+            "memory_hook": "GO. Voiced version of ka (your vocal cords vibrate). Same family, different voice."
+          },
+          {
+            "devanagari": "घ",
+            "roman": "gha",
+            "english": "gh sound as in 'ghost' (aspirated g)",
+            "type": "consonant",
+            "memory_hook": "Aspirated G. GHOST. Breathier, voiced version of kha. Still ka-family."
+          },
+          {
+            "devanagari": "ङ",
+            "roman": "nga",
+            "english": "ng sound as in 'sing' (nasal)",
+            "type": "consonant",
+            "memory_hook": "SING. Nasal sound, air through the nose. Ka-family nasal version."
+          },
+          {
+            "devanagari": "च",
+            "roman": "ca",
+            "english": "ch sound as in 'chair'",
+            "type": "consonant",
+            "memory_hook": "CHAIR. Palate (roof of mouth) sound. Ca-family begins here, one position forward from ka."
+          },
+          {
+            "devanagari": "छ",
+            "roman": "cha",
+            "english": "chh sound as in 'catch-her' (aspirated ch)",
+            "type": "consonant",
+            "memory_hook": "Aspirated CH. CATCH-HER. More breath than च. Ca-family."
+          },
+          {
+            "devanagari": "ज",
+            "roman": "ja",
+            "english": "j sound as in 'job'",
+            "type": "consonant",
+            "memory_hook": "JOB. Voiced ch-sound. Ca-family."
+          },
+          {
+            "devanagari": "झ",
+            "roman": "jha",
+            "english": "jh sound as in 'jog-hard' (aspirated j)",
+            "type": "consonant",
+            "memory_hook": "Aspirated J. More breath. Ca-family."
+          },
+          {
+            "devanagari": "ञ",
+            "roman": "nya",
+            "english": "ny sound as in 'canyon'",
+            "type": "consonant",
+            "memory_hook": "CANYON. Nasal palate sound. Ca-family nasal."
+          },
+          {
+            "devanagari": "ट",
+            "roman": "Ta",
+            "english": "retroflex t — tongue curled back, hard 't'",
+            "type": "consonant",
+            "memory_hook": "RETROFLEX — tongue curves back. NOT like English 't'. Harder, deeper sound. Ta-family begins, one position back."
+          },
+          {
+            "devanagari": "ठ",
+            "roman": "Tha",
+            "english": "retroflex th — aspirated hard t",
+            "type": "consonant",
+            "memory_hook": "Aspirated retroflex T. More breath, curved-back tongue. Ta-family."
+          },
+          {
+            "devanagari": "ड",
+            "roman": "Da",
+            "english": "retroflex d — voiced hard d",
+            "type": "consonant",
+            "memory_hook": "Voiced retroflex T. Vibrating vocal cords, curled-back tongue. Ta-family."
+          },
+          {
+            "devanagari": "ढ",
+            "roman": "Dha",
+            "english": "retroflex dh — aspirated voiced d",
+            "type": "consonant",
+            "memory_hook": "Aspirated voiced retroflex D. Breath + voice + curled tongue. Ta-family."
+          },
+          {
+            "devanagari": "ण",
+            "roman": "Na",
+            "english": "retroflex n — nasal with curled-back tongue",
+            "type": "consonant",
+            "memory_hook": "Nasal retroflex N. Air through nose, tongue curled back. Ta-family."
+          },
+          {
+            "devanagari": "त",
+            "roman": "ta",
+            "english": "dental t — like English 't', tongue against teeth",
+            "type": "consonant",
+            "memory_hook": "DENTAL T. Like English 't'. Lighter, thinner sound than retroflex ट. Different family (ta-family)."
+          },
+          {
+            "devanagari": "थ",
+            "roman": "tha",
+            "english": "dental th — aspirated dental t",
+            "type": "consonant",
+            "memory_hook": "Aspirated DENTAL T. Breathier, tongue at teeth. Ta-family, different from retroflex ठ."
+          },
+          {
+            "devanagari": "द",
+            "roman": "da",
+            "english": "dental d — voiced, tongue at teeth",
+            "type": "consonant",
+            "memory_hook": "DENTAL D. Lighter, vibrating, teeth-based. Different from retroflex ड. Ta-family."
+          },
+          {
+            "devanagari": "ध",
+            "roman": "dha",
+            "english": "dental dh — aspirated voiced dental d",
+            "type": "consonant",
+            "memory_hook": "Aspirated DENTAL D. Breath + voice + teeth. Ta-family."
+          },
+          {
+            "devanagari": "न",
+            "roman": "na",
+            "english": "dental n — nasal with tongue at teeth",
+            "type": "consonant",
+            "memory_hook": "DENTAL N. Air through nose, tongue at teeth. Most common nasal in Sanskrit. Ta-family."
+          },
+          {
+            "devanagari": "प",
+            "roman": "pa",
+            "english": "p sound as in 'pat'",
+            "type": "consonant",
+            "memory_hook": "PAT. Labial (lips). Pa-family starts here. Clap your lips together."
+          },
+          {
+            "devanagari": "फ",
+            "roman": "pha",
+            "english": "ph sound as in 'philosophy' (aspirated p)",
+            "type": "consonant",
+            "memory_hook": "Aspirated P. PHILOSOPHY. More breath between lips. Pa-family."
+          },
+          {
+            "devanagari": "ब",
+            "roman": "ba",
+            "english": "b sound as in 'bat'",
+            "type": "consonant",
+            "memory_hook": "BAT. Voiced P. Lips vibrate. Pa-family."
+          },
+          {
+            "devanagari": "भ",
+            "roman": "bha",
+            "english": "bh sound as in 'rub-hard' (aspirated b)",
+            "type": "consonant",
+            "memory_hook": "Aspirated B. RUB-HARD. Breath + voice + lips. Pa-family."
+          },
+          {
+            "devanagari": "म",
+            "roman": "ma",
+            "english": "m sound as in 'mama'",
+            "type": "consonant",
+            "memory_hook": "MAMA. Nasal labial — air through nose, lips together. Most common nasal. Pa-family."
+          },
+          {
+            "devanagari": "य",
+            "roman": "ya",
+            "english": "y sound as in 'yes'",
+            "type": "consonant",
+            "memory_hook": "YES. Semivowel (can act like a vowel sometimes). Not part of any family group."
+          },
+          {
+            "devanagari": "र",
+            "roman": "ra",
+            "english": "r sound as in 'red'",
+            "type": "consonant",
+            "memory_hook": "RED. Semivowel. Liquids (r, l) can carry vowel sounds. Not in family groups."
+          },
+          {
+            "devanagari": "ल",
+            "roman": "la",
+            "english": "l sound as in 'light'",
+            "type": "consonant",
+            "memory_hook": "LIGHT. Semivowel liquid. Tongue on the ridge behind teeth. Semivowel, not in family groups."
+          },
+          {
+            "devanagari": "व",
+            "roman": "va",
+            "english": "v/w sound (between English 'v' and 'w')",
+            "type": "consonant",
+            "memory_hook": "VASE or WINE. Labiodental (lower lip on upper teeth). Semivowel, can be vowel-like."
+          },
+          {
+            "devanagari": "श",
+            "roman": "sha",
+            "english": "sh sound as in 'share'",
+            "type": "consonant",
+            "memory_hook": "SHARE. Palatal sibilant (whistling sound). Sibilant group, not family-based."
+          },
+          {
+            "devanagari": "ष",
+            "roman": "Sha",
+            "english": "retroflex sh — sh with curled-back tongue",
+            "type": "consonant",
+            "memory_hook": "Retroflex SH. Curled tongue. Different from palatal श. Sibilant, retroflex variety."
+          },
+          {
+            "devanagari": "स",
+            "roman": "sa",
+            "english": "s sound as in 'sun'",
+            "type": "consonant",
+            "memory_hook": "SUN. Dental sibilant. Most common sibilant. Teeth-based hiss."
+          },
+          {
+            "devanagari": "ह",
+            "roman": "ha",
+            "english": "h sound as in 'hello'",
+            "type": "consonant",
+            "memory_hook": "HELLO. Voiceless breath. Standalone, not in families."
+          }
+        ],
+        "key_sentences": [
+          {
+            "devanagari": "कक्षा शान्ता है",
+            "roman": "kaksha shanta hai",
+            "english": "The classroom is peaceful",
+            "grammar_note": "kaksha (class-noun) शान्ता (quiet-adjective, feminine) hai (is). Uses ka-group (क), retroflex ष, and palatal श consonants."
+          },
+          {
+            "devanagari": "गज: वनं गच्छति",
+            "roman": "gajah vanam gacchati",
+            "english": "The elephant goes to the forest",
+            "grammar_note": "gajah (elephant-subject) vanam (forest-accusative) gacchati (goes). Uses ga, and gacchati verb with ch-palatal and retroflex ट."
+          }
+        ],
+        "common_mistakes": [
+          "Confusing aspirated pairs: ग (ga) vs घ (gha). Aspirated means breathier. Say 'go' vs 'go-hard' — feel the difference in breath. Same with other pairs (ka/kha, ta/tha, etc.).",
+          "Confusing retroflex ट (Ta) with dental त (ta). Retroflex has a curled-back tongue — deeper, harder sound. Dental is lighter, like English 't'. They're completely different sounds in different families.",
+          "Not pronouncing aspirated consonants correctly. In English we barely aspirate; in Sanskrit it's obvious. kha ≠ ka. These are different phonemes (separate sounds)."
+        ],
+        "questions": [
+          {
+            "q_id": "s1_m2_q1",
+            "type": "mcq",
+            "question": "Which of these consonants belongs to the ka-family (velar — throat-back)?",
+            "options": [
+              "त (ta)",
+              "ग (ga)",
+              "प (pa)",
+              "स (sa)"
+            ],
+            "answer": "ग (ga)",
+            "explanation": "The ka-family (क ख ग घ ङ) are all made at the back of the throat/velum. They share visual DNA and similar mouth position. ग (ga) is the voiced member of this family.",
+            "hint": "Say 'ka' and 'ga' — feel the same position in the back of your throat. That's the ka-family."
+          },
+          {
+            "q_id": "s1_m2_q2",
+            "type": "mcq",
+            "question": "What is the difference between क (ka) and ख (kha)?",
+            "options": [
+              "ख is softer and quieter",
+              "ख has more breath — it's aspirated",
+              "ख is voiced; क is unvoiced",
+              "They sound identical"
+            ],
+            "answer": "ख has more breath — it's aspirated",
+            "explanation": "Aspirated consonants have more breath between your vocal cords. क (ka) is plain; ख (kha) is breathier. Listen: 'ka' vs 'k-ha'. Same mouth position, different amount of breath.",
+            "hint": "Say 'ka' quickly, then 'kha' with a puff of air. Aspiration = extra breath."
+          },
+          {
+            "q_id": "s1_m2_q3",
+            "type": "mcq",
+            "question": "Which of these is a retroflex consonant (tongue curled back)?",
+            "options": [
+              "त (ta) — dental",
+              "ट (Ta) — retroflex",
+              "न (na) — dental",
+              "प (pa) — labial"
+            ],
+            "answer": "ट (Ta) — retroflex",
+            "explanation": "Retroflex consonants (ट ठ ड ढ ण) are made with the tongue curled backward. They sound different from dental consonants (त थ द ध न) which use the teeth. ट is harder and deeper than त.",
+            "hint": "Curl your tongue back and make a 't' sound. That's retroflex ट. Now flatten your tongue against your teeth — that's dental त."
+          },
+          {
+            "q_id": "s1_m2_q4",
+            "type": "mcq",
+            "question": "Which consonant family is made by bringing your lips together (labial)?",
+            "options": [
+              "Ka-family (throat)",
+              "Ta-family (teeth)",
+              "Pa-family (lips)",
+              "Sibilants (hissing)"
+            ],
+            "answer": "Pa-family (lips)",
+            "explanation": "The pa-family (प फ ब भ म) are all labial consonants — you clap or round your lips to make them. All five members share this feature and visual shape (rounded bottoms in devanagari).",
+            "hint": "Say 'papa' — feel your lips closing together. That's the pa-family."
+          },
+          {
+            "q_id": "s1_m2_q5",
+            "type": "mcq",
+            "question": "What do semivowels (य र ल व) mean, and why are they called that?",
+            "options": [
+              "They are partially consonants, partially vowels — they can carry vowel sounds",
+              "They are softer versions of regular consonants",
+              "They always appear after vowels",
+              "They have no fixed pronunciation"
+            ],
+            "answer": "They are partially consonants, partially vowels — they can carry vowel sounds",
+            "explanation": "Semivowels (approximants) like 'y', 'r', 'l', 'v' can act like vowels — they can be syllabic (carry the main sound of a syllable) or like consonants. In Sanskrit, they're flexible and often bridge consonant clusters.",
+            "hint": "Say 'rhythm' — sometimes 'rhythm' uses 'r' as a vowel sound (no separate vowel). That's a semivowel in action."
+          }
+        ]
+      },
+      {
+        "module_id": "s1_m3",
+        "module_name": "Masculine Nouns — a-stem (पुल्लिंग अकारान्त)",
+        "grammar_topic": "Nominative masculine singular -ah ending (subject marker)",
+        "grammar_explanation": "Sanskrit nouns have 3 genders — masculine, feminine, neuter — just like French or Spanish. You have to learn the gender of each noun. Masculine nouns ending in the 'a' sound (a-stem) transform when they're the SUBJECT of a sentence: the stem 'baala' (boy) becomes 'baalah' with a soft breath sound (ः called visarga) at the end. That '-ah' is the subject marker in Sanskrit. The subject always 'does' the action, and the nominative case marks it as the doer.",
+        "script_tip": "The subject marker ः (visarga — two vertically stacked dots) appears right after the last consonant of masculine subject nouns. When you spot ः at word-end, you've found your subject — it's the thing DOING the action. Train your eye to hunt for this ः symbol; it's your GPS for finding subjects.",
+        "vocabulary": [
+          {
+            "devanagari": "बालः",
+            "roman": "baalah",
+            "english": "the boy (subject/nominative)",
+            "type": "noun-masculine",
+            "memory_hook": "BAL (child stem) + AH (subject marker ः). Imagine the boy ACTING — he's the doer, so he gets the -ah subject marker."
+          },
+          {
+            "devanagari": "नरः",
+            "roman": "narah",
+            "english": "the man (subject)",
+            "type": "noun-masculine",
+            "memory_hook": "NAR (man/hero) + AH. He's masculine and a subject, so he gets the ः."
+          },
+          {
+            "devanagari": "अश्वः",
+            "roman": "ashvah",
+            "english": "the horse (subject)",
+            "type": "noun-masculine",
+            "memory_hook": "ASH (horse) + VAH (with v-sound) + AH subject marker. Horses are masculine, subjects take -ah."
+          },
+          {
+            "devanagari": "गजः",
+            "roman": "gajah",
+            "english": "the elephant (subject)",
+            "type": "noun-masculine",
+            "memory_hook": "GAJ (elephant) + AH. Big animals, masculine subjects."
+          },
+          {
+            "devanagari": "वृक्षः",
+            "roman": "vrkshah",
+            "english": "the tree (subject)",
+            "type": "noun-masculine",
+            "memory_hook": "VRKSH (tree) + AH. Even things can be subjects — this tree can 'act' (grow, sway, etc.)."
+          },
+          {
+            "devanagari": "चन्द्रः",
+            "roman": "chandrah",
+            "english": "the moon (subject)",
+            "type": "noun-masculine",
+            "memory_hook": "CHAND (moon) + RAH with R. Moon is masculine in Sanskrit, subjects get -ah."
+          },
+          {
+            "devanagari": "देवः",
+            "roman": "devah",
+            "english": "the god (subject)",
+            "type": "noun-masculine",
+            "memory_hook": "DEV (god/divine) + AH. Gods are masculine, and they definitely do things (protect, create)."
+          },
+          {
+            "devanagari": "पुत्रः",
+            "roman": "putrah",
+            "english": "the son (subject)",
+            "type": "noun-masculine",
+            "memory_hook": "PUTR (son) + AH. Son/male child, subject form."
+          },
+          {
+            "devanagari": "छात्रः",
+            "roman": "chhatrah",
+            "english": "the student (subject)",
+            "type": "noun-masculine",
+            "memory_hook": "CCHAT (student, with ch-palatal sound) + RAH + AH. Students (masculine) study — they're doers, subjects."
+          },
+          {
+            "devanagari": "मृगः",
+            "roman": "mrigah",
+            "english": "the deer (subject)",
+            "type": "noun-masculine",
+            "memory_hook": "MRIG (deer) + AH. Masculine animal, subject marker. Deer run and leap."
+          },
+          {
+            "devanagari": "पर्वतः",
+            "roman": "parvatah",
+            "english": "the mountain (subject)",
+            "type": "noun-masculine",
+            "memory_hook": "PARVAT (mountain, with retroflex ट) + AH. Masculine noun. Mountains stand still, but they 'exist' (verb = to be)."
+          },
+          {
+            "devanagari": "राजा",
+            "roman": "rajaa",
+            "english": "the king (subject/nominative — irregular)",
+            "type": "noun-masculine",
+            "memory_hook": "RAJ (king/rule) + AA (long vowel). IRREGULAR — king ends in -aa not -ah! This is an exception. Memorize it."
+          }
+        ],
+        "key_sentences": [
+          {
+            "devanagari": "बालः पठति।",
+            "roman": "baalah pathati.",
+            "english": "The boy reads.",
+            "grammar_note": "baalah = masculine nominative singular (subject, with ः). pathati = verb, 3rd person singular present (he/she/it reads). Complete sentence: subject does action."
+          },
+          {
+            "devanagari": "अश्वः धावति।",
+            "roman": "ashvah dhavati.",
+            "english": "The horse runs.",
+            "grammar_note": "ashvah = masculine nominative (subject). dhavati = runs (3rd sg present). Retroflex ध (dha) consonant in the verb."
+          },
+          {
+            "devanagari": "छात्रः पत्रं लिखति।",
+            "roman": "chhatrah patram likhati.",
+            "english": "The student writes a letter.",
+            "grammar_note": "chhatrah = subject (nominative). patram = accusative object (letter). likhati = writes. Word order is flexible; endings tell the roles."
+          },
+          {
+            "devanagari": "देवः जगत् रक्षति।",
+            "roman": "devah jagat rakshati.",
+            "english": "The god protects the world.",
+            "grammar_note": "devah = subject (nominative masculine). jagat = world (neuter accusative). rakshati = protects. ः marks the masculine subject."
+          }
+        ],
+        "common_mistakes": [
+          "Using the stem form 'baala' as a subject instead of nominative 'baalah'. The -ah ending is MANDATORY for masculine subjects. 'Baala' is just the root; 'baalah' is the grammatical subject form.",
+          "Forgetting that the -ah (ः) ending marks the subject — it's the nominative case singular. Without -ah, the noun isn't a proper subject.",
+          "Treating all -ah words as identical. Some nouns are irregular (like rajaa = king, which ends in -aa). Memorize exceptions when you encounter them."
+        ],
+        "questions": [
+          {
+            "q_id": "s1_m3_q1",
+            "type": "mcq",
+            "question": "Which form is the correct nominative (subject) form of 'baala' (boy) in Sanskrit?",
+            "options": [
+              "baala (stem form)",
+              "baalah (nominative subject)",
+              "baalaye (accusative object)",
+              "baalena (instrumental)"
+            ],
+            "answer": "baalah (nominative subject)",
+            "explanation": "The nominative case marks the subject — the doer of the action. Masculine a-stem nouns add -ah (ः) in nominative singular. 'Baalah pathati' = 'The boy reads' — the -ah marks 'boy' as the subject.",
+            "hint": "The subject DOES the action. In Sanskrit, it gets the -ah ending (ः). Look for that symbol to find the subject."
+          },
+          {
+            "q_id": "s1_m3_q2",
+            "type": "mcq",
+            "question": "What does the ः (visarga/anusvara-like) symbol after a masculine noun mean?",
+            "options": [
+              "The word is plural",
+              "The word is the subject (nominative singular)",
+              "The word is feminine",
+              "The word ends a sentence"
+            ],
+            "answer": "The word is the subject (nominative singular)",
+            "explanation": "The ः symbol (visarga) is the nominative singular subject marker for masculine nouns in Sanskrit. Every masculine subject noun ends with ः. It's your signal: 'This word is DOING the action.'",
+            "hint": "Hunt for ः in a Sanskrit sentence. That word is the subject — it's the doer."
+          },
+          {
+            "q_id": "s1_m3_q3",
+            "type": "mcq",
+            "question": "In the sentence 'नरः वनं गच्छति' (narah vanam gacchati = 'The man goes to the forest'), which word is the subject?",
+            "options": [
+              "narah (the man)",
+              "vanam (the forest)",
+              "gacchati (goes)",
+              "There is no subject"
+            ],
+            "answer": "narah (the man)",
+            "explanation": "narah ends with ः (nominative subject marker), so it's the subject — the man is DOING the going. vanam (accusative, no ः) is the object/destination. gacchati is the verb (goes).",
+            "hint": "Look for the ः symbol. That word is your subject."
+          },
+          {
+            "q_id": "s1_m3_q4",
+            "type": "mcq",
+            "question": "What is the difference between 'baala' and 'baalah'?",
+            "options": [
+              "No difference; they're the same word",
+              "'Baala' is the stem/root; 'baalah' is the nominative subject form",
+              "'Baala' is masculine; 'baalah' is feminine",
+              "'Baala' means 'boy'; 'baalah' means 'girl'"
+            ],
+            "answer": "'Baala' is the stem/root; 'baalah' is the nominative subject form",
+            "explanation": "Stems are roots you learn; grammatical cases are forms the noun takes based on its role. 'Baala' is the stem. 'Baalah' (with -ah/ः) is the nominative form = subject. Different roles take different endings.",
+            "hint": "When a noun is the subject of a sentence (it DOES the action), add -ah/ः to make it nominative."
+          },
+          {
+            "q_id": "s1_m3_q5",
+            "type": "mcq",
+            "question": "Complete the sentence: 'छात्रः __________ पठति।' (The student __________ reads.) Which word should go in the blank if you want to say 'The student BOOKS read' (nominative case)?",
+            "options": [
+              "pustakam (accusative — object of reading)",
+              "pustakah (nominative — would make two subjects)",
+              "pustakena (instrumental — with books)",
+              "The sentence needs no object; it's complete"
+            ],
+            "answer": "pustakam (accusative — object of reading)",
+            "explanation": "The student (subject, nominative) reads BOOKS (object, accusative). Objects take the -am ending (not -ah). 'Chhatrah pustakam pathati' = 'The student reads a book.' -Ah marks subjects; -am marks accusative objects.",
+            "hint": "The subject does something to an object. Subject = nominative (-ah). Object = accusative (-am)."
+          }
+        ]
+      },
+      {
+        "module_id": "s1_m4",
+        "module_name": "Feminine & Neuter Nouns (स्त्रीलिंग, नपुंसकलिंग)",
+        "grammar_topic": "Nominative feminine (aa-ending) and neuter (-am ending) nouns",
+        "grammar_explanation": "Feminine nouns ending in 'aa' keep the 'aa' sound as the subject form — 'baalaa' (the girl, as subject). Neuter nouns ending in 'a' transform to '-am' (anusvara marker) when the noun is the subject — 'phalam' (the fruit, as subject). A simple rule: people with obvious gender are masculine/feminine; things without obvious gender are neuter. But Sanskrit surprises — some inanimate objects are masculine, some living things are neuter. Always check the gender you're given.",
+        "script_tip": "Feminine -aa ending words visually end with आ — the tall vertical stroke on the right side. Neuter -am ending words end with anusvara dot (◌ं). Train your eye to spot these final shapes. Feminine words look 'tall' (आ); neuter words look 'marked' (ं) at the end.",
+        "vocabulary": [
+          {
+            "devanagari": "बाला",
+            "roman": "baalaa",
+            "english": "the girl (subject/nominative)",
+            "type": "noun-feminine",
+            "memory_hook": "BAAL (child) + AA (long feminine ending). Girls are feminine; the -aa keeps in nominative. Counterpart to masculine baalah."
+          },
+          {
+            "devanagari": "लता",
+            "roman": "lataa",
+            "english": "the vine/creeper (subject)",
+            "type": "noun-feminine",
+            "memory_hook": "LAT (creep/climb) + AA (feminine long vowel). Vines are feminine in Sanskrit (unusual to English speakers!)."
+          },
+          {
+            "devanagari": "रमा",
+            "roman": "ramaa",
+            "english": "the beautiful woman / Lakshmi (subject)",
+            "type": "noun-feminine",
+            "memory_hook": "RAM (delight/beauty) + AA (feminine). Ramaa is also a name (Lakshmi); names often take gender too. Feminine beautiful."
+          },
+          {
+            "devanagari": "सीता",
+            "roman": "siitaa",
+            "english": "Sita (subject) — female name",
+            "type": "noun-feminine",
+            "memory_hook": "SIIT (furrowed) + AA (feminine). Sita is a famous name in Hindu mythology, naturally feminine."
+          },
+          {
+            "devanagari": "गंगा",
+            "roman": "gangaa",
+            "english": "the Ganges river (subject)",
+            "type": "noun-feminine",
+            "memory_hook": "GANG (flow/river) + AA (feminine). Rivers are feminine in Sanskrit. Gangaa is the holy river, personified female."
+          },
+          {
+            "devanagari": "देवी",
+            "roman": "devii",
+            "english": "the goddess (subject) — ii ending (long vowel, exception)",
+            "type": "noun-feminine",
+            "memory_hook": "DEV (divine/god) + II (long i-vowel, irregular feminine ending). Goddess is the feminine of god; it uses -ii not -aa."
+          },
+          {
+            "devanagari": "नारी",
+            "roman": "naarii",
+            "english": "the woman (subject) — ii ending",
+            "type": "noun-feminine",
+            "memory_hook": "NAR (man/person) + II (long i-vowel). Woman uses -ii ending (irregular). Counterpart to masculine nar (man)."
+          },
+          {
+            "devanagari": "पुष्पमाला",
+            "roman": "pushpamaalaa",
+            "english": "the flower garland (subject)",
+            "type": "noun-feminine",
+            "memory_hook": "PUSHPA (flower) + MAAL (garland) + AA (feminine). Compound noun; garlands are feminine."
+          },
+          {
+            "devanagari": "फलम्",
+            "roman": "phalam",
+            "english": "the fruit (subject) — neuter -am",
+            "type": "noun-neuter",
+            "memory_hook": "PHAL (fruit) + AM (neuter nominative marker ◌ं). Fruits are neuter — inanimate things without obvious gender."
+          },
+          {
+            "devanagari": "पुस्तकम्",
+            "roman": "pustakam",
+            "english": "the book (subject) — neuter",
+            "type": "noun-neuter",
+            "memory_hook": "PUSTAK (book) + AM (neuter nominative). Books are neuter, inanimate objects."
+          },
+          {
+            "devanagari": "वनम्",
+            "roman": "vanam",
+            "english": "the forest (subject) — neuter",
+            "type": "noun-neuter",
+            "memory_hook": "VAN (forest/wild) + AM (neuter nominative ◌ं). Forests are neuter in Sanskrit."
+          },
+          {
+            "devanagari": "जलम्",
+            "roman": "jalam",
+            "english": "the water (subject) — neuter",
+            "type": "noun-neuter",
+            "memory_hook": "JAL (water) + AM (neuter nominative). Water is neuter — inanimate substance."
+          },
+          {
+            "devanagari": "गृहम्",
+            "roman": "griham",
+            "english": "the house (subject) — neuter",
+            "type": "noun-neuter",
+            "memory_hook": "GRIH (house) + AM (neuter nominative). Houses are neuter structures."
+          },
+          {
+            "devanagari": "नयनम्",
+            "roman": "nayanam",
+            "english": "the eye (subject) — neuter",
+            "type": "noun-neuter",
+            "memory_hook": "NAYAN (eye, to lead/guide) + AM (neuter nominative). Eyes are neuter in Sanskrit (unusual!)."
+          },
+          {
+            "devanagari": "धनम्",
+            "roman": "dhanam",
+            "english": "the wealth (subject) — neuter",
+            "type": "noun-neuter",
+            "memory_hook": "DHAN (wealth/riches) + AM (neuter nominative). Wealth is neuter — inanimate."
+          },
+          {
+            "devanagari": "मन्दिरम्",
+            "roman": "mandiram",
+            "english": "the temple (subject) — neuter",
+            "type": "noun-neuter",
+            "memory_hook": "MANDIR (temple, with retroflex ड) + AM (neuter nominative). Temples are neuter structures."
+          }
+        ],
+        "key_sentences": [
+          {
+            "devanagari": "बाला गायति।",
+            "roman": "baalaa gaayati.",
+            "english": "The girl sings.",
+            "grammar_note": "baalaa = feminine nominative (subject, -aa ending). gaayati = she sings (3rd sg present, verb). Feminine subject takes -aa, not -ah."
+          },
+          {
+            "devanagari": "फलं मधुरं अस्ति।",
+            "roman": "phalam madhuram asti.",
+            "english": "The fruit is sweet.",
+            "grammar_note": "phalam = neuter nominative (subject, -am ending with ◌ं). madhuram = neuter adjective (sweet, nominative). asti = is (verb). Neuter subjects use -am."
+          },
+          {
+            "devanagari": "जलं शीतलं अस्ति।",
+            "roman": "jalam shitalam asti.",
+            "english": "The water is cold.",
+            "grammar_note": "jalam = neuter subject nominative (-am with ◌ं). shitalam = neuter adjective (cold). asti = is. Neuter nouns keep -am in nominative."
+          },
+          {
+            "devanagari": "लता सुन्दरा अस्ति।",
+            "roman": "lataa sundaraa asti.",
+            "english": "The vine is beautiful.",
+            "grammar_note": "lataa = feminine nominative (subject, -aa). sundaraa = feminine adjective (beautiful, -aa). asti = is. Both feminine, so both end in -aa."
+          }
+        ],
+        "common_mistakes": [
+          "Treating all 'aa-ending' words as feminine — some are masculine! Learn gender as part of the vocabulary, not just endings. Example: rajaa (king) is masculine despite ending in -aa.",
+          "Confusing -am (neuter nominative) with -am (masculine accusative object ending). They look the same! But context matters: neuter subjects use -am; masculine objects use -am. The gender of the noun tells you which.",
+          "Forgetting to change adjectives to match noun gender. If the noun is feminine (-aa), adjectives must also be feminine (-aa). 'Baalaa sundaraa asti' (feminine noun + feminine adjective). Mismatch is grammatically wrong."
+        ],
+        "questions": [
+          {
+            "q_id": "s1_m4_q1",
+            "type": "mcq",
+            "question": "What is the nominative (subject) form of the feminine noun 'baalaa' (girl)?",
+            "options": [
+              "baala (stem)",
+              "baalah (masculine nominative)",
+              "baalaa (feminine nominative)",
+              "baalaam (neuter nominative)"
+            ],
+            "answer": "baalaa (feminine nominative)",
+            "explanation": "Feminine nouns ending in 'aa' keep the -aa ending in nominative singular. 'Baalaa pathati' = 'The girl reads.' Feminine subjects use -aa, not -ah (masculine).",
+            "hint": "Feminine nouns end in -aa. When they're subjects, the -aa stays. Masculine subjects get -ah; feminine get -aa."
+          },
+          {
+            "q_id": "s1_m4_q2",
+            "type": "mcq",
+            "question": "Which of these is a neuter noun in its nominative (subject) form?",
+            "options": [
+              "nara (man — masculine)",
+              "lataa (vine — feminine)",
+              "phalam (fruit — neuter)",
+              "devah (god — masculine)"
+            ],
+            "answer": "phalam (fruit — neuter)",
+            "explanation": "Neuter nominative singular uses the -am ending (anusvara dot). 'Phalam' = fruit (neuter subject). Fruits are inanimate, so they're neuter. The -am ending (◌ं) marks neuter nominative.",
+            "hint": "Neuter nouns take -am in nominative. Look for the anusvara dot (◌ं) at the end of a nominative neuter noun."
+          },
+          {
+            "q_id": "s1_m4_q3",
+            "type": "mcq",
+            "question": "What is the gender of the Sanskrit word 'jalam' (water)?",
+            "options": [
+              "Masculine",
+              "Feminine",
+              "Neuter",
+              "Can be any gender"
+            ],
+            "answer": "Neuter",
+            "explanation": "Water (jalam) is neuter in Sanskrit — it's an inanimate substance without obvious gender. Neuter nouns take the -am ending in nominative: 'jalam asti' = 'the water is.'",
+            "hint": "Inanimate objects that aren't people are usually neuter. Water has no gender, so it's neuter — -am nominative."
+          },
+          {
+            "q_id": "s1_m4_q4",
+            "type": "mcq",
+            "question": "In the sentence 'बाला पुस्तकं पठति' (baalaa pustakam pathati = 'The girl reads the book'), which noun is feminine and which is neuter?",
+            "options": [
+              "Both are feminine",
+              "Both are neuter",
+              "baalaa is feminine (subject); pustakam is neuter (object)",
+              "baalaa is neuter (subject); pustakam is feminine (object)"
+            ],
+            "answer": "baalaa is feminine (subject); pustakam is neuter (object)",
+            "explanation": "baalaa (girl, -aa nominative) is feminine. pustakam (book, -am nominative) is neuter. Feminine nouns = people/living; neuter nouns = inanimate things. The girl (feminine subject) reads the book (neuter object).",
+            "hint": "Feminine subjects end in -aa (tall shape आ). Neuter objects end in -am (anusvara dot ◌ं)."
+          },
+          {
+            "q_id": "s1_m4_q5",
+            "type": "mcq",
+            "question": "When describing a feminine noun with an adjective, what must happen?",
+            "options": [
+              "The adjective stays masculine (-ah form)",
+              "The adjective changes to feminine (-aa form) to match the noun",
+              "The adjective becomes neuter (-am form)",
+              "Adjectives don't have gender in Sanskrit"
+            ],
+            "answer": "The adjective changes to feminine (-aa form) to match the noun",
+            "explanation": "Adjectives must match the noun's gender and case. 'Baalaa sundaraa' (the beautiful girl) — both feminine -aa. 'Baalah sundara' (the beautiful boy) — both masculine. Mismatch is grammatically incorrect.",
+            "hint": "Nouns and their adjectives must agree in gender. Feminine noun = feminine adjective."
+          }
+        ]
+      },
+      {
+        "module_id": "s1_m5",
+        "module_name": "Present Tense Verbs (लट् लकार — 3rd person singular -ti)",
+        "grammar_topic": "3rd person singular present tense verb conjugation",
+        "grammar_explanation": "Sanskrit verb endings tell you WHO is doing the action without needing a separate pronoun. In English we say 'he speaks' or 'she speaks' — the subject pronoun is separate. In Sanskrit, 'vadati' (he/she/it speaks) carries all that information in the ending. We focus on 3rd person singular (he/she/it does) because it ends in '-ti' (ति) and is the most common in Sanskrit texts. The root (like 'vad' = speak) gets a vowel inserted, then -ti is added.",
+        "script_tip": "Hunt for words ending in ति (-ti) — each one is a verb saying 'he/she/it does something.' The part before -ti hints at the root meaning. For example, in 'pathati' (reads), you can see 'path' (study root). In 'gacchati' (goes), you see 'gam' (go root) with a suffix 'chha' added to mark present tense. The -ti is your anchor; work backward from there.",
+        "vocabulary": [
+          {
+            "devanagari": "गच्छति",
+            "roman": "gacchati",
+            "english": "goes / comes (3rd sg present)",
+            "type": "verb",
+            "memory_hook": "Root: gam (go). Suffix 'chha' + ti. GO-CHHA-TI sounds like 'go' — easy to remember. Most common Sanskrit verb."
+          },
+          {
+            "devanagari": "पठति",
+            "roman": "pathati",
+            "english": "reads / studies (3rd sg present)",
+            "type": "verb",
+            "memory_hook": "Root: paT (read/study). PATH-ATI. Sounds like 'path' — students follow a learning path."
+          },
+          {
+            "devanagari": "लिखति",
+            "roman": "likhati",
+            "english": "writes (3rd sg present)",
+            "type": "verb",
+            "memory_hook": "Root: likh (write). LIKH-ATI. Sounds like 'like' — handwriting you like to read."
+          },
+          {
+            "devanagari": "खादति",
+            "roman": "khaadati",
+            "english": "eats (3rd sg present)",
+            "type": "verb",
+            "memory_hook": "Root: khad (eat). KHAD-ATI. Aspirated kha sounds like eating — 'kha!' sound of chewing."
+          },
+          {
+            "devanagari": "पिबति",
+            "roman": "piibati",
+            "english": "drinks (3rd sg present)",
+            "type": "verb",
+            "memory_hook": "Root: paa (drink). PIB-ATI (irregular). Sounds like 'pee-bati' — what you do when thirsty, water goes through you."
+          },
+          {
+            "devanagari": "पश्यति",
+            "roman": "pashyati",
+            "english": "sees / looks (3rd sg present)",
+            "type": "verb",
+            "memory_hook": "Root: drish (see). PASH-YATI (irregular). Sounds like 'gaze' — you see with your eyes."
+          },
+          {
+            "devanagari": "वदति",
+            "roman": "vadati",
+            "english": "speaks / says (3rd sg present)",
+            "type": "verb",
+            "memory_hook": "Root: vad (speak). VAD-ATI. He vocalizes — vad = voice."
+          },
+          {
+            "devanagari": "आस्ते",
+            "roman": "aaste",
+            "english": "sits (3rd sg present)",
+            "type": "verb",
+            "memory_hook": "Root: as (sit). AS-TE (irregular, uses -te not -ti). Sounds like 'as-tay' — someone stays sitting."
+          },
+          {
+            "devanagari": "तिष्ठति",
+            "roman": "tishThati",
+            "english": "stands (3rd sg present)",
+            "type": "verb",
+            "memory_hook": "Root: stha (stand). TI-SHTHA-TI (irregular, doubles the stha). Sounds like 'tish' — standing tall."
+          },
+          {
+            "devanagari": "हसति",
+            "roman": "hasati",
+            "english": "laughs (3rd sg present)",
+            "type": "verb",
+            "memory_hook": "Root: has (laugh). HAS-ATI. 'Has' sounds like 'hass' — the laughing sound 'hee-hee-hee.'"
+          },
+          {
+            "devanagari": "क्रीडति",
+            "roman": "kriidati",
+            "english": "plays (3rd sg present)",
+            "type": "verb",
+            "memory_hook": "Root: krid (play). KRID-ATI. Sounds like 'creepy-da' — playing around. Kids krida."
+          },
+          {
+            "devanagari": "धावति",
+            "roman": "dhavati",
+            "english": "runs (3rd sg present)",
+            "type": "verb",
+            "memory_hook": "Root: dhav (run). DHAV-ATI. Aspirated dha-sound — running sounds like 'dhaa-dhaa-dhaa' (panting)."
+          }
+        ],
+        "key_sentences": [
+          {
+            "devanagari": "बालः गच्छति।",
+            "roman": "baalah gachhati.",
+            "english": "The boy goes.",
+            "grammar_note": "baalah = masculine nominative subject (with ः). gacchati = 3rd singular present (goes). Simple present: subject does action."
+          },
+          {
+            "devanagari": "बाला पठति।",
+            "roman": "baalaa pathati.",
+            "english": "The girl reads.",
+            "grammar_note": "baalaa = feminine nominative subject (-aa ending). pathati = reads (3rd sg present). Feminine subject, same -ti verb."
+          },
+          {
+            "devanagari": "अश्वः धावति।",
+            "roman": "ashvah dhavati.",
+            "english": "The horse runs.",
+            "grammar_note": "ashvah = masculine subject. dhavati = runs (aspirated dha-consonant, verb). -Ti marks 3rd person singular."
+          },
+          {
+            "devanagari": "छात्रः पत्रं लिखति।",
+            "roman": "chhatrah patram likhati.",
+            "english": "The student writes a letter.",
+            "grammar_note": "chhatrah = subject (nominative). patram = accusative object (letter, neuter -am). likhati = writes (3rd sg present)."
+          },
+          {
+            "devanagari": "नरः वनं गच्छति।",
+            "roman": "narah vanam gacchati.",
+            "english": "The man goes to the forest.",
+            "grammar_note": "narah = subject. vanam = accusative object (forest, neuter -am, or destination). gacchati = goes. Word order is flexible; endings matter."
+          }
+        ],
+        "common_mistakes": [
+          "Using the verb root (gam) instead of the conjugated form (gacchati). 'Baalah gam' is wrong — you need 'baalah gacchati.' The -ti ending is MANDATORY for 3rd person singular.",
+          "Forgetting that -ti is 3rd person singular, not 1st person. 'Baalah pathati' = 'The boy reads' (he/she/it reads), not 'I read.' If the subject is 3rd person, the verb ends in -ti.",
+          "Confusing roots that look similar (gam/dhav/vad). Learn the complete conjugated form with -ti, not just the root. 'Gacchati' (goes), 'dhavati' (runs), 'vadati' (speaks) are distinct."
+        ],
+        "questions": [
+          {
+            "q_id": "s1_m5_q1",
+            "type": "mcq",
+            "question": "Which form is the correct 3rd person singular present tense for the root 'pathā' (read)?",
+            "options": [
+              "path (root only)",
+              "pathati (3rd sg present with -ti)",
+              "patham (accusative form)",
+              "pathah (nominative noun form)"
+            ],
+            "answer": "pathati (3rd sg present with -ti)",
+            "explanation": "To conjugate a verb in 3rd person singular present, add -ti to the root with appropriate vowel: pathati (he/she/it reads). The -ti ending is the 3rd person singular present marker.",
+            "hint": "3rd person singular present tense always ends in -ti (ति). Hunt for -ti to find 3rd sg present verbs."
+          },
+          {
+            "q_id": "s1_m5_q2",
+            "type": "mcq",
+            "question": "What does the -ti ending on a Sanskrit verb tell you?",
+            "options": [
+              "The verb is in the past tense",
+              "The verb is 3rd person singular present (he/she/it does)",
+              "The verb is 1st person (I do)",
+              "The verb is a noun"
+            ],
+            "answer": "The verb is 3rd person singular present (he/she/it does)",
+            "explanation": "The -ti ending is the 3rd person singular present marker. 'Pathati' = he/she/it reads (present tense, 3rd person singular). No separate pronoun needed; -ti tells you everything.",
+            "hint": "When you see -ti on a verb, the subject is he/she/it (3rd person) doing something NOW (present tense)."
+          },
+          {
+            "q_id": "s1_m5_q3",
+            "type": "mcq",
+            "question": "Which of these is the correct verb form for 'The girl reads the book'?",
+            "options": [
+              "baalaa pustak path (root form only)",
+              "baalaa pustakam pathati (complete sentence)",
+              "baalaa pustakah pathah (all nominative forms)",
+              "baalaa pathati pustakam (different word order)"
+            ],
+            "answer": "baalaa pustakam pathati (complete sentence)",
+            "explanation": "baalaa (feminine subject nominative). pustakam (neuter object accusative -am). pathati (3rd sg present verb). Even though word order can vary, you need the -am on the object and -ti on the verb.",
+            "hint": "Subject gets nominative ending (-aa for feminine). Object gets accusative -am (for neuter). Verb gets -ti (3rd sg present)."
+          },
+          {
+            "q_id": "s1_m5_q4",
+            "type": "mcq",
+            "question": "Match the verb 'gacchati' to its English meaning and conjugation.",
+            "options": [
+              "gacchati = I go (1st person)",
+              "gacchati = he/she/it goes (3rd person singular present)",
+              "gacchati = they go (plural)",
+              "gachhati = past tense 'went'"
+            ],
+            "answer": "gacchati = he/she/it goes (3rd person singular present)",
+            "explanation": "gacchati = go-chha-ti. The -ti ending marks 3rd person singular present. 'The boy gacchati' = 'The boy goes' (present tense, he/she/it doing it).",
+            "hint": "The verb ending -ti tells you: 3rd person, singular, present tense. Always."
+          },
+          {
+            "q_id": "s1_m5_q5",
+            "type": "mcq",
+            "question": "In the sentence 'अश्वः धावति', what does the -ti ending tell you about the action?",
+            "options": [
+              "The horse is running in the past tense",
+              "The horse is running right now (present tense), and the -ti marks this as he/she/it (3rd person singular)",
+              "Multiple horses are running (plural)",
+              "The horse is about to run (future tense)"
+            ],
+            "answer": "The horse is running right now (present tense), and the -ti marks this as he/she/it (3rd person singular)",
+            "explanation": "dhavati (runs) has -ti, which always means 3rd person singular present. 'Ashvah dhavati' = 'The horse runs (now).' No separate subject pronoun needed; the -ti encoding includes person, number, and tense.",
+            "hint": "-Ti is the marker for 3rd person singular present. It's three pieces of information in one ending."
+          }
+        ]
+      },
+      {
+        "module_id": "s1_m6",
+        "module_name": "Simple Sentences (वाक्यानि)",
+        "grammar_topic": "Assembling Sanskrit sentences — subject-object-verb word order and case endings",
+        "grammar_explanation": "Sanskrit prefers Subject-Object-Verb order (like 'The boy the fruit eats'), but word order is FLEXIBLE because the ENDINGS show the roles, not the positions. The nominative -ah/-aa/-am marks the subject. The accusative -am marks the object. The -ti marks the verb. You can rearrange the words and the meaning stays the same because the endings do the work. Verbs often come last in classical Sanskrit style, but they can appear anywhere and the sentence still parses correctly. This is the power of case endings: in English, word order is rigid because we have no endings; in Sanskrit, endings are rigid because word order can flex.",
+        "script_tip": "When reading a Sanskrit sentence, IGNORE word order first. Instead: (1) Find the -ti verb — that's your 'action' anchor. (2) Find the nominative subject (ends in -ah, -aa, or -am nominative). (3) Find the accusative object (ends in -am accusative, or other case markers). Then assemble the meaning. The endings are your GPS; they tell you the roles regardless of where the words sit in the sentence.",
+        "vocabulary": [],
+        "key_sentences": [
+          {
+            "devanagari": "बालः फलं खादति।",
+            "roman": "baalah phalam khaadati.",
+            "english": "The boy eats the fruit.",
+            "grammar_note": "baalah = nominative masculine singular subject (with ः) — the DOER. phalam = accusative neuter singular object (with -am) — the thing being eaten. khaadati = 3rd person singular present verb (eats) — the ACTION. Word order S-O-V (subject-object-verb) is typical but flexible."
+          },
+          {
+            "devanagari": "बाला पुस्तकं पठति।",
+            "roman": "baalaa pustakam pathati.",
+            "english": "The girl reads the book.",
+            "grammar_note": "baalaa = nominative feminine singular subject (-aa ending) — she READS. pustakam = accusative neuter singular object (-am ending) — the book is read. pathati = 3rd sg present verb (reads) — the action. Feminine subject takes -aa, neuter object takes -am."
+          },
+          {
+            "devanagari": "नरः वनं गच्छति।",
+            "roman": "narah vanam gacchati.",
+            "english": "The man goes to the forest.",
+            "grammar_note": "narah = nominative masculine singular subject (with ः). vanam = accusative neuter singular (forest) — in Indo-European languages, accusative also marks destinations/goals. gacchati = goes (3rd sg present). The -am on vanam can mean 'the forest' as object OR destination; context resolves it."
+          },
+          {
+            "devanagari": "छात्रः पत्रं लिखति।",
+            "roman": "chhatrah patram likhati.",
+            "english": "The student writes a letter.",
+            "grammar_note": "chhatrah = nominative masculine subject (with ः) — student is the writer. patram = accusative neuter singular object (-am) — letter is being written. likhati = 3rd sg present (writes) — the action. All three pieces: subject (nominative) + object (accusative) + verb (-ti)."
+          },
+          {
+            "devanagari": "अश्वः जलं पिबति।",
+            "roman": "ashvah jalam piibati.",
+            "english": "The horse drinks water.",
+            "grammar_note": "ashvah = nominative masculine subject. jalam = accusative neuter object (water). piibati = drinks (3rd sg present, irregular root 'paa'). Subject DOES the action; object RECEIVES the action. Case endings make this clear."
+          },
+          {
+            "devanagari": "देवः जगत् रक्षति।",
+            "roman": "devah jagat rakshati.",
+            "english": "The god protects the world.",
+            "grammar_note": "devah = nominative masculine singular subject (god, with ः). jagat = nominative neuter singular object (world/universe) — IRREGULAR: some neuter nouns end in consonant -t in accusative, not -am. rakshati = protects (3rd sg present, root 'raksh'). God is the protector; world is protected."
+          }
+        ],
+        "common_mistakes": [
+          "Trying to follow English word order. Sanskrit DOES NOT require S-O-V or any fixed order. 'Phalam baalah khaadati' (fruit-boy-eats) is grammatically identical to 'baalah phalam khaadati' (boy-fruit-eats). The -am on phalam makes it the object no matter where it sits.",
+          "Forgetting that objects take -am (accusative) endings. The object is the thing being acted upon. 'Baalah phalam' (boy-fruit) looks like two subjects, but phalam has -am (object marker), so the boy eats the fruit. Endings matter more than position.",
+          "Confusing subject and object when both are nouns with similar endings. Look for the nominative markers (-ah, -aa, -am nominative neuter) vs. the accusative marker (-am on masculine/feminine). Context + endings resolve the ambiguity."
+        ],
+        "questions": [
+          {
+            "q_id": "s1_m6_q1",
+            "type": "mcq",
+            "question": "In the sentence 'बालः फलं खादति' (baalah phalam khaadati), which word is the subject?",
+            "options": [
+              "फलं (phalam) — the fruit",
+              "बालः (baalah) — the boy",
+              "खादति (khaadati) — eats",
+              "There is no subject"
+            ],
+            "answer": "बालः (baalah) — the boy",
+            "explanation": "baalah ends with nominative marker ः (subject marker for masculine). The boy is the subject — the DOER of the eating. phalam (with -am accusative) is the object being eaten.",
+            "hint": "Look for the nominative case marker (ः on masculine, -aa on feminine, -am nominative on neuter). That word is the subject."
+          },
+          {
+            "q_id": "s1_m6_q2",
+            "type": "mcq",
+            "question": "In the sentence 'बाला पुस्तकं पठति' (baalaa pustakam pathati), what is the direct object?",
+            "options": [
+              "बाला (baalaa) — the girl",
+              "पुस्तकं (pustakam) — the book",
+              "पठति (pathati) — reads",
+              "There is no object"
+            ],
+            "answer": "पुस्तकं (pustakam) — the book",
+            "explanation": "pustakam ends with -am (accusative object marker for neuter). The book is the direct object — the thing being read. The girl (baalaa, nominative) reads the book (pustakam, accusative).",
+            "hint": "The object takes the accusative case. In Sanskrit, that's marked by endings like -am (neuter/masculine accusative). The object is the thing being acted upon."
+          },
+          {
+            "q_id": "s1_m6_q3",
+            "type": "mcq",
+            "question": "Which of these sentences has the same meaning as 'बालः फलं खादति' (baalah phalam khaadati = 'The boy eats the fruit')?",
+            "options": [
+              "फलं बालः खादति (the fruit-the boy-eats)",
+              "खादति बालः फलं (eats-the boy-the fruit)",
+              "Both are identical in meaning because the -ah and -am case endings show the roles",
+              "None; word order changes the meaning"
+            ],
+            "answer": "Both are identical in meaning because the -ah and -am case endings show the roles",
+            "explanation": "Sanskrit endings (nominative, accusative, etc.) determine roles, not word order. In both sentences, baalah is nominative subject (boy does the eating) and phalam is accusative object (fruit is eaten). Rearranging words doesn't change meaning. This is the power of case endings.",
+            "hint": "Endings, not word order, determine roles in Sanskrit. If baalah has nominative and phalam has accusative, the boy eats the fruit — no matter what order the words appear in."
+          },
+          {
+            "q_id": "s1_m6_q4",
+            "type": "mcq",
+            "question": "When assembling a Sanskrit sentence, in what order should you identify the parts?",
+            "options": [
+              "Always read left to right as written",
+              "Find the -ti verb first, then identify the nominative subject and accusative object",
+              "Subject must come before the verb",
+              "Object must come before the subject"
+            ],
+            "answer": "Find the -ti verb first, then identify the nominative subject and accusative object",
+            "explanation": "The -ti verb is your anchor (the action). The nominative case (ः, -aa, -am for neuter) marks the subject (doer). The accusative case (-am, -am, etc.) marks the object (thing acted upon). Once you identify these three, you've parsed the sentence, regardless of word order.",
+            "hint": "Step 1: Find the -ti verb. Step 2: Find the nominative subject. Step 3: Find the accusative object. Then assemble meaning."
+          },
+          {
+            "q_id": "s1_m6_q5",
+            "type": "mcq",
+            "question": "Translate: 'नरः वनं गच्छति।' (narah vanam gacchati.)",
+            "options": [
+              "The forest goes to the man.",
+              "The man goes to the forest.",
+              "The man and the forest go.",
+              "Going happens in the forest."
+            ],
+            "answer": "The man goes to the forest.",
+            "explanation": "narah (nominative ः = subject, man). vanam (accusative -am = destination/object, forest). gacchati (3rd sg present verb, goes). The man is the doer (nominative); the forest is the destination (accusative); the action is going (gacchati present tense).",
+            "hint": "nominative = subject (doer). Accusative = object/destination (thing affected). Verb = action. Assemble: subject + action + object."
+          }
+        ]
+      }
+    ]
+  }
+}

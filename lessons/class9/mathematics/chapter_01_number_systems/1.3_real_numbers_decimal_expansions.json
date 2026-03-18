@@ -1,0 +1,40 @@
+{
+  "chapter_number": 1,
+  "chapter_name": "Number Systems",
+  "topic_section": "1.3",
+  "topic_name": "Real Numbers and their Decimal Expansions",
+  "hook": {
+    "type": "real_world_example",
+    "content": "When you measure the length of a table, you might say '1.5 metres' or '1.25 metres.' But what if the exact length is something like π metres? Or the side of a square whose area is 2? These exact numbers can't be written as neat fractions, yet they're just as real. This section explores how to express both 'tidy' rational numbers and 'never-ending' irrational numbers as decimals."
+  },
+  "concept_explanation": {
+    "plain_english": "Every rational number can be written as a decimal that either terminates (stops) or repeats forever in a pattern. For example, 1/4 = 0.25 terminates, while 1/3 = 0.333... repeats the digit 3 infinitely. We can convert any fraction p/q into a decimal by long division. Conversely, if a decimal terminates or repeats, we can always convert it back to a fraction p/q, proving it's rational. Irrational numbers, like √2 or π, have decimal expansions that never terminate and never repeat—the digits continue forever in no predictable pattern. The crucial theorem is: a number is rational if and only if its decimal expansion is either terminating or non-terminating recurring (repeating). If a decimal is non-terminating non-recurring (never stops, never repeats), the number is irrational. Together, all rational and irrational decimals form the real numbers, which fill every point on the number line.",
+    "key_points": [
+      "Rational decimal: either terminates (like 0.5, 0.75) or repeats periodically (like 0.333... or 0.142857142857...)",
+      "Irrational decimal: non-terminating and non-repeating (like √2 = 1.414213562..., π = 3.141592653...)",
+      "A rational number p/q has a terminating decimal iff q has only factors of 2 and 5 (e.g., 1/8 = 0.125 since 8 = 2³)",
+      "Use long division to convert fractions to decimals; identify repetition by tracking remainders",
+      "Use algebraic methods to convert repeating decimals back to fractions (e.g., if x = 0.777..., then 10x = 7.777..., so 9x = 7, giving x = 7/9)"
+    ]
+  },
+  "ncert_example_walkthrough": {
+    "example_reference": "NCERT Example 5: Find decimal expansions of 10/3, 7/8, 1/7",
+    "problem_statement": "Determine the decimal form of 10/3, 7/8, and 1/7, and identify whether each is terminating or repeating.",
+    "solution_steps": [
+      "For 10/3: Perform long division. 10 ÷ 3 = 3 remainder 1. Bring down 0: 10 ÷ 3 = 3, remainder 1. This repeats forever. So 10/3 = 3.333... = 3.3̄ (the bar indicates the 3 repeats). This is a non-terminating repeating decimal, hence rational.",
+      "For 7/8: Perform long division. 8 goes into 70 eight times (8 × 8 = 64), remainder 6. Bring down 0: 60 ÷ 8 = 7, remainder 4. Bring down 0: 40 ÷ 8 = 5, remainder 0. Division ends. So 7/8 = 0.875. This is terminating (remainder becomes 0), hence rational. Note: 8 = 2³, which has only factor 2, so it terminates.",
+      "For 1/7: Perform long division. 10 ÷ 7 = 1 remainder 3. Continue: 30 ÷ 7 = 4 remainder 2, then 20 ÷ 7 = 2 remainder 6, then 60 ÷ 7 = 8 remainder 4, then 40 ÷ 7 = 5 remainder 5, then 50 ÷ 7 = 7 remainder 1. Now remainder is 1 again—the pattern repeats. So 1/7 = 0.142857142857... = 0.1̄4̄2̄8̄5̄7̄. This is non-terminating repeating, hence rational."
+    ],
+    "final_answer": "10/3 = 3.3̄ (repeating), 7/8 = 0.875 (terminating), 1/7 = 0.1̄4̄2̄8̄5̄7̄ (repeating with period 6)"
+  },
+  "common_mistakes": [
+    "Confusing terminating with non-repeating. Mistake: thinking 0.5 and 0.333... are the same type because both are 'decimal.' Correction: 0.5 terminates (stops after one digit); 0.333... repeats forever. Both are rational, but terminating decimals are a special case of repeating ones (0.5 = 0.500... with infinite 0s).",
+    "Not recognizing the repetition in a long division sequence. Mistake: when dividing 1 by 7, if remainders start repeating (e.g., remainder 1 appears again), thinking the division just continues randomly. Correction: track remainders carefully. Once a remainder repeats, the quotient repeats from that point.",
+    "Assuming all non-terminating decimals are irrational. Mistake: writing √2 = 1.414... and thinking it's irrational because the decimal doesn't end, without checking if it repeats. Correction: a number is rational iff its decimal terminates OR repeats. Irrational decimals never repeat. Most non-terminating decimals (from fractions) are actually rational and repeating."
+  ],
+  "summary": [
+    "A rational number's decimal expansion either terminates or repeats periodically; an irrational number's decimal is non-terminating and non-repeating.",
+    "Use long division to find decimal forms of fractions; watch for remainders repeating to identify the repeating cycle.",
+    "Use the algebraic method (multiply by appropriate powers of 10) to convert repeating decimals back to fraction form."
+  ]
+}

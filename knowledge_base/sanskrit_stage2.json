@@ -1,0 +1,1018 @@
+{
+  "stage": {
+    "stage_id": 2,
+    "stage_name": "Grammar Building",
+    "class_level": 9,
+    "book": "Ruchira Part 2",
+    "description": "Cases, pronouns, adjectives, and reading wisdom verses. Designed for complete beginners with language dyslexia.",
+    "estimated_time": "3-4 hours",
+    "target_student": "Bhavesh - Class 9, never studied Sanskrit, language dyslexia, strong in English only",
+    "modules": [
+      {
+        "module_id": "s2_m1",
+        "module_name": "Accusative & Instrumental Cases",
+        "grammar_topic": "द्वितीया & तृतीया (Accusative & Instrumental)",
+        "grammar_explanation": "English shows noun roles through word POSITION: 'The dog bites the man' is different from 'The man bites the dog' because position tells us who is doing the biting. Sanskrit doesn't rely on position — instead, it changes the ENDING of the noun to show its role. The Accusative case (2nd case) marks the OBJECT that is being acted upon: add '-m' sound to masculine nouns (baalah becomes baalam, the boy AS AN OBJECT). The Instrumental case (3rd case) means 'by/with' — it shows the tool or means: add '-ena' to masculine nouns (baalena means 'by the boy' or 'with the boy'). Same boy, but different endings tell you whether he is doing the action or helping with it.",
+        "script_tip": "Accusative masculine ending (-am) looks distinctive in Devanagari: अम्. Instrumental masculine ending (-ena) has the 'e' + 'na' combination एन which is quite different from any nominative ending. Train your eye to spot these final syllables — when you see -am at the end, think 'object'; when you see -ena, think 'by/with'.",
+        "vocabulary": [
+          {
+            "devanagari": "बालः / बालम् / बालेन",
+            "roman": "baalah / baalam / baalena",
+            "english": "boy (subject / object / by-the-boy)",
+            "type": "noun-masculine",
+            "memory_hook": "baalah (subject) has the hard 'h' sound; baalam (object) has soft 'am' like 'hum' sound; baalena has the 'ena' which sounds like 'corner-turning'"
+          },
+          {
+            "devanagari": "नरः / नरम् / नरेन",
+            "roman": "narah / naram / narena",
+            "english": "man (subject / object / by-the-man)",
+            "type": "noun-masculine",
+            "memory_hook": "narah = 'nar' + 'ah' (nominative); naram = 'nar' + 'am' (object sound); narena uses -ena like baalena"
+          },
+          {
+            "devanagari": "अश्वः / अश्वम् / अश्वेन",
+            "roman": "ashvah / ashvam / ashvena",
+            "english": "horse (subject / object / by-the-horse)",
+            "type": "noun-masculine",
+            "memory_hook": "ashva = 'ash' sound; remember 'ash' + 'vah' = horse that carries you. Ashvam = the horse as cargo. Ashvena = riding the horse."
+          },
+          {
+            "devanagari": "फलम् / फलम् / फलेन",
+            "roman": "phalam / phalam / phalena",
+            "english": "fruit (subject=object / instrumental)",
+            "type": "noun-neuter",
+            "memory_hook": "Neuter nouns are lazy: nominative and accusative are IDENTICAL (both phalam). Phalena = by/with fruit. Neuter nouns never end in -ah (only -am or -a or -i)."
+          },
+          {
+            "devanagari": "पुस्तकम् / पुस्तकम् / पुस्तकेन",
+            "roman": "pustakam / pustakam / pustakena",
+            "english": "book (subject=object / instrumental)",
+            "type": "noun-neuter",
+            "memory_hook": "pustaka = 'push-take' remember as 'pushing knowledge into you'. Neuter pattern: nominative = accusative always. Pustakena = the book is your tool/helper."
+          },
+          {
+            "devanagari": "बाला / बालाम् / बालया",
+            "roman": "baalaa / balaaam / baalaya",
+            "english": "girl (subject / object / by-the-girl)",
+            "type": "noun-feminine",
+            "memory_hook": "Feminine nominative ends in -aa (baalaa). Accusative is -aam (long 'aa' + 'm', balaaam). Instrumental is -aya NOT -ena (baalaya — 'feminine twist' on the ending)."
+          },
+          {
+            "devanagari": "लता / लताम् / लतया",
+            "roman": "lataa / lataam / lataya",
+            "english": "vine/creeper (subject / object / by-the-vine)",
+            "type": "noun-feminine",
+            "memory_hook": "lataa = 'laat' creeper in gardens. Feminine always uses -aya for instrumental, never -ena. The 'a' sound is the feminine identifier."
+          },
+          {
+            "devanagari": "देवः / देवम् / देवेन",
+            "roman": "devah / devam / devena",
+            "english": "god/divine being (subject / object / by-the-god)",
+            "type": "noun-masculine",
+            "memory_hook": "devah = divine. devam = the god as object. devena = by divine means. 'Dev' is the root (like 'development' = divine unfolding)."
+          }
+        ],
+        "key_sentences": [
+          {
+            "devanagari": "बालः फलम् खादति।",
+            "roman": "baalah phalam khaadati.",
+            "english": "The boy eats fruit.",
+            "grammar_note": "baalah (nom, subject = who eats?) | phalam (acc, object = what is eaten?) | khaadati (verb = eats)"
+          },
+          {
+            "devanagari": "नरः अश्वेन गच्छति।",
+            "roman": "narah ashvena gachhati.",
+            "english": "The man goes by horse.",
+            "grammar_note": "narah (nom, subject) | ashvena (inst, means = by what does he go?) | gachhati (verb = goes)"
+          },
+          {
+            "devanagari": "छात्रः पुस्तकम् पठति।",
+            "roman": "chhatrah pustakam pathati.",
+            "english": "The student reads the book.",
+            "grammar_note": "chhatrah (nom, subject = who reads?) | pustakam (acc, object = what is read?) | pathati (verb = reads)"
+          },
+          {
+            "devanagari": "बाला जलम् पिबति।",
+            "roman": "baalaa jalam pibati.",
+            "english": "The girl drinks water.",
+            "grammar_note": "baalaa (nom, subject-fem) | jalam (acc, object) | pibati (verb = drinks)"
+          },
+          {
+            "devanagari": "देवः हस्तेन रक्षति।",
+            "roman": "devah hastena rakshati.",
+            "english": "The god protects with (his) hand.",
+            "grammar_note": "devah (nom, subject) | hastena (inst, means = with what does he protect?) | rakshati (verb = protects). Hastena = by hand/with hand."
+          },
+          {
+            "devanagari": "नरः बालेन सह गच्छति।",
+            "roman": "narah baalena saha gachhati.",
+            "english": "The man goes together with the boy.",
+            "grammar_note": "narah (nom, subject) | baalena (inst, accompaniment = with whom?) | saha (together) | gachhati (verb = goes)"
+          }
+        ],
+        "common_mistakes": [
+          "Confusing neuter nominative and accusative forms — they LOOK identical (phalam is both), but the meaning depends on context. If the noun is the subject, it's nominative; if it's the object of an action, it's accusative.",
+          "Forgetting that feminine instrumental is -aya/-ayaa, NOT -ena. Masculine and neuter use -ena; feminine uses -aya. This is a hard rule to break.",
+          "Using nominative form for objects — saying 'baalah phalam khaadati' (the boy eats the boy) instead of 'baalah phalam khaadati' (boy eats fruit). Always check: is the noun being acted upon? If yes, use accusative (-m)."
+        ],
+        "questions": [
+          {
+            "q_id": "s2_m1_q1",
+            "type": "mcq",
+            "question": "Complete: 'नरः अश्वम् _____ गच्छति।' (The man goes ___ the horse.) What case ending completes this?",
+            "options": [
+              "A) अश्वः (nominative) — the horse as subject",
+              "B) अश्वम् (accusative) — no, this makes horse the object",
+              "C) अश्वेन (instrumental) — with/by means of the horse",
+              "D) अश्वात् (ablative) — no, this means 'from' the horse"
+            ],
+            "answer": "C",
+            "explanation": "When someone travels 'by' or 'with' a mode of transport, use the instrumental case (-ena). 'ashvena' = by horse. The accusative would turn it into 'eats a horse' (object), which is wrong.",
+            "hint": "Think: 'by horse' or 'on horse' — what is the horse acting as? A tool/means of travel. That's instrumental."
+          },
+          {
+            "q_id": "s2_m1_q2",
+            "type": "mcq",
+            "question": "Which sentence correctly shows the girl as the object (being acted upon)?",
+            "options": [
+              "A) बाला गच्छति। (The girl goes.)",
+              "B) नरः बालाम् पश्यति। (The man sees the girl.)",
+              "C) बाला पठति। (The girl reads.)",
+              "D) बाला पुस्तकम् दिव्यति। (The girl shows.)"
+            ],
+            "answer": "B",
+            "explanation": "In option B, 'baalaam' (accusative) marks the girl as the object — she is being seen. In other options, 'baalaa' (nominative) is the subject doing the action.",
+            "hint": "Look for the accusative ending -am or -aam. Is the girl doing something, or having something done to her?"
+          },
+          {
+            "q_id": "s2_m1_q3",
+            "type": "mcq",
+            "question": "Neuter nouns (like 'phalam' = fruit) have a special feature. What is it?",
+            "options": [
+              "A) They always end in -ah",
+              "B) Their nominative and accusative forms are IDENTICAL",
+              "C) They change completely in different cases",
+              "D) They never take endings"
+            ],
+            "answer": "B",
+            "explanation": "Neuter nouns are 'lazy' — nominative and accusative are the same: 'phalam' (nominative) and 'phalam' (accusative) look identical. You have to use word order or context to tell them apart. Other cases change (-ena, -aaya, etc.).",
+            "hint": "Neuter = 'neither' (male nor female). It's lazy and keeps the same form for subject and object. Only use context clues."
+          },
+          {
+            "q_id": "s2_m1_q4",
+            "type": "mcq",
+            "question": "What is the difference between 'बालः' (baalah) and 'बालम्' (baalam)?",
+            "options": [
+              "A) They are different people",
+              "B) baalah = the boy (as subject/actor); baalam = the boy (as object/being acted upon)",
+              "C) baalah is masculine, baalam is feminine",
+              "D) They mean different things — baalah = youth, baalam = servant"
+            ],
+            "answer": "B",
+            "explanation": "Same word, same person (boy), different ROLE in the sentence. The ending tells the role. baalah (nominative -h) = he is doing. baalam (accusative -m) = something is being done to him.",
+            "hint": "English uses position ('dog bites man' vs 'man bites dog'). Sanskrit uses endings to show role. Change the ending = change the role."
+          },
+          {
+            "q_id": "s2_m1_q5",
+            "type": "mcq",
+            "question": "Feminine instrumental: The girl uses a pen. 'लेखनी' (lekhani) = pen. Choose the correct ending.",
+            "options": [
+              "A) लेखनीः (nominative)",
+              "B) लेखनीम् (accusative)",
+              "C) लेखन्या (instrumental) — feminine -aya form",
+              "D) लेखनीत् (ablative)"
+            ],
+            "answer": "C",
+            "explanation": "Feminine nouns always use -aya or -ayaa for instrumental, NEVER -ena. 'lekhanyaa' = by/with the pen. This is a key rule: feminine instrumental is different from masculine/neuter.",
+            "hint": "Feminine instrumental = -aya (sounds like the feminine 'a' sound). Not -ena which is for masculine."
+          }
+        ]
+      },
+      {
+        "module_id": "s2_m2",
+        "module_name": "Dative, Ablative, Genitive, Locative Cases",
+        "grammar_topic": "चतुर्थी — सप्तमी (Dative, Ablative, Genitive, Locative)",
+        "grammar_explanation": "Cases answer question-words. The 4th case (Dative) answers 'FOR WHOM?' or 'TO WHOM?': 'I give food to the boy' — the 'to the boy' part uses Dative (baalaaya). The 5th case (Ablative) answers 'FROM WHERE?' or 'FROM WHOM?': 'She comes from the forest' — the 'from the forest' part uses Ablative (vanaat). The 6th case (Genitive) answers 'WHOSE?' or 'OF WHAT?': 'The boy's book' — the 'boy's' part uses Genitive (baalasya). The 7th case (Locative) answers 'WHERE?' or 'IN WHAT?': 'in the forest' — uses Locative (vane). Once you map cases to these English question-words, you'll never forget them because English already has these ideas — Sanskrit just shows them with special endings instead of prepositions.",
+        "script_tip": "Each case has a distinctive 'fingerprint sound': Dative ends in -aaya (long giving sound, 4 letters, sounds generous). Ablative ends in -aat (sharp, departing sound). Genitive ends in -asya (possessive sound, think 'his/its'). Locative ends in -e (simple, short, quick — you're just pointing to a place). Train your ear to recognize these sounds.",
+        "vocabulary": [
+          {
+            "devanagari": "बालः / बालम् / बालेन / बालाय / बालात् / बालस्य / बाले",
+            "roman": "baalah / baalam / baalena / balaaya / balaat / balasya / baale",
+            "english": "boy — all 7 cases: nominative / accusative / instrumental / dative / ablative / genitive / locative",
+            "type": "noun-masculine-all-cases",
+            "memory_hook": "baalah (subject) | baalam (object) | baalena (by) | balaaya (to/for — generous 'aya' sound) | balaat (from — sharp 'aat') | balasya (of/possessive) | baale (in/on — short, just pointing)"
+          },
+          {
+            "devanagari": "फलम् / फलम् / फलेन / फलाय / फलात् / फलस्य / फले",
+            "roman": "phalam / phalam / phalena / phalaay / phalaat / phalasya / phale",
+            "english": "fruit — all 7 cases (neuter): nominative=accusative / instrumental / dative / ablative / genitive / locative",
+            "type": "noun-neuter-all-cases",
+            "memory_hook": "Neuter nominative = accusative (both phalam). Then phalaay (dative — note 'ay' not 'aya'), phalaat (ablative), phalasya (genitive — neuters also use -asya), phale (locative). Neuter genitive is still -asya, same as masculine!"
+          },
+          {
+            "devanagari": "लता / लताम् / लतया / लतायै / लतायाः / लतायाः / लतायाम्",
+            "roman": "lataa / lataam / lataya / latayai / latayah / latayah / latayaam",
+            "english": "vine — all 7 cases (feminine): nominative / accusative / instrumental / dative / ablative / genitive / locative",
+            "type": "noun-feminine-all-cases",
+            "memory_hook": "Feminine changes the ending pattern: dative is -yai (latayai), ablative is -yah (latayah), genitive is also -yah (latayah), locative is -yaam (latayaam). All feminine cases after instrumental use '-y' + vowel pattern."
+          },
+          {
+            "devanagari": "देवाय",
+            "roman": "devaya",
+            "english": "to/for the god (dative)",
+            "type": "case-ending-example",
+            "memory_hook": "Dative -aay/-aaya: sounds like 'giving to' — generous, flowing sound. devaya = give this TO the god (not AT the god)."
+          },
+          {
+            "devanagari": "वनात्",
+            "roman": "vanaat",
+            "english": "from the forest (ablative)",
+            "type": "case-ending-example",
+            "memory_hook": "Ablative -aat: sharp, cutting sound like 'at the edge' of a place. FROM vanaat = departing sound. Never forget: ablative = FROM."
+          },
+          {
+            "devanagari": "बालस्य",
+            "roman": "balasya",
+            "english": "of the boy / the boy's (genitive)",
+            "type": "case-ending-example",
+            "memory_hook": "Genitive -asya: possessive sound. baalasya pustakam = the boy's book. Sound like 'his' — balasya = HIS. Works for all genders: baalasya, phalasya, latayah."
+          },
+          {
+            "devanagari": "वने",
+            "roman": "vane",
+            "english": "in the forest (locative)",
+            "type": "case-ending-example",
+            "memory_hook": "Locative -e: simple, short ending. vane = IN the forest. Locative is the 'WHERE' case. Just -e sound, like pointing at a spot."
+          }
+        ],
+        "key_sentences": [
+          {
+            "devanagari": "राजा बालाय धनम् ददाति।",
+            "roman": "raajaa balaay dhanam dadaati.",
+            "english": "The king gives wealth to the boy.",
+            "grammar_note": "raajah (nom, subject = who gives?) | balaay (dat, recipient = to whom does he give?) | dhanam (acc, object = what is given?) | dadaati (verb = gives)"
+          },
+          {
+            "devanagari": "नरः वनात् आगच्छति।",
+            "roman": "narah vanaat aagachhati.",
+            "english": "The man comes from the forest.",
+            "grammar_note": "narah (nom, subject = who comes?) | vanaat (abl, source = from where?) | aagachhati (verb = comes). Vanaat = FROM forest (ablative source)."
+          },
+          {
+            "devanagari": "बालस्य पुस्तकम् सुन्दरम् अस्ति।",
+            "roman": "balasya pustakam sundaram asti.",
+            "english": "The boy's book is beautiful.",
+            "grammar_note": "balasya (gen, possession = whose book?) | pustakam (nom, subject = what is beautiful?) | sundaram (adj, predicate) | asti (verb = is)"
+          },
+          {
+            "devanagari": "वने बहवः वृक्षाः सन्ति।",
+            "roman": "vane bahavah vrikshah santi.",
+            "english": "In the forest there are many trees.",
+            "grammar_note": "vane (loc, place = where are the trees?) | bahavah (adj, many) | vrikshah (nom, subject = what exists?) | santi (verb = are/exist)"
+          },
+          {
+            "devanagari": "बालात् फलम् गृह्नाति।",
+            "roman": "balaat phalam grihnaati.",
+            "english": "She takes the fruit from the boy.",
+            "grammar_note": "balaat (abl, source = from whom is fruit taken?) | phalam (acc, object = what is taken?) | grihnaati (verb = takes/takes hold of)"
+          }
+        ],
+        "common_mistakes": [
+          "Confusing Dative and Genitive: Both relate to possession/relation, but Dative is 'to/for' (action directed toward), while Genitive is 'of/belonging to' (static possession). 'Give to the boy' = dative (balaay); 'the boy's book' = genitive (balasya).",
+          "Forgetting that gender affects case endings: Masculine balaat (from the boy), but feminine latayah (from the vine). Neuter phalaat (from the fruit). Same case, different genders = different endings.",
+          "Using wrong case for 'from': Ablative (-aat) means FROM. Do not use instrumental (-ena) for 'from' — instrumental means 'with/by', not 'from'. vanaat (from forest) is ablative, not vanena."
+        ],
+        "questions": [
+          {
+            "q_id": "s2_m2_q1",
+            "type": "mcq",
+            "question": "Which case answers the question 'WHERE'?",
+            "options": [
+              "A) Dative — answers 'to whom'",
+              "B) Ablative — answers 'from where'",
+              "C) Genitive — answers 'whose'",
+              "D) Locative — answers 'where/in what'"
+            ],
+            "answer": "D",
+            "explanation": "Locative (7th case) answers WHERE. It uses the ending -e (or -yam for feminine). Vane = IN the forest. Locative = location.",
+            "hint": "LOCATION. Think 'localize' = to place somewhere. Locative = the place."
+          },
+          {
+            "q_id": "s2_m2_q2",
+            "type": "mcq",
+            "question": "Complete: 'नरः ___ आगच्छति।' (The man comes ___.) Use the correct case for 'from the forest' (vanaat).",
+            "options": [
+              "A) वनम् (accusative) — no, this makes forest the object",
+              "B) वनेन (instrumental) — no, this means 'with forest'",
+              "C) वनात् (ablative) — FROM the forest (correct)",
+              "D) वने (locative) — IN the forest (close, but not 'from')"
+            ],
+            "answer": "C",
+            "explanation": "Ablative case (-aat) means FROM. 'vanaat aagachhati' = comes FROM the forest. Locative (vane) would mean 'in the forest' (where he is), not where he comes from.",
+            "hint": "Is the man leaving a place (FROM)? That's ablative -aat. Is he already in a place (IN)? That's locative -e."
+          },
+          {
+            "q_id": "s2_m2_q3",
+            "type": "mcq",
+            "question": "Which sentence correctly shows possession (the boy's)?",
+            "options": [
+              "A) बालाय पुस्तकम् (to the boy, a book — gives TO the boy)",
+              "B) बालस्य पुस्तकम् (the boy's book — possession)",
+              "C) बालात् पुस्तकम् (from the boy, a book — FROM the boy)",
+              "D) बाले पुस्तकम् (in the boy, a book — makes no sense)"
+            ],
+            "answer": "B",
+            "explanation": "Genitive (balasya) shows possession: 'the boy's book' or 'book of the boy'. Dative (balaay) means 'to the boy'; Ablative (balaat) means 'from the boy'.",
+            "hint": "Whose book? Use genitive -asya. If you're giving TO the boy, use dative -aay. If coming FROM the boy, use ablative -aat."
+          },
+          {
+            "q_id": "s2_m2_q4",
+            "type": "mcq",
+            "question": "Feminine ablative of 'lataa' (vine): She takes water from the vine. Complete: 'जलम् ___ गृह्नाति।'",
+            "options": [
+              "A) लतायाः (feminine ablative = from the vine)",
+              "B) लतायै (feminine dative = to the vine)",
+              "C) लतायाम् (feminine locative = in the vine)",
+              "D) लतया (feminine instrumental = with the vine)"
+            ],
+            "answer": "A",
+            "explanation": "Feminine ablative is -yah (latayah). But in this context it's latayaah (same sound, spelling varies). Feminine genitive and ablative both end in -yah, so context matters. Here, 'takes FROM the vine' = ablative.",
+            "hint": "Feminine changes to -y patterns. Ablative = FROM. Feminine -yah = from. latayah = FROM the vine."
+          },
+          {
+            "q_id": "s2_m2_q5",
+            "type": "mcq",
+            "question": "Which ending represents Dative (to/for)?",
+            "options": [
+              "A) -m (like baalam)",
+              "B) -aaya or -aay (like balaay — generous 'to' sound)",
+              "C) -aat (sharp 'from' sound)",
+              "D) -asya (possessive 'of' sound)"
+            ],
+            "answer": "B",
+            "explanation": "Dative -aaya/-aay sounds generous and flowing, like 'giving to'. 'Raja dhanam balaay dadaati' = King GIVES wealth TO the boy. The -aay sound is distinctive.",
+            "hint": "Dative = generous sound. -aay/-aaya sounds like flowing 'to'. Ablative -aat is sharp (FROM). Genitive -asya is possessive (OF)."
+          }
+        ]
+      },
+      {
+        "module_id": "s2_m3",
+        "module_name": "Pronouns",
+        "grammar_topic": "सर्वनामः (Pronouns)",
+        "grammar_explanation": "Sanskrit pronouns change form based on their role in the sentence — just like English has 'I/me/my/mine' that all refer to the speaker but look different depending on context. Sanskrit goes further: every case has its own pronoun form. The good news is that 1st person (I/we) and 2nd person (you) pronouns are used so frequently that you'll memorize them quickly through repetition and use. Unlike nouns, which follow predictable patterns, pronouns are often irregular. This isn't logical — it's just how natural language evolved. The best approach is to accept them as they are and use flashcard repetition, not to try to 'derive' them from rules.",
+        "script_tip": "Pronoun forms often look COMPLETELY DIFFERENT from each other, unlike nouns where the root stays the same and only the ending changes. For example, 'I' (aham) becomes 'me' (maam), 'my' (mama), 'to me' (mahyam) — these look almost like different words! Don't try to find logic; just memorize the forms. Use flashcards and read them aloud to lock in the sounds. The more you see them in sentences, the faster they'll stick.",
+        "vocabulary": [
+          {
+            "devanagari": "अहम् / माम् / मया / मह्यम् / मम / मयि",
+            "roman": "aham / maam / maya / mahyam / mama / mayi",
+            "english": "1st person singular: I / me / by me / to me / my / in/about me",
+            "type": "pronoun-1st-singular",
+            "memory_hook": "aham = 'I' (stands tall, starts with 'ah'). maam = 'me' (sounds like 'mom', object form). maya = 'by/with me' (instrumental). mahyam = 'to me' (dative — long 'ah' sound). mama = 'my' (genitive, possessive — sounds like 'my-ma' = my mother). mayi = 'about me' (locative — short)."
+          },
+          {
+            "devanagari": "त्वम् / त्वाम् / त्वया / तुभ्यम् / तव / त्वयि",
+            "roman": "tvam / tvaam / tvaya / tubhyam / tava / tvayi",
+            "english": "2nd person singular: you / you (object) / by you / to you / your / in you",
+            "type": "pronoun-2nd-singular",
+            "memory_hook": "tvam = 'you' (nominative). tvaam = 'you' (object). tvaya = 'by/with you' (instrumental). tubhyam = 'to you' (dative — different root, 'tubh'). tava = 'your' (genitive — sounds like 'ta-va' for 'your'). tvayi = 'about/in you' (locative)."
+          },
+          {
+            "devanagari": "सः / तम् / तेन / तस्मै / तस्य / तस्मिन्",
+            "roman": "sah / tam / tena / tasmai / tasya / tasmin",
+            "english": "3rd person masculine singular: he / him / by him / to him / his / in/about him",
+            "type": "pronoun-3rd-masculine",
+            "memory_hook": "sah = 'he' (nominative, sounds like 'shah'). tam = 'him' (object). tena = 'by him' (instrumental, like 'ten' = ten times, repeated). tasmai = 'to him' (dative). tasya = 'his' (genitive). tasmin = 'in/about him' (locative — 'min' ending is distinctive)."
+          },
+          {
+            "devanagari": "सा / ताम् / तया / तस्यै / तस्याः / तस्याम्",
+            "roman": "saa / taam / taya / tasyai / tasyah / tasyaam",
+            "english": "3rd person feminine singular: she / her / by her / to her / her/hers / in/about her",
+            "type": "pronoun-3rd-feminine",
+            "memory_hook": "saa = 'she' (nominative, long 'aa' = feminine marker). taam = 'her' (object, long 'aam'). taya = 'by her' (instrumental). tasyai = 'to her' (dative, -ai ending). tasyah = 'her/hers' (genitive, -ah). tasyaam = 'in/about her' (locative, long 'aam')."
+          },
+          {
+            "devanagari": "अयम् / इमम् / अस्य",
+            "roman": "ayam / imam / asya",
+            "english": "Demonstrative 'this' (masculine): this (subject) / this (object) / of this",
+            "type": "pronoun-demonstrative-masc",
+            "memory_hook": "ayam = 'this' (nominative, sounds like 'I am'). imam = 'this' (accusative, object = 'I-m it'). asya = 'of this/this one's' (genitive). Demonstratives point to things: 'this here thing'."
+          },
+          {
+            "devanagari": "इयम् / इमाम् / अस्याः",
+            "roman": "iyam / imaam / asyah",
+            "english": "Demonstrative 'this' (feminine): this (subject) / this (object) / of this",
+            "type": "pronoun-demonstrative-fem",
+            "memory_hook": "iyam = 'this' (feminine nominative, 'i-yam'). imaam = 'this' (feminine accusative, long 'aam'). asyah = 'of this' (feminine genitive, -ah). Feminine demonstrative uses 'i' sound instead of 'a'."
+          }
+        ],
+        "key_sentences": [
+          {
+            "devanagari": "अहम् विद्यालयम् गच्छामि।",
+            "roman": "aham vidyaalayam gacchhami.",
+            "english": "I go to school.",
+            "grammar_note": "aham (nom, 1st singular subject = I) | vidyaalayam (acc, object = to school) | gacchhami (verb = go, 1st person)"
+          },
+          {
+            "devanagari": "सः माम् पश्यति।",
+            "roman": "sah maam pashyati.",
+            "english": "He sees me.",
+            "grammar_note": "sah (nom, 3rd masculine singular subject = he) | maam (acc, 1st singular object = me) | pashyati (verb = sees)"
+          },
+          {
+            "devanagari": "तव गृहम् सुन्दरम् अस्ति।",
+            "roman": "tava griham sundaram asti.",
+            "english": "Your house is beautiful.",
+            "grammar_note": "tava (gen, 2nd singular = your) | griham (nom, subject = house) | sundaram (adj, predicate) | asti (verb = is)"
+          },
+          {
+            "devanagari": "अहम् त्वाम् पश्यामि।",
+            "roman": "aham tvaam pashyami.",
+            "english": "I see you.",
+            "grammar_note": "aham (nom, 1st singular subject = I) | tvaam (acc, 2nd singular object = you) | pashyami (verb = see, 1st person)"
+          },
+          {
+            "devanagari": "सा तस्य पुस्तकम् पठति।",
+            "roman": "saa tasya pustakam pathati.",
+            "english": "She reads his book.",
+            "grammar_note": "saa (nom, 3rd feminine singular subject = she) | tasya (gen, 3rd masculine singular = his) | pustakam (acc, object = book) | pathati (verb = reads)"
+          },
+          {
+            "devanagari": "अयम् बालः कुत्र गच्छति?",
+            "roman": "ayam balah kutra gacchhati?",
+            "english": "Where does this boy go?",
+            "grammar_note": "ayam (demonstrative nom, masculine = this) | balah (nom, subject = boy) | kutra (question word = where) | gacchhati (verb = goes)"
+          }
+        ],
+        "common_mistakes": [
+          "Using nominative pronoun in all positions: Saying 'sah maam pashyati' (he sees him) instead of 'sah maam pashyati' (he sees me). The nominative 'aham' is only for when you are the subject doing the action. When you are the object, use 'maam' (accusative).",
+          "Confusing 3rd person masculine (sah) and feminine (saa) pronouns: 'sah' (he) and 'saa' (she) look similar but are different. Long 'aa' ending always signals feminine. Same for 'tam' (him) vs 'taam' (her).",
+          "Confusing 'tava' (your — genitive) with 'tubhyam' (to you — dative): 'tava griham' = your house (genitive, possession). 'Raja tubhyam dhanam dadaati' = King gives wealth TO you (dative, direction). These sound different once you practice, but they both relate to 'you', so beginners mix them up."
+        ],
+        "questions": [
+          {
+            "q_id": "s2_m3_q1",
+            "type": "mcq",
+            "question": "Complete: 'अहम् ___ पश्यामि।' (I see ___.) Fill in the correct form of 'you' as the object.",
+            "options": [
+              "A) त्वम् (nominative — you as subject)",
+              "B) त्वाम् (accusative — you as object, correct)",
+              "C) तव (genitive — your)",
+              "D) त्वयि (locative — in you)"
+            ],
+            "answer": "B",
+            "explanation": "When 'you' is the object of the action (being seen), use accusative 'tvaam'. Nominative 'tvam' is only for 'you' as the subject doing the action.",
+            "hint": "I (subject) see YOU (object). Object = accusative. Tvaam = you as object. Tvam = you as subject."
+          },
+          {
+            "q_id": "s2_m3_q2",
+            "type": "mcq",
+            "question": "Which pronoun form means 'your' (genitive, possession)?",
+            "options": [
+              "A) तव (2nd person genitive = your)",
+              "B) तुभ्यम् (2nd person dative = to you)",
+              "C) त्वाम् (2nd person accusative = you-object)",
+              "D) त्वया (2nd person instrumental = by you)"
+            ],
+            "answer": "A",
+            "explanation": "'tava' = your/yours (genitive showing possession). 'tava griham' = your house. Do not confuse with 'tubhyam' (to you) which is dative.",
+            "hint": "POSSESSION = genitive. Your house = tava griham. 'tava' shows who owns it."
+          },
+          {
+            "q_id": "s2_m3_q3",
+            "type": "mcq",
+            "question": "What is the difference between 'सः' (sah) and 'सा' (saa)?",
+            "options": [
+              "A) They are the same word",
+              "B) sah = he (masculine), saa = she (feminine)",
+              "C) sah = subject, saa = object",
+              "D) sah is old, saa is new"
+            ],
+            "answer": "B",
+            "explanation": "sah (nominative masculine) = he. saa (nominative feminine) = she. The long 'aa' ending indicates feminine gender. Same pronoun system, but different genders.",
+            "hint": "Long 'aa' sound = feminine. saa (she) has long 'aa'. sah (he) has short 'a'. Different genders."
+          },
+          {
+            "q_id": "s2_m3_q4",
+            "type": "mcq",
+            "question": "Identify the 1st person accusative pronoun (I as object, being acted upon):",
+            "options": [
+              "A) अहम् (nominative = I, subject)",
+              "B) माम् (accusative = me, object — correct)",
+              "C) मम (genitive = my)",
+              "D) मयि (locative = about me)"
+            ],
+            "answer": "B",
+            "explanation": "'maam' = me (accusative, 1st person). When you are the object of an action (being seen, heard, etc.), use 'maam'. 'Sah maam pashyati' = He sees ME.",
+            "hint": "I (subject) vs ME (object). Aham = I. Maam = me. Maam is accusative because 'me' is the object."
+          },
+          {
+            "q_id": "s2_m3_q5",
+            "type": "mcq",
+            "question": "Complete: 'राजा ___ दधाति।' (The king gives ___ to you.) Use dative 'to you'.",
+            "options": [
+              "A) तव (your — genitive, wrong case)",
+              "B) त्वाम् (you-object — accusative, wrong case)",
+              "C) तुभ्यम् (to you — dative, correct)",
+              "D) त्वया (by you — instrumental, wrong case)"
+            ],
+            "answer": "C",
+            "explanation": "'tubhyam' = to you (dative). When giving something TO someone, use dative. 'Raja tubhyam dhanam dadaati' = King gives wealth TO you. Do not confuse with 'tava' (your — possession) or 'tvaam' (you as object being acted on).",
+            "hint": "Gives TO whom? Dative. Tubhyam = to you (dative). Tava = your (genitive). Different cases, different meanings."
+          }
+        ]
+      },
+      {
+        "module_id": "s2_m4",
+        "module_name": "Adjectives",
+        "grammar_topic": "विशेषणम् (Adjectives)",
+        "grammar_explanation": "Sanskrit adjectives are shape-shifters — they must agree with (match) the noun they describe in three ways: GENDER (masculine, feminine, neuter), NUMBER (singular, dual, plural), and CASE (nominative, accusative, etc.). So 'good boy' (masculine singular nominative) looks different from 'good girl' (feminine) and 'good fruit' (neuter). Think of it like Spanish 'bueno/buena' which changes for gender. The rule is simple: find the noun you're describing, check its gender and case, then use the adjective form that matches. This is actually easier than it sounds once you see a few examples, because the adjective ending follows the same pattern as the noun ending.",
+        "script_tip": "Adjective-noun pairs often have MATCHING ENDING SOUNDS. If you see two words next to each other with the same ending (-ah...balah, or -aa...baalaa, or -am...phalam), they very likely go together. Use this visual pattern to spot adjectives even if you don't know the word. When reading, look for 'ending pairs' — if two words rhyme in their ending sound, they are probably describing the same noun.",
+        "vocabulary": [
+          {
+            "devanagari": "उत्तमः / उत्तमा / उत्तमम्",
+            "roman": "uttamah / uttamaa / uttamam",
+            "english": "good/excellent (masc / fem / neut nominative)",
+            "type": "adjective-all-genders",
+            "memory_hook": "uttamah (masc 'the good boy'). uttamaa (fem 'the good girl'). uttamam (neut 'the good fruit'). Shares root with 'ultimate' = best = uttama."
+          },
+          {
+            "devanagari": "महान् / महती / महत्",
+            "roman": "mahaan / mahatii / mahat",
+            "english": "great/big (masc / fem / neut nominative)",
+            "type": "adjective-all-genders",
+            "memory_hook": "mahaan (masc). mahatii (fem — note the double 'i' for feminine). mahat (neut — short form). Remember 'Mahatma' = Maha (great) + atma (soul). Mahaan = great."
+          },
+          {
+            "devanagari": "लघुः / लघ्वी / लघु",
+            "roman": "laghuh / laghvii / laghu",
+            "english": "small/light (masc / fem / neut nominative)",
+            "type": "adjective-all-genders",
+            "memory_hook": "laghuh (masc). laghvii (fem — 'hvi' makes it feminine, sounds like 'heavy' becomes 'light'). laghu (neut). Laghu = light in weight = small importance. 'Lightweight' idea."
+          },
+          {
+            "devanagari": "सुन्दरः / सुन्दरा / सुन्दरम्",
+            "roman": "sundarah / sundaraa / sundaram",
+            "english": "beautiful (masc / fem / neut nominative)",
+            "type": "adjective-all-genders",
+            "memory_hook": "sundarah (masc). sundaraa (fem). sundaram (neut). Remember 'Sundarbans' = beautiful mangrove forest of Bengal. Sundara = beautiful."
+          },
+          {
+            "devanagari": "मेधावी / मेधाविनी / मेधावि",
+            "roman": "medhaavii / medhaavini / medhaavi",
+            "english": "intelligent (masc / fem / neut nominative)",
+            "type": "adjective-all-genders",
+            "memory_hook": "medhaavii (masc — double 'i'). medhaavini (fem — 'ini' ending for 'i' stem adjectives). medhaavi (neut). Medhaa = intellect. 'Media' carries ideas = intelligent transmission. Medhavi = smart person."
+          },
+          {
+            "devanagari": "नवः / नवा / नवम्",
+            "roman": "navah / navaa / navam",
+            "english": "new (masc / fem / neut nominative)",
+            "type": "adjective-all-genders",
+            "memory_hook": "navah (masc). navaa (fem). navam (neut). Remember 'novel' = new. Nava = new. Easy to remember: nava-aya (new beginning)."
+          },
+          {
+            "devanagari": "पुरानः / पुरानां / पुरानम्",
+            "roman": "puraan / puraanaa / puraanam",
+            "english": "old/ancient (masc / fem / neut nominative)",
+            "type": "adjective-all-genders",
+            "memory_hook": "puraan (masc). puraanaa (fem). puraanam (neut). Remember 'Purana' = ancient Sanskrit texts. Puraan = old, ancient."
+          },
+          {
+            "devanagari": "सुखी / सुखिनी / सुखि",
+            "roman": "sukhii / sukhinii / sukhi",
+            "english": "happy (masc / fem / neut nominative)",
+            "type": "adjective-all-genders",
+            "memory_hook": "sukhii (masc). sukhinii (fem — 'ini' ending). sukhi (neut). Sukha = happiness, joy. Opposite is 'dukha' = suffering. Sukhii = happy person."
+          },
+          {
+            "devanagari": "चतुरः / चतुरा / चतुरम्",
+            "roman": "chaturah / chaturaa / chaturam",
+            "english": "clever (masc / fem / neut nominative)",
+            "type": "adjective-all-genders",
+            "memory_hook": "chaturah (masc). chaturaa (fem). chaturam (neut). Chatur = clever, wise. Sounds like 'chatter' = talking cleverly. Chaturam = clever answer."
+          },
+          {
+            "devanagari": "बलवान् / बलवती / बलवत्",
+            "roman": "balavaan / balavatii / balavat",
+            "english": "strong (masc / fem / neut nominative)",
+            "type": "adjective-all-genders",
+            "memory_hook": "balavaan (masc). balavatii (fem). balavat (neut). Bala = strength, power. Remember 'Balarama' = strong Rama. Balavaan = strong warrior."
+          },
+          {
+            "devanagari": "श्वेतः / श्वेता / श्वेतम्",
+            "roman": "shvetah / shvetaa / shvetam",
+            "english": "white (masc / fem / neut nominative)",
+            "type": "adjective-all-genders",
+            "memory_hook": "shvetah (masc). shvetaa (fem). shvetam (neut). Shveta = white, light. Common Indian name 'Shweta' = white-complexioned. Shvetam = white object."
+          },
+          {
+            "devanagari": "कृष्णः / कृष्णा / कृष्णम्",
+            "roman": "krishnah / krishnaa / krishnam",
+            "english": "dark/black/blue-black (masc / fem / neut nominative)",
+            "type": "adjective-all-genders",
+            "memory_hook": "krishnah (masc). krishnaa (fem). krishnam (neut). Krishna = Lord Krishna, whose name means 'dark/black' (dark-blue complexion). Krishnam = dark blue cloth."
+          }
+        ],
+        "key_sentences": [
+          {
+            "devanagari": "उत्तमः बालः पठति।",
+            "roman": "uttamah balah pathati.",
+            "english": "The good boy reads.",
+            "grammar_note": "uttamah (adj, masc nom = good) | balah (noun, masc nom = boy) | pathati (verb = reads). Both uttamah and balah end in -ah (masc nom) — they match!"
+          },
+          {
+            "devanagari": "सुन्दरा बाला गायति।",
+            "roman": "sundaraa baalaa gayati.",
+            "english": "The beautiful girl sings.",
+            "grammar_note": "sundaraa (adj, fem nom = beautiful) | baalaa (noun, fem nom = girl) | gayati (verb = sings). Both sundaraa and baalaa end in -aa (fem nom) — they match!"
+          },
+          {
+            "devanagari": "मधुरम् फलम् अस्ति।",
+            "roman": "madhuram phalam asti.",
+            "english": "The sweet fruit exists/is there.",
+            "grammar_note": "madhuram (adj, neut nom = sweet) | phalam (noun, neut nom = fruit) | asti (verb = is). Both madhuram and phalam end in -m (neut nom) — they match!"
+          },
+          {
+            "devanagari": "महान् नरः वनम् गच्छति।",
+            "roman": "mahaan narah vanam gachhati.",
+            "english": "The great man goes to the forest.",
+            "grammar_note": "mahaan (adj, masc nom = great) | narah (noun, masc nom = man) | vanam (acc) | gachhati (verb = goes)"
+          },
+          {
+            "devanagari": "नवम् पुस्तकम् कुत्र अस्ति?",
+            "roman": "navam pustakam kutra asti?",
+            "english": "Where is the new book?",
+            "grammar_note": "navam (adj, neut nom = new) | pustakam (noun, neut nom = book) | kutra (where) | asti (verb = is). Both navam and pustakam end in -m (neut nom)."
+          }
+        ],
+        "common_mistakes": [
+          "Using masculine adjective form with feminine noun: Saying 'uttamah baalaa' (good boy-girl???) instead of 'uttamaa baalaa' (good girl). The adjective MUST match the noun's gender. Check the noun's gender first, then apply the adjective in that gender.",
+          "Forgetting that adjectives must also match CASE, not just gender: An adjective in nominative looks different from the same adjective in accusative. 'uttamah balah' (good boy — nom) but 'uttamam balam' (good boy — acc). The -ah vs -am ending matters.",
+          "Placing adjective after the noun in English word-order: Sanskrit adjectives usually come BEFORE the noun, but sometimes they come after. When reading, don't assume position determines adjective-noun relationships; match by gender and case endings instead."
+        ],
+        "questions": [
+          {
+            "q_id": "s2_m4_q1",
+            "type": "mcq",
+            "question": "Choose the correct adjective form to match the feminine noun 'बाला' (girl):",
+            "options": [
+              "A) सुन्दरः (masculine) — wrong gender",
+              "B) सुन्दरा (feminine) — matches the girl's gender",
+              "C) सुन्दरम् (neuter) — wrong gender",
+              "D) सुन्दरी (another fem form, but not nominative)"
+            ],
+            "answer": "B",
+            "explanation": "baalaa (girl) is feminine, so the adjective must be feminine too. sundaraa = beautiful girl (fem nom). The -aa ending marks both as feminine and nominative.",
+            "hint": "Girl = feminine. Feminine adjectives end in -aa (like baalaa). Match the noun's gender: if noun ends in -aa, adjective must end in -aa."
+          },
+          {
+            "q_id": "s2_m4_q2",
+            "type": "mcq",
+            "question": "What is the neuter nominative form of 'new'?",
+            "options": [
+              "A) नवः (masculine nominative)",
+              "B) नवा (feminine nominative)",
+              "C) नवम् (neuter nominative) — correct",
+              "D) नवी (another form, not neuter)"
+            ],
+            "answer": "C",
+            "explanation": "Neuter adjectives in nominative end in -m (like phalam, pustakam, navam). Masculine ends in -ah, feminine ends in -aa, neuter ends in -am or -m.",
+            "hint": "Neuter nominative = -m ending. Nava (root) + m = navam (new thing)."
+          },
+          {
+            "q_id": "s2_m4_q3",
+            "type": "mcq",
+            "question": "Complete: '___ बालः पठति।' (The ___ boy reads.) Choose an adjective that matches 'balah' (masculine nominative).",
+            "options": [
+              "A) महती (great-feminine — wrong gender)",
+              "B) महत् (great-neuter — wrong gender)",
+              "C) महान् (great-masculine — correct)",
+              "D) मह (incomplete form)"
+            ],
+            "answer": "C",
+            "explanation": "balah (boy) is masculine singular nominative, so the adjective must also be masculine nominative: mahaan. 'Mahaan balah pathati' = The great boy reads. Masculine adjectives end in -ah or -aan.",
+            "hint": "Boy (balah) = masculine. Use masculine adjective: -ah ending. Mahaan = great masculine form."
+          },
+          {
+            "q_id": "s2_m4_q4",
+            "type": "mcq",
+            "question": "Which pair shows correct adjective-noun agreement?",
+            "options": [
+              "A) लघुः फलम् (small-masc + fruit-neut — mismatch)",
+              "B) लघु फलम् (small-neut + fruit-neut — correct)",
+              "C) लघ्वी फलम् (small-fem + fruit-neut — mismatch)",
+              "D) लघुः बाला (small-masc + girl-fem — mismatch)"
+            ],
+            "answer": "B",
+            "explanation": "phalam (fruit) is neuter nominative, so the adjective must also be neuter nominative: laghu. 'Laghu phalam' = small fruit (both neut nom, both end in -m). Mismatch in gender is incorrect Sanskrit.",
+            "hint": "Match gender AND case. Fruit (phalam) = neuter -m. Adjective must also be -m. Laghu phalam works."
+          },
+          {
+            "q_id": "s2_m4_q5",
+            "type": "mcq",
+            "question": "Identify the error: 'सुन्दरः लता पठति।'",
+            "options": [
+              "A) No error — both are feminine",
+              "B) Error: sundarah is masculine, but lataa is feminine — mismatch",
+              "C) Error: lataa should be lataam (accusative)",
+              "D) Error: pathati should be gayati"
+            ],
+            "answer": "B",
+            "explanation": "sundarah (beautiful, masculine) doesn't match lataa (vine, feminine). The adjective should be 'sundaraa' to match the feminine noun. Adjectives MUST agree in gender.",
+            "hint": "Lataa (vine) is feminine (ends in -aa). Use feminine adjective: sundaraa, not sundarah."
+          }
+        ]
+      },
+      {
+        "module_id": "s2_m5",
+        "module_name": "Subhashitas - Wisdom Verses",
+        "grammar_topic": "सुभाषितानि (Wisdom Verses)",
+        "grammar_explanation": "Subhashitas (su=good, bhashita=spoken) are Sanskrit wisdom verses — compressed, musical, and profound. Ancient Indian scholars memorized hundreds of them as a foundation for ethical and practical thinking. Think of them as the original 'quotes worth retweeting' — but from 2,000 years ago, each one containing a life lesson. Each subhashita contains perfect Sanskrit grammar and poetic structure in just one or two lines. What makes them powerful is not just the grammar but the metaphor: they use images from nature and daily life to teach universal truths. Learning subhashitas is like learning both language and philosophy at once.",
+        "script_tip": "Subhashitas are written in metre (rhythmic patterns called 'chandas'). Even if you can't read Devanagari fluently yet, try reading the romanized version ALOUD and listening for the rhythm. The metre itself is a memory device — words that 'feel rhythmically right' in the pattern are probably being read correctly. Sanskrit is a musical language, and subhashitas are its songs. When a word feels like it fits the beat, you've likely got the pronunciation right.",
+        "vocabulary": [
+          {
+            "devanagari": "विद्या",
+            "roman": "vidya",
+            "english": "knowledge (feminine noun)",
+            "type": "vocabulary",
+            "memory_hook": "vidya = knowledge, learning, science. From 'vid' = to know. Video = visual knowledge. Vidya is the foundation of growth."
+          },
+          {
+            "devanagari": "ददाति",
+            "roman": "dadati",
+            "english": "gives (3rd person singular, present tense verb)",
+            "type": "vocabulary",
+            "memory_hook": "da-da-ti = gives-gives-ti (repetitive, generous action). From 'da' = to give. 'Donation' = act of giving."
+          },
+          {
+            "devanagari": "विनयम्",
+            "roman": "vinayam",
+            "english": "humility/modesty (accusative object)",
+            "type": "vocabulary",
+            "memory_hook": "vinaya = humility, discipline, proper behavior. From 'vi' + 'naya' = to lead/guide. Humility leads you on the right path."
+          },
+          {
+            "devanagari": "पात्रता",
+            "roman": "patrata",
+            "english": "worthiness/capability (nominative subject)",
+            "type": "vocabulary",
+            "memory_hook": "patra = vessel/container; patrata = the quality of being a suitable vessel. Like a cup that can hold water — you become 'worthy' of good things."
+          },
+          {
+            "devanagari": "धनम्",
+            "roman": "dhanam",
+            "english": "wealth (accusative object)",
+            "type": "vocabulary",
+            "memory_hook": "dhana = wealth, riches, treasure. From 'dha' = to hold/possess. Dhana = what you hold/possess."
+          },
+          {
+            "devanagari": "धर्मः",
+            "roman": "dharmah",
+            "english": "righteousness/duty/virtue (nominative subject)",
+            "type": "vocabulary",
+            "memory_hook": "dharma = righteousness, duty, law of nature. The ultimate truth. From 'dhr' = to support/hold. Dharma holds society together."
+          },
+          {
+            "devanagari": "सुखम्",
+            "roman": "sukham",
+            "english": "happiness/comfort (nominative subject)",
+            "type": "vocabulary",
+            "memory_hook": "sukha = happiness, comfort, ease. Opposite of 'dukha' = suffering. Sukha = ease, like 'smooth sailing'."
+          },
+          {
+            "devanagari": "उद्यमेन",
+            "roman": "udyamena",
+            "english": "through effort (instrumental means)",
+            "type": "vocabulary",
+            "memory_hook": "udyama = effort, exertion, attempt. From 'ud' = up + 'yam' = to hold. Lifting yourself up = effort. Udyamena = by effort."
+          },
+          {
+            "devanagari": "सिध्यन्ति",
+            "roman": "sidhyanti",
+            "english": "are accomplished/are perfected (3rd plural passive verb)",
+            "type": "vocabulary",
+            "memory_hook": "sidh = to be accomplished, to succeed. Sidhyanti = they get accomplished (passive). Like 'success' = things reaching their goal."
+          },
+          {
+            "devanagari": "कार्याणि",
+            "roman": "karyani",
+            "english": "tasks/deeds/works (plural nominative)",
+            "type": "vocabulary",
+            "memory_hook": "karya = work, task, deed. From 'kar' = to do. Karyani = many tasks. What needs to be DONE."
+          },
+          {
+            "devanagari": "मनोरथैः",
+            "roman": "manorathaiH",
+            "english": "by wishes/desires (plural instrumental)",
+            "type": "vocabulary",
+            "memory_hook": "mano = mind; rath = chariot. Mano-rath = the mind's chariot (desires). Wishes alone without effort don't work."
+          },
+          {
+            "devanagari": "सुप्तस्य",
+            "roman": "suptasya",
+            "english": "of the sleeping one (masculine singular genitive)",
+            "type": "vocabulary",
+            "memory_hook": "supta = sleeping. Suptasya = of the sleeping one. Sleep = inactivity, laziness. 'Sleeping lion' = untapped potential."
+          },
+          {
+            "devanagari": "सिंहस्य",
+            "roman": "simhasya",
+            "english": "of the lion (masculine singular genitive)",
+            "type": "vocabulary",
+            "memory_hook": "simha = lion, strength, power. Simhasya = of the lion (genitive). Lion = symbol of strength and courage."
+          },
+          {
+            "devanagari": "मृगाः",
+            "roman": "mrigaH",
+            "english": "deer (plural nominative)",
+            "type": "vocabulary",
+            "memory_hook": "mriga = deer, animal, prey. Mrigah = the deer (subject). Deer = prey, victim, timid creature."
+          },
+          {
+            "devanagari": "निजः",
+            "roman": "nijah",
+            "english": "own (masculine nominative)",
+            "type": "vocabulary",
+            "memory_hook": "nija = own, mine, belonging to oneself. From 'nij' = to be one's own. Nija dhan = my own wealth."
+          },
+          {
+            "devanagari": "परः",
+            "roman": "parah",
+            "english": "other/stranger (masculine nominative)",
+            "type": "vocabulary",
+            "memory_hook": "para = other, different, stranger. Opposite of 'nija'. Para dhan = another's wealth. Parathva = otherness."
+          },
+          {
+            "devanagari": "वसुधा",
+            "roman": "vasudha",
+            "english": "earth (feminine nominative)",
+            "type": "vocabulary",
+            "memory_hook": "vasu = wealth; dha = holder. Vasudha = the earth that holds all wealth. Mother Earth."
+          },
+          {
+            "devanagari": "कुटुम्बकम्",
+            "roman": "kutumbakam",
+            "english": "family (neuter nominative)",
+            "type": "vocabulary",
+            "memory_hook": "kutumba = family, household, group. Kutumbakam = one family. Vasudhaiva kutumbakam = 'the earth is one family.'"
+          },
+          {
+            "devanagari": "काकः",
+            "roman": "kakah",
+            "english": "crow (masculine nominative)",
+            "type": "vocabulary",
+            "memory_hook": "kaka = crow, bird. Kakah = the crow. Crows are common, ordinary birds."
+          },
+          {
+            "devanagari": "पिकः",
+            "roman": "pikah",
+            "english": "cuckoo/Indian nightingale (masculine nominative)",
+            "type": "vocabulary",
+            "memory_hook": "pika = cuckoo, Indian nightingale, beautiful singing bird. Pikah = the cuckoo. Cuckoos are prized for their melodious voice."
+          },
+          {
+            "devanagari": "वसन्तसमये",
+            "roman": "vasantasamaye",
+            "english": "in springtime (locative compound)",
+            "type": "vocabulary",
+            "memory_hook": "vasanta = spring season, new growth. samaya = time. Vasanta-samaye = in the time of spring. Spring reveals the cuckoo's true value."
+          },
+          {
+            "devanagari": "भेदः",
+            "roman": "bhedah",
+            "english": "difference (masculine nominative)",
+            "type": "vocabulary",
+            "memory_hook": "bheda = difference, distinction, separation. From 'bhid' = to split/divide. What distinguishes one thing from another?"
+          }
+        ],
+        "key_sentences": [
+          {
+            "devanagari": "विद्या ददाति विनयम्, विनयाद् याति पात्रता।",
+            "roman": "vidya dadati vinayam, vinayad yati patrata.",
+            "english": "Knowledge gives humility. From humility comes worthiness.",
+            "grammar_note": "vidya (nom fem subject) | dadati (verb = gives) | vinayam (acc object) | vinayat (abl = from) | yati (verb = goes/comes) | patrata (nom fem subject)"
+          },
+          {
+            "devanagari": "पात्रत्वात् धनमाप्नोति, धनात् धर्मं ततः सुखम्।",
+            "roman": "paatratvat dhanam apnoti, dhanat dharmam tatah sukham.",
+            "english": "From worthiness one gets wealth. From wealth, righteousness. From that, happiness.",
+            "grammar_note": "patratva (abl = from worthiness) | dhanam (acc = wealth, object) | apnoti (verb = obtains) | dhanat (abl) | dharmam (acc) | tatah (abl = from that) | sukham (nom subject)"
+          },
+          {
+            "devanagari": "उद्यमेन हि सिध्यन्ति कार्याणि, न मनोरथैः।",
+            "roman": "udyamena hi sidhyanti karyani, na manorathaiH.",
+            "english": "Tasks are accomplished through effort alone, not through wishes.",
+            "grammar_note": "udyamena (inst = by effort) | sidhyanti (verb = are accomplished) | karyani (nom plural subject = tasks) | na (negation = not) | manorathaiH (inst = by wishes)"
+          },
+          {
+            "devanagari": "न हि सुप्तस्य सिंहस्य प्रविशन्ति मुखे मृगाः।",
+            "roman": "na hi suptasya simhasya pravishanti mukhe mrigaH.",
+            "english": "Deer do not walk into the mouth of a sleeping lion.",
+            "grammar_note": "na (negation) | hi (indeed/truly, emphasis particle) | suptasya (gen = of the sleeping) | simhasya (gen = of the lion) | pravishanti (verb = enter) | mukhe (loc = in the mouth) | mrigaH (nom plural subject = deer)"
+          },
+          {
+            "devanagari": "अयं निजः परो वेति गणना लघुचेतसाम्।",
+            "roman": "ayam nijah paro veti gana laghuchetasam.",
+            "english": "'This is mine, that is others' — such counting is for small-minded people.",
+            "grammar_note": "ayam (demonstrative nom = this) | nijah (nom = own) | parah (nom = other) | veti (verb = thinks/says) | gana (nom = counting/reckoning) | laghuchetasam (gen plural = of small-minded ones)"
+          },
+          {
+            "devanagari": "उदारचरितानां तु वसुधैव कुटुम्बकम्।",
+            "roman": "udara-charitanam tu vasudhaiva kutumbakam.",
+            "english": "But for those of noble character, the whole earth is one family.",
+            "grammar_note": "udara-charitanam (gen plural = of noble-charactered ones) | tu (but, however) | vasudha (nom subject = earth) | eva (emphasizer = indeed) | kutumbakam (nom = family)"
+          },
+          {
+            "devanagari": "काकः कृष्णः, पिकः कृष्णः, को भेदः पिककाकयोः।",
+            "roman": "kakah krishnah, pikah krishnah, ko bhedah pika-kakayoH.",
+            "english": "The crow is black, the cuckoo is black — what difference between crow and cuckoo?",
+            "grammar_note": "kakah (nom = crow) | krishnah (nom adj = black) | pikah (nom = cuckoo) | ko (interrogative = what) | bhedah (nom subject = difference) | pika-kakayoH (gen dual = of cuckoo and crow)"
+          },
+          {
+            "devanagari": "वसन्तसमये प्राप्ते, काकः काकः, पिकः पिकः।",
+            "roman": "vasanta-samaye prapte, kakah kakah, pikah pikah.",
+            "english": "When spring arrives, the crow is (recognized as just) a crow, the cuckoo is (recognized as truly) a cuckoo.",
+            "grammar_note": "vasanta-samaye (loc = in springtime) | prapte (loc absolute = having arrived) | kakah (nom = the crow) | pikah (nom = the cuckoo) — repetition emphasizes the true nature revealed by circumstances"
+          }
+        ],
+        "common_mistakes": [
+          "Reading subhashitas too literally word-for-word without grasping the complete metaphor or message: The 'sleeping lion' subhashita is not really about lions — it's saying that ability without effort is worthless. Don't just translate words; ask 'what is this teaching me?'",
+          "Not recognizing sandhi (word merging) — two words merge into one: 'vasudha+eva' becomes 'vasudhaiva'. When a word looks strange, check if it's two words combined. The 'Vasudhaiva Kutumbakam' verse becomes hard to understand if you don't recognize 'vasudhaiva' as 'vasudha' (earth) + 'eva' (indeed).",
+          "Ignoring the metre and rhythm, trying to read like prose: Subhashitas have musical rhythm. When you read aloud and something doesn't 'sound right', you may have mispronounced a word. Listen to the rhythm — it's part of the meaning and memory aid."
+        ],
+        "questions": [
+          {
+            "q_id": "s2_m5_q1",
+            "type": "mcq",
+            "question": "What is the main message of the subhashita 'विद्या ददाति विनयम्'?",
+            "options": [
+              "A) Knowledge makes you rich",
+              "B) Knowledge gives humility, which leads to worthiness, wealth, virtue, and happiness — a chain of growth",
+              "C) Knowledge is about studying books",
+              "D) Knowledge and wealth are the same thing"
+            ],
+            "answer": "B",
+            "explanation": "This subhashita teaches a chain of cause and effect: Knowledge → Humility → Worthiness → Wealth → Virtue → Happiness. The point is not just acquiring knowledge, but the humility that comes with it, which opens doors to all other good things.",
+            "hint": "Follow the chain: what does knowledge give? What does humility give? What does worthiness give? Keep going to the end."
+          },
+          {
+            "q_id": "s2_m5_q2",
+            "type": "mcq",
+            "question": "In the verse 'उद्यमेन हि सिध्यन्ति कार्याणि', what does 'उद्यमेन' (effort) do?",
+            "options": [
+              "A) Effort is just one option among many",
+              "B) Effort is the ONLY way tasks get accomplished (not wishes or luck)",
+              "C) Effort is less important than wishes",
+              "D) Effort and wishes are equally important"
+            ],
+            "answer": "B",
+            "explanation": "The subhashita explicitly says 'na manorathaiH' = 'NOT by wishes'. It emphasizes that effort alone accomplishes tasks. Wishes without action lead nowhere.",
+            "hint": "Notice the 'hi' (indeed) and the 'na' (not wishes). The verse is CONTRASTING effort with wishes — effort wins."
+          },
+          {
+            "q_id": "s2_m5_q3",
+            "type": "mcq",
+            "question": "What does the sleeping lion metaphor teach?",
+            "options": [
+              "A) Lions are dangerous",
+              "B) Sleeping lions don't eat prey",
+              "C) Ability/strength without action/effort is useless — you must ACT to show your worth",
+              "D) Deer are smarter than lions"
+            ],
+            "answer": "C",
+            "explanation": "The sleeping lion is STRONG but not ACTIVE. It can't catch prey while sleeping. The lesson: even a powerful lion loses its value if it doesn't use its power. This connects to the earlier verse about effort.",
+            "hint": "Why don't deer go to the lion? Because it's sleeping and can't catch them. What does that say about power that isn't used?"
+          },
+          {
+            "q_id": "s2_m5_q4",
+            "type": "mcq",
+            "question": "What does 'वसुधैव कुटुम्बकम्' mean, and why is it significant?",
+            "options": [
+              "A) The earth belongs to the rich",
+              "B) The whole earth is one family — all humans are related and should be treated with compassion",
+              "C) The earth is a business",
+              "D) Some people belong to the earth, others don't"
+            ],
+            "answer": "B",
+            "explanation": "'Vasudhaiva Kutumbakam' = 'The earth itself is one family.' This is the foundation for universal compassion and the rejection of divisions like mine/yours, us/them. It teaches that all humans are one family.",
+            "hint": "Notice it says 'for those of NOBLE CHARACTER' — nobility is measured by seeing all earth as one family, not by dividing it into 'mine' and 'others'."
+          },
+          {
+            "q_id": "s2_m5_q5",
+            "type": "mcq",
+            "question": "The crow and cuckoo subhashita teaches:",
+            "options": [
+              "A) Crows are better than crows",
+              "B) Both birds are the same color, so they're identical",
+              "C) Don't judge by appearance alone — true quality/worth is revealed through action and time (spring reveals the cuckoo's song)",
+              "D) Spring is the best season"
+            ],
+            "answer": "C",
+            "explanation": "Both crow and cuckoo are black (same appearance). In winter, you can't tell them apart. But in spring, when the cuckoo sings its beautiful song, the DIFFERENCE becomes clear. This teaches: judge people/things by their true quality (character, action), not just appearance.",
+            "hint": "The verse says: when spring comes, 'the crow is (just) a crow, the cuckoo is (truly) a cuckoo.' What revelation happens in spring that makes the difference clear?"
+          }
+        ]
+      }
+    ]
+  }
+}

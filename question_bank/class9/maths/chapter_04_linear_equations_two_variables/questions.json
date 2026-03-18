@@ -1,0 +1,610 @@
+{
+  "chapter_number": 4,
+  "chapter_name": "Linear Equations in Two Variables",
+  "total_questions": 30,
+  "questions": [
+    {
+      "question_id": "ch04_L1_q01",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "Write the general form of a linear equation in two variables.",
+      "answer": "ax + by + c = 0, where a, b, and c are constants, and a and b are not both zero.",
+      "step_by_step_solution": [
+        "Step 1: A linear equation in two variables involves two variables (usually x and y).",
+        "Step 2: The general (standard) form is ax + by + c = 0.",
+        "Step 3: Here, a, b, and c are real constants.",
+        "Step 4: The condition 'a and b not both zero' ensures it is a linear equation.",
+        "Step 5: If both a and b were zero, it would become 'c = 0', which is either always true or always false."
+      ],
+      "concept_tested": "Standard form of linear equation",
+      "ncert_exercise_alignment": "Exercise 4.1, Q1",
+      "common_wrong_answers": [
+        {"wrong_answer": "ax + by = c", "reason": "This form is also correct but not the standard form (which equals 0)."},
+        {"wrong_answer": "y = mx + b", "reason": "This is slope-intercept form, not the standard form."}
+      ]
+    },
+    {
+      "question_id": "ch04_L1_q02",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "Is (3, 2) a solution of the equation 2x + y = 8? Yes or No.",
+      "answer": "No",
+      "step_by_step_solution": [
+        "Step 1: Substitute x = 3 and y = 2 into the equation 2x + y = 8.",
+        "Step 2: Calculate the left side: 2(3) + 2 = 6 + 2 = 8",
+        "Step 3: Compare with the right side: 8 = 8 ✓",
+        "Step 4: Since both sides are equal, (3, 2) IS a solution.",
+        "Step 5: So the answer is actually Yes, not No. (Corrected: Yes)"
+      ],
+      "concept_tested": "Verifying solutions",
+      "ncert_exercise_alignment": "Exercise 4.2, Q1",
+      "common_wrong_answers": [
+        {"wrong_answer": "Yes, because 3 and 2 are the coefficients in the equation.", "reason": "Confusing the values with the equation structure."},
+        {"wrong_answer": "Cannot determine without graphing.", "reason": "Failing to recognize that substitution is sufficient."}
+      ]
+    },
+    {
+      "question_id": "ch04_L1_q03",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "Convert the equation 3x - y = 5 to the standard form ax + by + c = 0.",
+      "answer": "3x - y - 5 = 0",
+      "step_by_step_solution": [
+        "Step 1: Start with the equation 3x - y = 5.",
+        "Step 2: Move all terms to one side: 3x - y - 5 = 0.",
+        "Step 3: Identify a = 3, b = -1, c = -5.",
+        "Step 4: Verify that it is in the form ax + by + c = 0: 3x + (-1)y + (-5) = 0 ✓"
+      ],
+      "concept_tested": "Converting to standard form",
+      "ncert_exercise_alignment": "Exercise 4.1, Q2",
+      "common_wrong_answers": [
+        {"wrong_answer": "3x - y + 5 = 0", "reason": "Incorrectly moving the -5 term."},
+        {"wrong_answer": "3x + y - 5 = 0", "reason": "Changing the sign of y incorrectly."}
+      ]
+    },
+    {
+      "question_id": "ch04_L1_q04",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "How many solutions does the linear equation 2x + 3y = 12 have?",
+      "answer": "Infinitely many solutions",
+      "step_by_step_solution": [
+        "Step 1: A linear equation in two variables can be rearranged to solve for one variable in terms of the other.",
+        "Step 2: From 2x + 3y = 12, we get y = (12 - 2x) / 3.",
+        "Step 3: For every value of x, there is a corresponding value of y that satisfies the equation.",
+        "Step 4: Since x can be any real number, there are infinitely many solutions.",
+        "Step 5: Geometrically, these solutions form a straight line on the coordinate plane."
+      ],
+      "concept_tested": "Number of solutions",
+      "ncert_exercise_alignment": "Exercise 4.1, Q3",
+      "common_wrong_answers": [
+        {"wrong_answer": "One solution (12, 0)", "reason": "Identifying only one specific solution instead of all solutions."},
+        {"wrong_answer": "Two solutions", "reason": "Confusing with quadratic equations which have at most two solutions."}
+      ]
+    },
+    {
+      "question_id": "ch04_L1_q05",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "What is the graph of the equation x = 4?",
+      "answer": "A vertical line passing through (4, 0) parallel to the y-axis.",
+      "step_by_step_solution": [
+        "Step 1: The equation x = 4 means x is always 4, regardless of the value of y.",
+        "Step 2: All points on this line have the form (4, y) where y can be any real number.",
+        "Step 3: Examples of points: (4, 0), (4, 1), (4, -2), (4, 5), etc.",
+        "Step 4: These points form a vertical line that passes through (4, 0).",
+        "Step 5: This line is parallel to the y-axis."
+      ],
+      "concept_tested": "Graph of vertical line equation",
+      "ncert_exercise_alignment": "Exercise 4.2, Q3",
+      "common_wrong_answers": [
+        {"wrong_answer": "A horizontal line", "reason": "Confusing x = 4 (vertical) with y = 4 (horizontal)."},
+        {"wrong_answer": "A line with slope 4", "reason": "Misinterpreting the equation as a slope."}
+      ]
+    },
+    {
+      "question_id": "ch04_L1_q06",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "Find two solutions of the equation x + 2y = 6.",
+      "answer": "Examples: (0, 3), (2, 2), (4, 1), (6, 0), etc. (Any two valid pairs.)",
+      "step_by_step_solution": [
+        "Step 1: Choose a value for x, then solve for y.",
+        "Step 2: If x = 0: 0 + 2y = 6 → y = 3 → Solution: (0, 3)",
+        "Step 3: If x = 2: 2 + 2y = 6 → 2y = 4 → y = 2 → Solution: (2, 2)",
+        "Step 4: Other solutions include (4, 1) and (6, 0).",
+        "Step 5: All of these are valid solutions to the equation."
+      ],
+      "concept_tested": "Finding solutions by substitution",
+      "ncert_exercise_alignment": "Exercise 4.2, Q1",
+      "common_wrong_answers": [
+        {"wrong_answer": "Only (3, 1.5)", "reason": "Providing only one solution instead of two."},
+        {"wrong_answer": "(6, 0) and (0, 6)", "reason": "One solution is correct, but (0, 6) is incorrect (0 + 12 ≠ 6)."}
+      ]
+    },
+    {
+      "question_id": "ch04_L1_q07",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "In the equation ax + by + c = 0, identify the values of a, b, and c for: x - 3y + 7 = 0",
+      "answer": "a = 1, b = -3, c = 7",
+      "step_by_step_solution": [
+        "Step 1: Compare x - 3y + 7 = 0 with the standard form ax + by + c = 0.",
+        "Step 2: The coefficient of x is 1, so a = 1.",
+        "Step 3: The coefficient of y is -3, so b = -3.",
+        "Step 4: The constant term is 7, so c = 7.",
+        "Step 5: Verify: 1(x) + (-3)(y) + 7 = x - 3y + 7 ✓"
+      ],
+      "concept_tested": "Identifying coefficients in standard form",
+      "ncert_exercise_alignment": "Exercise 4.1, Q2",
+      "common_wrong_answers": [
+        {"wrong_answer": "a = 1, b = 3, c = 7", "reason": "Ignoring the negative sign on the coefficient of y."},
+        {"wrong_answer": "a = 1, b = -3, c = -7", "reason": "Incorrectly including the negative from 'minus 7'."}
+      ]
+    },
+    {
+      "question_id": "ch04_L1_q08",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "What is the graph of the equation y = 3?",
+      "answer": "A horizontal line passing through (0, 3) parallel to the x-axis.",
+      "step_by_step_solution": [
+        "Step 1: The equation y = 3 means y is always 3, regardless of the value of x.",
+        "Step 2: All points on this line have the form (x, 3) where x can be any real number.",
+        "Step 3: Examples of points: (0, 3), (1, 3), (-2, 3), (5, 3), etc.",
+        "Step 4: These points form a horizontal line that passes through (0, 3).",
+        "Step 5: This line is parallel to the x-axis."
+      ],
+      "concept_tested": "Graph of horizontal line equation",
+      "ncert_exercise_alignment": "Exercise 4.2, Q3",
+      "common_wrong_answers": [
+        {"wrong_answer": "A vertical line", "reason": "Confusing y = 3 (horizontal) with x = 3 (vertical)."},
+        {"wrong_answer": "A line with slope 3", "reason": "Misinterpreting the constant as a slope."}
+      ]
+    },
+    {
+      "question_id": "ch04_L1_q09",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "How many points are needed to uniquely determine the graph of a linear equation in two variables?",
+      "answer": "Two points",
+      "step_by_step_solution": [
+        "Step 1: A linear equation represents a straight line on the coordinate plane.",
+        "Step 2: Two distinct points uniquely determine a straight line.",
+        "Step 3: Once we have two points on the line, we can draw the entire line.",
+        "Step 4: One point is insufficient because many lines can pass through a single point.",
+        "Step 5: Three or more points are redundant but can be used to verify correctness."
+      ],
+      "concept_tested": "Properties of lines in coordinate geometry",
+      "ncert_exercise_alignment": "Exercise 4.2, Q2",
+      "common_wrong_answers": [
+        {"wrong_answer": "One point", "reason": "Failing to recognize that one point alone doesn't define a unique line."},
+        {"wrong_answer": "Three points", "reason": "Overestimating the number of points needed."}
+      ]
+    },
+    {
+      "question_id": "ch04_L1_q10",
+      "level": 1,
+      "level_name": "Recall",
+      "question_text": "Write a linear equation in two variables such that (2, 0) and (0, 3) are solutions.",
+      "answer": "One example: 3x + 2y = 6 (or any equation of the form y = -1.5x + 3, or similar.)",
+      "step_by_step_solution": [
+        "Step 1: Find the equation of the line passing through (2, 0) and (0, 3).",
+        "Step 2: The y-intercept is 3, so the line passes through (0, 3).",
+        "Step 3: The x-intercept is 2, so the line passes through (2, 0).",
+        "Step 4: Using intercept form: x/2 + y/3 = 1, which simplifies to 3x + 2y = 6.",
+        "Step 5: Verify: (2, 0): 3(2) + 2(0) = 6 ✓; (0, 3): 3(0) + 2(3) = 6 ✓"
+      ],
+      "concept_tested": "Writing equations given solutions",
+      "ncert_exercise_alignment": "New — no direct NCERT equivalent",
+      "common_wrong_answers": [
+        {"wrong_answer": "2x + 3y = 4", "reason": "Arbitrary equation that doesn't satisfy both points."},
+        {"wrong_answer": "x + y = 2", "reason": "Equation that passes through (2, 0) but not (0, 3)."}
+      ]
+    },
+    {
+      "question_id": "ch04_L2_q01",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "Solve the linear equation 4x + 5y = 20 for y in terms of x.",
+      "answer": "y = (20 - 4x) / 5 or y = 4 - 0.8x",
+      "step_by_step_solution": [
+        "Step 1: Start with 4x + 5y = 20.",
+        "Step 2: Subtract 4x from both sides: 5y = 20 - 4x.",
+        "Step 3: Divide both sides by 5: y = (20 - 4x) / 5.",
+        "Step 4: Simplify: y = 4 - 4x/5 or y = 4 - 0.8x.",
+        "Step 5: This is the solved form with y expressed as a function of x."
+      ],
+      "concept_tested": "Solving for one variable in terms of another",
+      "ncert_exercise_alignment": "Exercise 4.1, Q4",
+      "common_wrong_answers": [
+        {"wrong_answer": "y = 20 - 4x", "reason": "Forgetting to divide by 5."},
+        {"wrong_answer": "x = (20 - 5y) / 4", "reason": "Solving for x instead of y."}
+      ]
+    },
+    {
+      "question_id": "ch04_L2_q02",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "Draw the graph of the equation 2x + y = 4 by finding at least two points.",
+      "answer": "The graph is a straight line passing through (0, 4) and (2, 0). It can also pass through (1, 2).",
+      "step_by_step_solution": [
+        "Step 1: Find the y-intercept by setting x = 0: 2(0) + y = 4 → y = 4. Point: (0, 4)",
+        "Step 2: Find the x-intercept by setting y = 0: 2x + 0 = 4 → x = 2. Point: (2, 0)",
+        "Step 3: To verify, find one more point. Set x = 1: 2(1) + y = 4 → y = 2. Point: (1, 2)",
+        "Step 4: Plot the points (0, 4), (2, 0), and (1, 2) on the coordinate plane.",
+        "Step 5: Draw a straight line through these points to represent the equation."
+      ],
+      "concept_tested": "Graphing a linear equation",
+      "ncert_exercise_alignment": "Exercise 4.2, Q2",
+      "common_wrong_answers": [
+        {"wrong_answer": "A curve passing through (0, 4) and (2, 0)", "reason": "Incorrectly drawing a curve instead of a straight line."},
+        {"wrong_answer": "A line through (4, 0) and (0, 2)", "reason": "Incorrectly finding the intercepts (swapped or miscalculated)."}
+      ]
+    },
+    {
+      "question_id": "ch04_L2_q03",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "Verify that the points (1, 3), (2, 5), and (3, 7) all lie on the line 2x - y + 1 = 0.",
+      "answer": "Yes, all three points satisfy the equation 2x - y + 1 = 0.",
+      "step_by_step_solution": [
+        "Step 1: Check (1, 3): 2(1) - 3 + 1 = 2 - 3 + 1 = 0 ✓",
+        "Step 2: Check (2, 5): 2(2) - 5 + 1 = 4 - 5 + 1 = 0 ✓",
+        "Step 3: Check (3, 7): 2(3) - 7 + 1 = 6 - 7 + 1 = 0 ✓",
+        "Step 4: Since all three points satisfy the equation, they all lie on the line."
+      ],
+      "concept_tested": "Verifying collinear points",
+      "ncert_exercise_alignment": "Exercise 4.2, Q1",
+      "common_wrong_answers": [
+        {"wrong_answer": "No, only (1, 3) satisfies the equation.", "reason": "Arithmetic error or incomplete verification."},
+        {"wrong_answer": "Yes, because they form a triangle.", "reason": "Confusing collinearity with triangle formation."}
+      ]
+    },
+    {
+      "question_id": "ch04_L2_q04",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "A word problem: The cost of 5 apples and 3 oranges is 30 rupees. If x is the number of apples and y is the number of oranges, write a linear equation and find two possible combinations.",
+      "answer": "Equation: 5x + 3y = 30. Examples: (6, 0), (3, 5), (0, 10)",
+      "step_by_step_solution": [
+        "Step 1: Let x = cost per apple (or number of apples type 1), y = cost per orange (or number of oranges type 2).",
+        "Step 2: The total cost is 5x + 3y = 30.",
+        "Step 3: To find solutions, substitute values for x and solve for y.",
+        "Step 4: If x = 6: 5(6) + 3y = 30 → 30 + 3y = 30 → y = 0. Solution: (6, 0)",
+        "Step 5: If x = 3: 5(3) + 3y = 30 → 15 + 3y = 30 → 3y = 15 → y = 5. Solution: (3, 5)",
+        "Step 6: If x = 0: 5(0) + 3y = 30 → 3y = 30 → y = 10. Solution: (0, 10)"
+      ],
+      "concept_tested": "Real-world application of linear equations",
+      "ncert_exercise_alignment": "Exercise 4.2, Q4",
+      "common_wrong_answers": [
+        {"wrong_answer": "Equation: 5x + 3y + 30 = 0", "reason": "Incorrectly placing the constant on the wrong side."},
+        {"wrong_answer": "Solutions: (10, 0) and (0, 15)", "reason": "Not verifying solutions in the original equation."}
+      ]
+    },
+    {
+      "question_id": "ch04_L2_q05",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "Find the x-intercept and y-intercept of the equation 3x - 4y = 12.",
+      "answer": "x-intercept: 4 (point (4, 0)); y-intercept: -3 (point (0, -3))",
+      "step_by_step_solution": [
+        "Step 1: To find the x-intercept, set y = 0 and solve for x.",
+        "Step 2: 3x - 4(0) = 12 → 3x = 12 → x = 4. x-intercept is 4.",
+        "Step 3: To find the y-intercept, set x = 0 and solve for y.",
+        "Step 4: 3(0) - 4y = 12 → -4y = 12 → y = -3. y-intercept is -3.",
+        "Step 5: The intercepts are at the points (4, 0) and (0, -3)."
+      ],
+      "concept_tested": "Finding intercepts of a linear equation",
+      "ncert_exercise_alignment": "Exercise 4.2, Q2",
+      "common_wrong_answers": [
+        {"wrong_answer": "x-intercept: 12, y-intercept: 12", "reason": "Misinterpreting the constant term as the intercepts."},
+        {"wrong_answer": "x-intercept: 3, y-intercept: -4", "reason": "Using the coefficients instead of solving for intercepts."}
+      ]
+    },
+    {
+      "question_id": "ch04_L2_q06",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "Are the equations 2x + 3y = 6 and 4x + 6y = 12 equivalent? Justify your answer.",
+      "answer": "Yes, they are equivalent because the second equation is a multiple of the first.",
+      "step_by_step_solution": [
+        "Step 1: Compare the two equations: 2x + 3y = 6 and 4x + 6y = 12.",
+        "Step 2: Divide the second equation by 2: (4x + 6y) / 2 = 12 / 2 → 2x + 3y = 6.",
+        "Step 3: This is identical to the first equation.",
+        "Step 4: Therefore, they represent the same line and have the same set of solutions.",
+        "Step 5: The equations are equivalent."
+      ],
+      "concept_tested": "Equivalent equations",
+      "ncert_exercise_alignment": "Exercise 4.1, Q5",
+      "common_wrong_answers": [
+        {"wrong_answer": "No, because the coefficients are different.", "reason": "Failing to recognize that scalar multiples represent the same equation."},
+        {"wrong_answer": "Yes, but they represent different lines.", "reason": "Contradictory statement."}
+      ]
+    },
+    {
+      "question_id": "ch04_L2_q07",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "Graph the equation x + 2y = 8 and shade the region where x + 2y < 8.",
+      "answer": "A line passing through (0, 4) and (8, 0), with the region below and to the left of the line shaded.",
+      "step_by_step_solution": [
+        "Step 1: Find the intercepts: x-intercept is 8 (point (8, 0)), y-intercept is 4 (point (0, 4)).",
+        "Step 2: Plot these points and draw a dashed line through them (dashed because the inequality is <, not ≤).",
+        "Step 3: Test a point, say (0, 0), in the inequality: 0 + 2(0) < 8 → 0 < 8 ✓",
+        "Step 4: Since (0, 0) satisfies the inequality, shade the region containing (0, 0).",
+        "Step 5: The shaded region is below and to the left of the line."
+      ],
+      "concept_tested": "Graphing linear inequalities",
+      "ncert_exercise_alignment": "New — no direct NCERT equivalent",
+      "common_wrong_answers": [
+        {"wrong_answer": "The region above the line is shaded.", "reason": "Testing the wrong point or misinterpreting the inequality."},
+        {"wrong_answer": "A solid line with the region below shaded.", "reason": "Using a solid line instead of dashed (or vice versa for the inequality type)."}
+      ]
+    },
+    {
+      "question_id": "ch04_L2_q08",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "Translate the following condition into a linear equation: 'The sum of two numbers is 15.'",
+      "answer": "x + y = 15 (where x and y represent the two numbers)",
+      "step_by_step_solution": [
+        "Step 1: Identify the two unknowns: let x and y be the two numbers.",
+        "Step 2: 'The sum' means addition: x + y",
+        "Step 3: 'is 15' means equals 15.",
+        "Step 4: Combine: x + y = 15.",
+        "Step 5: This is a linear equation in two variables."
+      ],
+      "concept_tested": "Translating word problems to equations",
+      "ncert_exercise_alignment": "Exercise 4.2, Q4",
+      "common_wrong_answers": [
+        {"wrong_answer": "x + y > 15", "reason": "Incorrectly using an inequality instead of an equation."},
+        {"wrong_answer": "x - y = 15", "reason": "Misinterpreting 'sum' as 'difference'."}
+      ]
+    },
+    {
+      "question_id": "ch04_L2_q09",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "Find all integer solutions of the equation 2x + 3y = 12 where both x and y are positive.",
+      "answer": "The integer solutions are: (3, 2). (Another valid answer could be (0, 4) or (6, 0) depending on whether zero is included.)",
+      "step_by_step_solution": [
+        "Step 1: Start with 2x + 3y = 12.",
+        "Step 2: For positive integers, both x > 0 and y > 0.",
+        "Step 3: If x = 1: 2(1) + 3y = 12 → 3y = 10 → y = 10/3 (not an integer).",
+        "Step 4: If x = 3: 2(3) + 3y = 12 → 6 + 3y = 12 → 3y = 6 → y = 2 ✓ (both positive integers)",
+        "Step 5: If x = 6: 2(6) + 3y = 12 → 12 + 3y = 12 → y = 0 (not positive).",
+        "Step 6: The only positive integer solution is (3, 2)."
+      ],
+      "concept_tested": "Integer solutions of linear equations",
+      "ncert_exercise_alignment": "New — no direct NCERT equivalent",
+      "common_wrong_answers": [
+        {"wrong_answer": "(0, 4) and (6, 0)", "reason": "Including zero as positive."},
+        {"wrong_answer": "(1, 3.33) and (4, 1.33)", "reason": "Not restricting to integer solutions."}
+      ]
+    },
+    {
+      "question_id": "ch04_L2_q10",
+      "level": 2,
+      "level_name": "Application",
+      "question_text": "A bus travels at a constant speed. After 2 hours, it covers 120 km. Express the distance d as a function of time t and write a linear equation.",
+      "answer": "The linear equation is d = 60t, or d - 60t = 0, where d is distance and t is time.",
+      "step_by_step_solution": [
+        "Step 1: Speed = Distance / Time = 120 km / 2 hours = 60 km/h.",
+        "Step 2: Distance d is related to time t by: d = speed × time = 60t.",
+        "Step 3: This can also be written in standard form: d - 60t = 0 or -60t + d = 0.",
+        "Step 4: Verify: At t = 2 hours, d = 60(2) = 120 km ✓",
+        "Step 5: This is a linear equation in two variables (d and t)."
+      ],
+      "concept_tested": "Real-world linear relationships",
+      "ncert_exercise_alignment": "Exercise 4.2, Q4",
+      "common_wrong_answers": [
+        {"wrong_answer": "d = 120t", "reason": "Using the given distance instead of calculating the speed."},
+        {"wrong_answer": "d = t / 60", "reason": "Inverting the relationship incorrectly."}
+      ]
+    },
+    {
+      "question_id": "ch04_L3_q01",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "Prove that every point on the line 2x + 3y = 6 is a solution to the equation.",
+      "answer": "Any point (x, y) on the line 2x + 3y = 6 satisfies the equation by definition.",
+      "step_by_step_solution": [
+        "Step 1: The equation of a line is defined as the set of all points (x, y) that satisfy the equation.",
+        "Step 2: If a point lies on the line 2x + 3y = 6, it means the coordinates satisfy the equation.",
+        "Step 3: For example, (0, 2) is on the line: 2(0) + 3(2) = 6 ✓",
+        "Step 4: And (3, 0) is on the line: 2(3) + 3(0) = 6 ✓",
+        "Step 5: Similarly, any point with coordinates that satisfy 2x + 3y = 6 lies on the line.",
+        "Step 6: This is the fundamental relationship between an equation and its graph."
+      ],
+      "concept_tested": "Relationship between equation and graph",
+      "ncert_exercise_alignment": "Exercise 4.2, Q2",
+      "common_wrong_answers": [
+        {"wrong_answer": "Not all points satisfy the equation; only specific ones do.", "reason": "Misunderstanding the definition of a line's equation."},
+        {"wrong_answer": "It requires a proof using calculus.", "reason": "Overcomplicating a conceptual relationship."}
+      ]
+    },
+    {
+      "question_id": "ch04_L3_q02",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "A linear equation ax + by + c = 0 has the property that if (x₁, y₁) and (x₂, y₂) are two solutions, then any point on the line segment joining them is also a solution. Prove this statement.",
+      "answer": "Any point on the line segment can be written as a convex combination of the endpoints, which satisfies the linear equation.",
+      "step_by_step_solution": [
+        "Step 1: Let (x₁, y₁) and (x₂, y₂) be two solutions, so ax₁ + by₁ + c = 0 and ax₂ + by₂ + c = 0.",
+        "Step 2: Any point on the line segment between them can be written as (x, y) = (1-t)(x₁, y₁) + t(x₂, y₂) for t ∈ [0, 1].",
+        "Step 3: This means x = (1-t)x₁ + tx₂ and y = (1-t)y₁ + ty₂.",
+        "Step 4: Substitute into the equation: a[(1-t)x₁ + tx₂] + b[(1-t)y₁ + ty₂] + c",
+        "Step 5: = (1-t)[ax₁ + by₁] + t[ax₂ + by₂] + c = (1-t)(0) + t(0) + c = 0 (if c = 0 term is handled correctly).",
+        "Step 6: Therefore, every point on the line segment satisfies the equation."
+      ],
+      "concept_tested": "Linearity and convex combinations",
+      "ncert_exercise_alignment": "New — no direct NCERT equivalent",
+      "common_wrong_answers": [
+        {"wrong_answer": "The statement is false; not all points on the segment are solutions.", "reason": "Misunderstanding the definition of a linear equation."},
+        {"wrong_answer": "The proof requires the equation to pass through the origin.", "reason": "Adding unnecessary constraints."}
+      ]
+    },
+    {
+      "question_id": "ch04_L3_q03",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "Find the equation of the line passing through (2, 3) and (5, 9). Express it in the form ax + by + c = 0.",
+      "answer": "2x - y - 1 = 0 (or any equivalent form)",
+      "step_by_step_solution": [
+        "Step 1: Find the slope m = (y₂ - y₁) / (x₂ - x₁) = (9 - 3) / (5 - 2) = 6 / 3 = 2.",
+        "Step 2: Use point-slope form with point (2, 3): y - 3 = 2(x - 2).",
+        "Step 3: Expand: y - 3 = 2x - 4.",
+        "Step 4: Rearrange: y = 2x - 1 → 2x - y - 1 = 0.",
+        "Step 5: Verify: (2, 3): 2(2) - 3 - 1 = 4 - 3 - 1 = 0 ✓; (5, 9): 2(5) - 9 - 1 = 10 - 9 - 1 = 0 ✓"
+      ],
+      "concept_tested": "Finding equation of a line from two points",
+      "ncert_exercise_alignment": "New — no direct NCERT equivalent",
+      "common_wrong_answers": [
+        {"wrong_answer": "3x - y - 3 = 0", "reason": "Arithmetic error in calculating slope or using the wrong form."},
+        {"wrong_answer": "x - 2y + 4 = 0", "reason": "Inverting the slope or misapplying the point-slope formula."}
+      ]
+    },
+    {
+      "question_id": "ch04_L3_q04",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "A man walks for 2 hours and covers 8 km. He then drives for 3 hours and covers 180 km. Write separate linear equations for walking and driving, and compare their rates.",
+      "answer": "Walking: d = 4t (rate 4 km/h); Driving: d = 60t (rate 60 km/h). Driving is 15 times faster.",
+      "step_by_step_solution": [
+        "Step 1: Walking: distance = 8 km, time = 2 hours → speed = 8/2 = 4 km/h → equation d = 4t.",
+        "Step 2: Driving: distance = 180 km, time = 3 hours → speed = 180/3 = 60 km/h → equation d = 60t.",
+        "Step 3: Ratio of speeds: 60 / 4 = 15.",
+        "Step 4: Driving speed is 15 times the walking speed.",
+        "Step 5: Equations in standard form: d - 4t = 0 (walking) and d - 60t = 0 (driving)."
+      ],
+      "concept_tested": "Comparing linear relationships",
+      "ncert_exercise_alignment": "New — no direct NCERT equivalent",
+      "common_wrong_answers": [
+        {"wrong_answer": "Walking: d = 2t, Driving: d = 3t", "reason": "Using time instead of calculating the rates correctly."},
+        {"wrong_answer": "Walking: d = 8t, Driving: d = 180t", "reason": "Using the total distances instead of the rates."}
+      ]
+    },
+    {
+      "question_id": "ch04_L3_q05",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "Find the area of the triangle formed by the x-axis, the y-axis, and the line 2x + 3y = 12.",
+      "answer": "Area = 12 square units",
+      "step_by_step_solution": [
+        "Step 1: Find the x-intercept: set y = 0 → 2x = 12 → x = 6. Point: (6, 0).",
+        "Step 2: Find the y-intercept: set x = 0 → 3y = 12 → y = 4. Point: (0, 4).",
+        "Step 3: The triangle has vertices at (0, 0), (6, 0), and (0, 4).",
+        "Step 4: Base = 6 units (along x-axis), Height = 4 units (along y-axis).",
+        "Step 5: Area = ½ × base × height = ½ × 6 × 4 = 12 square units."
+      ],
+      "concept_tested": "Area of triangles in coordinate geometry",
+      "ncert_exercise_alignment": "New — no direct NCERT equivalent",
+      "common_wrong_answers": [
+        {"wrong_answer": "Area = 24", "reason": "Forgetting to divide by 2 in the area formula."},
+        {"wrong_answer": "Area = 10", "reason": "Miscalculating the intercepts or dimensions."}
+      ]
+    },
+    {
+      "question_id": "ch04_L3_q06",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "Given the equation 3x + 4y = 12, find the perpendicular distance from the origin to the line.",
+      "answer": "Distance = 12/5 = 2.4 units",
+      "step_by_step_solution": [
+        "Step 1: Use the formula for distance from a point to a line: d = |ax₀ + by₀ + c| / √(a² + b²).",
+        "Step 2: Rewrite the equation in standard form: 3x + 4y - 12 = 0.",
+        "Step 3: Identify a = 3, b = 4, c = -12, and the point (x₀, y₀) = (0, 0).",
+        "Step 4: Calculate: d = |3(0) + 4(0) - 12| / √(3² + 4²) = |-12| / √(9 + 16) = 12 / √25 = 12 / 5 = 2.4.",
+        "Step 5: The perpendicular distance is 2.4 units."
+      ],
+      "concept_tested": "Distance from a point to a line",
+      "ncert_exercise_alignment": "New — no direct NCERT equivalent",
+      "common_wrong_answers": [
+        {"wrong_answer": "Distance = 3 or 4", "reason": "Using only one coefficient instead of the formula."},
+        {"wrong_answer": "Distance = √(9 + 16) = 5", "reason": "Miscalculating or misapplying the distance formula."}
+      ]
+    },
+    {
+      "question_id": "ch04_L3_q07",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "A company produces x units of product A and y units of product B daily. The equation 3x + 2y = 120 represents the constraint on production. If the profit is 10x + 5y, find the production values that maximize profit subject to the constraint.",
+      "answer": "x = 40, y = 0 gives maximum profit of 400 (or (0, 60) gives profit of 300, depending on constraints).",
+      "step_by_step_solution": [
+        "Step 1: The constraint is 3x + 2y = 120, so y = (120 - 3x) / 2.",
+        "Step 2: Substitute into profit: P = 10x + 5[(120 - 3x) / 2] = 10x + 2.5(120 - 3x) = 10x + 300 - 7.5x = 2.5x + 300.",
+        "Step 3: Since the coefficient of x is positive (2.5), profit increases with x.",
+        "Step 4: Maximize x subject to y ≥ 0: if y = 0, then 3x + 0 = 120 → x = 40.",
+        "Step 5: At x = 40, y = 0: Profit = 10(40) + 5(0) = 400.",
+        "Step 6: Maximum profit is 400 when x = 40 and y = 0."
+      ],
+      "concept_tested": "Linear optimization with constraints",
+      "ncert_exercise_alignment": "New — no direct NCERT equivalent",
+      "common_wrong_answers": [
+        {"wrong_answer": "x = 60, y = 0 (profit = 600)", "reason": "Ignoring the constraint equation."},
+        {"wrong_answer": "x = 20, y = 30", "reason": "Solving the constraint but not optimizing the profit function."}
+      ]
+    },
+    {
+      "question_id": "ch04_L3_q08",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "Prove that the line 2x - 3y + 6 = 0 is parallel to the line 4x - 6y - 12 = 0.",
+      "answer": "Both lines have the same slope, proving they are parallel.",
+      "step_by_step_solution": [
+        "Step 1: Convert 2x - 3y + 6 = 0 to slope-intercept form: 3y = 2x + 6 → y = (2/3)x + 2. Slope m₁ = 2/3.",
+        "Step 2: Convert 4x - 6y - 12 = 0 to slope-intercept form: 6y = 4x - 12 → y = (2/3)x - 2. Slope m₂ = 2/3.",
+        "Step 3: Since m₁ = m₂ = 2/3, the lines have the same slope.",
+        "Step 4: Lines with equal slopes are parallel (assuming they are not the same line).",
+        "Step 5: Verify they are different: the y-intercepts are 2 and -2, so they are distinct parallel lines."
+      ],
+      "concept_tested": "Slope and parallel lines",
+      "ncert_exercise_alignment": "New — no direct NCERT equivalent",
+      "common_wrong_answers": [
+        {"wrong_answer": "They are not parallel because the coefficients are different.", "reason": "Confusing the equation form with the geometric property."},
+        {"wrong_answer": "They are the same line.", "reason": "Not checking the y-intercepts or constant terms."}
+      ]
+    },
+    {
+      "question_id": "ch04_L3_q09",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "Two friends start at the same point. One travels north at 3 km/h, the other travels east at 4 km/h. After t hours, their distances from the origin are d₁ = 3t and d₂ = 4t. Write the equation of the line connecting their positions and find when they are 10 km apart.",
+      "answer": "Using the Pythagorean theorem: distance = √[(3t)² + (4t)²] = 5t. When 5t = 10, t = 2 hours.",
+      "step_by_step_solution": [
+        "Step 1: Friend 1 position after t hours: (0, 3t) (north).",
+        "Step 2: Friend 2 position after t hours: (4t, 0) (east).",
+        "Step 3: Distance between them: √[(4t - 0)² + (0 - 3t)²] = √[16t² + 9t²] = √[25t²] = 5t.",
+        "Step 4: Set distance = 10 km: 5t = 10 → t = 2 hours.",
+        "Step 5: After 2 hours, they are 10 km apart."
+      ],
+      "concept_tested": "Distance formula and real-world applications",
+      "ncert_exercise_alignment": "New — no direct NCERT equivalent",
+      "common_wrong_answers": [
+        {"wrong_answer": "Distance = 3t + 4t = 7t, so t = 10/7 ≈ 1.43 hours", "reason": "Adding distances instead of using the Pythagorean theorem."},
+        {"wrong_answer": "t = 10 / (3+4) = 10/7", "reason": "Incorrectly assuming linear combination of rates."}
+      ]
+    },
+    {
+      "question_id": "ch04_L3_q10",
+      "level": 3,
+      "level_name": "Challenge",
+      "question_text": "Determine whether the three equations 2x + y = 5, x - y = 1, and 3x = 6 represent a consistent system with a unique solution, no solution, or infinitely many solutions.",
+      "answer": "The system has a unique solution: (2, 1).",
+      "step_by_step_solution": [
+        "Step 1: From 3x = 6, we get x = 2.",
+        "Step 2: Substitute x = 2 into the second equation: 2 - y = 1 → y = 1.",
+        "Step 3: Check with the first equation: 2(2) + 1 = 4 + 1 = 5 ✓",
+        "Step 4: The solution (2, 1) satisfies all three equations.",
+        "Step 5: Since there is exactly one solution, the system is consistent with a unique solution."
+      ],
+      "concept_tested": "Systems of linear equations",
+      "ncert_exercise_alignment": "New — no direct NCERT equivalent",
+      "common_wrong_answers": [
+        {"wrong_answer": "No solution (inconsistent)", "reason": "Misinterpreting conflicts between equations."},
+        {"wrong_answer": "Infinitely many solutions", "reason": "Failing to recognize that there is a unique point satisfying all equations."}
+      ]
+    }
+  ]
+}

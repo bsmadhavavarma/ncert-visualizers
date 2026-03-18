@@ -1,0 +1,43 @@
+{
+  "chapter_number": 4,
+  "chapter_name": "Linear Equations in Two Variables",
+  "topic_section": "4.3",
+  "topic_name": "Solution of a Linear Equation",
+  "hook": {
+    "type": "puzzle",
+    "content": "You want to serve exactly 6 apples to friends, split between two bowls. How many ways can you divide them? Mathematically, you're solving x + y = 6: you could serve (1, 5), (2, 4), (3, 3), (4, 2), (5, 1), or even (0, 6). Each pair is a valid solution. This section teaches you to find and visualize all such solutions geometrically by graphing the equation—a line that contains every solution."
+  },
+  "concept_explanation": {
+    "plain_english": "A solution to a linear equation in two variables ax + by + c = 0 is an ordered pair (x₀, y₀) that satisfies the equation when substituted. For example, (1, 4) is a solution to x + y = 5 because 1 + 4 = 5. To find solutions, we can assign a value to one variable and solve for the other. If x = 2 in x + y = 5, then y = 3, giving the solution (2, 3). By choosing different x-values, we generate different solutions. Geometrically, when we plot all solutions of a linear equation in two variables, they form a straight line on the coordinate plane. This is fundamental: every point on the line is a solution, and every solution is a point on the line. For instance, x + 2y = 6 gives points (0, 3), (2, 2), (4, 1), (6, 0), etc.—all lying on the same straight line. The line extends infinitely in both directions, representing infinitely many solutions. To sketch the graph, we often find the x-intercept (set y = 0) and y-intercept (set x = 0), which gives us two key points to determine the line. This geometric perspective is powerful: it transforms an algebraic question ('find all (x, y) pairs') into a visual one ('trace the line').",
+    "key_points": [
+      "A solution to ax + by + c = 0 is an ordered pair (x₀, y₀) such that ax₀ + by₀ + c = 0",
+      "To find solutions: assign a value to one variable, then solve for the other",
+      "Graphically, the set of all solutions forms a straight line on the coordinate plane",
+      "Every point on the line satisfies the equation; every solution is a point on the line",
+      "x-intercept: set y = 0 and solve for x (where the line crosses the x-axis)",
+      "y-intercept: set x = 0 and solve for y (where the line crosses the y-axis)",
+      "These two intercepts are often sufficient to sketch the entire line"
+    ]
+  },
+  "ncert_example_walkthrough": {
+    "example_reference": "NCERT Example 3 & 4: Find solutions of linear equations",
+    "problem_statement": "(i) Find four solutions of x + 2y = 6. (ii) Find and list solutions for 4x + 3y = 12 by choosing x-values 0, 1, 2, 3.",
+    "solution_steps": [
+      "For (i), find four solutions of x + 2y = 6 by choosing x-values and solving for y.\n- Choose x = 0: 0 + 2y = 6 ⇒ y = 3. Solution: (0, 3).\n- Choose x = 2: 2 + 2y = 6 ⇒ 2y = 4 ⇒ y = 2. Solution: (2, 2).\n- Choose x = 4: 4 + 2y = 6 ⇒ 2y = 2 ⇒ y = 1. Solution: (4, 1).\n- Choose x = 6: 6 + 2y = 6 ⇒ 2y = 0 ⇒ y = 0. Solution: (6, 0).",
+      "For (ii), find solutions of 4x + 3y = 12 for x = 0, 1, 2, 3.\n- x = 0: 4(0) + 3y = 12 ⇒ 3y = 12 ⇒ y = 4. Solution: (0, 4).\n- x = 1: 4(1) + 3y = 12 ⇒ 4 + 3y = 12 ⇒ 3y = 8 ⇒ y = 8/3 ≈ 2.67. Solution: (1, 8/3).\n- x = 2: 4(2) + 3y = 12 ⇒ 8 + 3y = 12 ⇒ 3y = 4 ⇒ y = 4/3 ≈ 1.33. Solution: (2, 4/3).\n- x = 3: 4(3) + 3y = 12 ⇒ 12 + 3y = 12 ⇒ 3y = 0 ⇒ y = 0. Solution: (3, 0).",
+      "Note: All these solutions are valid. If we plot them on a coordinate plane, they align on a single straight line, confirming that the graph of 4x + 3y = 12 is a straight line."
+    ],
+    "final_answer": "(i) Four solutions of x + 2y = 6: (0, 3), (2, 2), (4, 1), (6, 0). (ii) Solutions of 4x + 3y = 12: (0, 4), (1, 8/3), (2, 4/3), (3, 0)."
+  },
+  "common_mistakes": [
+    "Assuming a solution must have integer coordinates. Mistake: for 4x + 3y = 12, when x = 1, thinking there's no solution because y = 8/3 is not an integer. Correction: solutions can have fractional or decimal coordinates. (1, 8/3) is a valid solution even though 8/3 is not a whole number.",
+    "Not verifying the solution by substituting back. Mistake: finding y = 2 for x + 2y = 6 with x = 3 without checking: 3 + 2(2) = 3 + 4 = 7 ≠ 6 (arithmetic error). Correction: always verify: substitute the values back into the original equation to confirm.",
+    "Confusing linear equations with systems of equations. Mistake: thinking a single linear equation in two variables has a unique solution. Correction: a single linear equation in two variables always has infinitely many solutions (the entire line). A unique solution exists only when you have two independent linear equations (a system)."
+  ],
+  "summary": [
+    "A solution to a linear equation ax + by + c = 0 is an ordered pair (x₀, y₀) satisfying the equation.",
+    "Find solutions by assigning values to one variable and solving for the other.",
+    "The graph of a linear equation in two variables is a straight line; every point on the line is a solution.",
+    "Use intercepts (x-intercept and y-intercept) to quickly sketch the line and understand its behavior."
+  ]
+}

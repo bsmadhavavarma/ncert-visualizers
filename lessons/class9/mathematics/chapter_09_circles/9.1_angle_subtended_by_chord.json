@@ -1,0 +1,39 @@
+{
+  "chapter_number": 9,
+  "chapter_name": "Circles",
+  "topic_section": "9.1",
+  "topic_name": "Angle Subtended by a Chord at a Point",
+  "hook": {
+    "type": "real_world_example",
+    "content": "Imagine you're standing at different points around a circular amphitheater, all watching the same performance on a stage (the chord). Does the angle at which you see the stage change depending on where you stand? This lesson explores how chords and angles are mysteriously connected in circles."
+  },
+  "concept_explanation": {
+    "plain_english": "A chord is a straight line segment connecting any two points on a circle. Now imagine standing at another point on the circle and looking at that chord—the angle you see depends on where you stand. This angle is called the angle subtended by the chord at that point.\n\nThe key insight is about chords and the centre of the circle. If two chords subtend equal angles at the centre of the circle, then those chords must be equal in length. Think of it this way: if two chords 'open up' the same angle when viewed from the centre, they span the same arc and must therefore have the same length.\n\nThe converse is also true—if two chords are equal in length, they will subtend equal angles at the centre. This creates a beautiful symmetry: angle at centre ↔ chord length. Knowing one tells you about the other.",
+    "key_points": [
+      "A chord subtends an angle at a point on the circle—this is the angle formed by joining that point to both endpoints of the chord",
+      "Equal chords subtend equal angles at the centre (Theorem 9.1)",
+      "If two chords subtend equal angles at the centre, they are equal in length (Theorem 9.2—the converse)"
+    ]
+  },
+  "ncert_example_walkthrough": {
+    "example_reference": "Exercise 9.1 — Angle Subtended by Chords",
+    "problem_statement": "Two intersecting chords AB and CD make equal angles with a diameter of a circle. Prove that the two chords are equal.",
+    "solution_steps": [
+      "Let the circle have centre O and diameter PQ. Chords AB and CD intersect at point E inside the circle, and both chords make equal angles with the diameter PQ.",
+      "Since AB and CD make equal angles with PQ, and PQ passes through the centre O, we can deduce that both chords subtend equal angles with respect to a diameter.",
+      "Draw radii OA, OB, OC, OD to the endpoints of both chords. The angles ∠AOB and ∠COD are equal because both chords make equal angles with the diameter passing through the centre.",
+      "By Theorem 9.1 (Equal chords subtend equal angles at centre), since ∠AOB = ∠COD, the chords must be equal: AB = CD."
+    ],
+    "final_answer": "The two chords AB and CD are equal in length (AB = CD)."
+  },
+  "common_mistakes": [
+    "Confusing the angle at the centre with the angle at a point on the circle—these are different! The angle subtended at the centre is what matters for comparing chord lengths, not angles at other points.",
+    "Assuming that equal angles at any two points on the circle means equal chords—only angles at the CENTRE determine chord length. Angles at other points on the circle are related but follow different rules.",
+    "Forgetting to use the full Theorem 9.1 statement: it's not enough to say 'the angles are equal'; you must explicitly use that equal central angles → equal chords."
+  ],
+  "summary": [
+    "The angle a chord subtends at the centre is a key measure of the chord's length—larger central angles correspond to longer chords",
+    "Equal chords always subtend equal angles at the centre, and vice versa (biconditional relationship)",
+    "To compare or prove chord equality, focus on the angles at the centre, not angles at arbitrary points on the circle"
+  ]
+}

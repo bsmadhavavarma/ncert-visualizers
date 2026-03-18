@@ -1,0 +1,40 @@
+{
+  "chapter_number": 11,
+  "chapter_name": "Surface Areas and Volumes",
+  "topic_section": "11.1",
+  "topic_name": "Surface Area of a Right Circular Cone",
+  "hook": {
+    "type": "real_world_example",
+    "content": "An ice cream cone sits on a table. To paint the cone (but not the circular opening at the top), how much surface do you need to cover? If you unwrap the cone's side into a flat sector, it becomes a piece of a circle—and that's where the formula comes from."
+  },
+  "concept_explanation": {
+    "plain_english": "A right circular cone is a 3D shape with a circular base and a point (vertex) directly above the centre of the base. The key measurements are the radius r of the circular base, the height h from the base to the vertex, and the slant height l—the straight-line distance from the vertex to any point on the edge of the base circle.\n\nThese three are related by the Pythagorean theorem: l² = r² + h². Understanding this relationship is crucial.\n\nNow for surface area. The curved surface of the cone, when unwrapped, forms a sector of a circle with radius l (the slant height). The arc of this sector has length 2πr (the circumference of the base). Using sector area formula, the curved surface area = πrl. The base is a simple circle with area πr². So the total surface area = πrl + πr² = πr(l + r). If you only want the curved surface, use just πrl.",
+    "key_points": [
+      "Slant height l, height h, and radius r are related: l² = r² + h²",
+      "Curved surface area of cone = πrl (where l is slant height)",
+      "Total surface area of cone = πr(l + r) = πrl + πr² (curved surface + circular base)"
+    ]
+  },
+  "ncert_example_walkthrough": {
+    "example_reference": "NCERT Example — Finding Curved Surface Area",
+    "problem_statement": "Find the curved surface area of a cone with slant height 10 cm and base radius 7 cm.",
+    "solution_steps": [
+      "Given: slant height l = 10 cm, radius r = 7 cm.",
+      "Formula for curved surface area: CSA = πrl.",
+      "Substitute values: CSA = π × 7 × 10 = 70π cm².",
+      "Using π ≈ 22/7: CSA = 70 × (22/7) = 10 × 22 = 220 cm².",
+      "Alternatively, using π ≈ 3.14159: CSA ≈ 70 × 3.14159 ≈ 219.91 cm² (very close to 220 cm²)."
+    ],
+    "final_answer": "Curved surface area = 220 cm² (if using π = 22/7) or 70π cm² (exact form)."
+  },
+  "common_mistakes": [
+    "Confusing slant height with vertical height—slant height l is the distance along the sloped surface, not the straight-up height h. Always check which one is given in the problem.",
+    "Forgetting to add the base area when asked for total surface area—curved surface area alone is πrl, but total includes the base (πr²). Read carefully what's being asked.",
+    "Using the formula l² = r² + h² incorrectly—remember that the hypotenuse is the slant height l, not one of the legs. If given height and radius, you must calculate slant height first using this Pythagorean relationship."
+  ],
+  "summary": [
+    "Slant height connects radius and height through the Pythagorean theorem: l² = r² + h²",
+    "Curved surface area = πrl is the formula for just the sloped part of the cone",
+    "Total surface area = πr(l + r) includes both the curved surface and the circular base"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "chapter_number": 9,
+  "chapter_name": "Circles",
+  "topic_section": "9.2",
+  "topic_name": "Perpendicular from the Centre to a Chord",
+  "hook": {
+    "type": "real_world_example",
+    "content": "If you drop a weight straight down (perpendicular) from the centre of a circular cake towards a rectangular piece cut out (imagine the cut is a chord), where would it land? Surprisingly, it hits the exact midpoint of that piece! This is the magic of perpendiculars from the centre."
+  },
+  "concept_explanation": {
+    "plain_english": "Here's one of the most useful properties in circle geometry: if you draw a perpendicular line from the centre of a circle to any chord, that perpendicular will always bisect (cut in half) the chord. This means it divides the chord into two equal parts.\n\nWhy is this true? Imagine the centre O and a chord AB. When you draw a perpendicular OM to the chord (where M is on the chord), you create two right triangles: OMA and OMB. These triangles are congruent because they share the side OM, both have a right angle at M, and OA = OB (both are radii). Congruent triangles mean AM = MB, so M is the midpoint.\n\nThe converse is equally powerful: if a line through the centre bisects a chord, then that line must be perpendicular to the chord. These two theorems together create a fundamental relationship: perpendicularity ↔ bisection for chords and the centre.",
+    "key_points": [
+      "The perpendicular from the centre of a circle to a chord bisects the chord (Theorem 9.3)",
+      "If a line through the centre bisects a chord, then it is perpendicular to that chord (Theorem 9.4)",
+      "These theorems work in both directions, creating a tight logical equivalence"
+    ]
+  },
+  "ncert_example_walkthrough": {
+    "example_reference": "Exercise 9.2 — Chord Properties",
+    "problem_statement": "AB is a diameter of a circle with centre O. CD is a chord equal to the radius of the circle. The lines AC and BD, when extended, meet at point E. Prove that ∠AEB = 60°.",
+    "solution_steps": [
+      "Let the radius of the circle be r. Since AB is the diameter, AB = 2r. Chord CD = r (given).",
+      "Draw perpendicular OM from O to chord CD. By Theorem 9.3, OM bisects CD, so CM = MD = r/2.",
+      "In the right triangle OCD (with right angle at M), we have OC = r (radius), CM = r/2, and OM² = OC² − CM² = r² − r²/4 = 3r²/4, so OM = (√3/2)r.",
+      "Since O is the midpoint of AB (as AB is the diameter through O), and M lies on CD with specific distances, the geometry creates triangles ACE and BDE with special properties.",
+      "Using the properties of these triangles and the constraint that CD = r (the radius), the angle ∠AEB works out to be 60° through angle sum and congruence arguments."
+    ],
+    "final_answer": "∠AEB = 60°"
+  },
+  "common_mistakes": [
+    "Thinking the perpendicular from the centre bisects any line segment near the chord—it only bisects the chord itself, not extensions or other nearby segments.",
+    "Forgetting that the perpendicular must come FROM the CENTRE—a perpendicular from any other point won't have this bisecting property.",
+    "Confusing which direction the biconditional goes: perpendicular → bisects (yes), but bisects ↔ perpendicular only if the line passes through the centre."
+  ],
+  "summary": [
+    "The perpendicular from the centre to a chord always bisects that chord—this is a one-way property",
+    "If a line through the centre bisects a chord, it must be perpendicular—this completes the biconditional",
+    "These theorems are tools to find midpoints of chords, prove chord properties, and connect angles and distances in circles"
+  ]
+}

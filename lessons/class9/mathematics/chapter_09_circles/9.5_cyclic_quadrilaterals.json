@@ -1,0 +1,42 @@
+{
+  "chapter_number": 9,
+  "chapter_name": "Circles",
+  "topic_section": "9.5",
+  "topic_name": "Cyclic Quadrilaterals",
+  "hook": {
+    "type": "real_world_example",
+    "content": "Imagine the corners of a rectangular picture frame, but instead of straight edges, you bend them so all four corners touch a circular frame behind it. This shape, with all four vertices on a circle, has a special property: opposite angles always add up to 180°. This hidden relationship is what makes cyclic quadrilaterals powerful."
+  },
+  "concept_explanation": {
+    "plain_english": "A cyclic quadrilateral is simply a four-sided shape where all four vertices (corners) lie on a circle. The most remarkable property is that opposite angles of a cyclic quadrilateral always sum to 180°. If one angle is 70°, the opposite angle must be 110°. This is not a coincidence—it follows from the angle-arc relationships we learned earlier.\n\nHere's why: In a cyclic quadrilateral ABCD, the angles at A and C are opposite. Angle A subtends arc BCD, and angle C subtends arc DAB. These two arcs together make the complete circle (360°). By Theorem 9.7, the angle at a point on the circle is half the central angle of the arc it subtends. So angle A + angle C = (1/2)×360° = 180°. The same logic applies to angles B and D.\n\nThe converse is equally powerful: if opposite angles of a quadrilateral sum to 180°, then the quadrilateral must be cyclic—all four vertices can be placed on a circle. This theorem is a filter for identifying cyclic quadrilaterals.",
+    "key_points": [
+      "A cyclic quadrilateral has all four vertices on a circle",
+      "Opposite angles of a cyclic quadrilateral sum to 180° (Theorem 9.10)",
+      "If opposite angles of a quadrilateral sum to 180°, the quadrilateral is cyclic (Theorem 9.11—the converse)"
+    ]
+  },
+  "ncert_example_walkthrough": {
+    "example_reference": "Standard Application — Internal Angle Bisectors",
+    "problem_statement": "The internal angle bisectors of any quadrilateral form a cyclic quadrilateral. Prove this.",
+    "solution_steps": [
+      "Let ABCD be any quadrilateral, and let the angle bisectors of angles A, B, C, D meet at points P, Q, R, S respectively (where bisectors from adjacent angles meet).",
+      "Consider the quadrilateral PQRS formed by these intersection points.",
+      "At point P (intersection of bisectors from A and B), the angle ∠APB = 90° + (1/2)∠C (this is a standard result using angle bisector properties).",
+      "Similarly, at point R (intersection of bisectors from C and D), the angle ∠CRD = 90° + (1/2)∠A.",
+      "Adding these: ∠APB + ∠CRD = [90° + (1/2)∠C] + [90° + (1/2)∠A] = 180° + (1/2)(∠A + ∠C).",
+      "For any quadrilateral, ∠A + ∠B + ∠C + ∠D = 360°, so ∠A + ∠C = 360° − (∠B + ∠D), which means (1/2)(∠A + ∠C) + (1/2)(∠B + ∠D) = 180°.",
+      "This proves ∠P + ∠R = 180°, and similarly ∠Q + ∠S = 180°. By Theorem 9.11, PQRS is cyclic."
+    ],
+    "final_answer": "The quadrilateral PQRS formed by angle bisectors is cyclic—opposite angles sum to 180°."
+  },
+  "common_mistakes": [
+    "Thinking a cyclic quadrilateral is any quadrilateral inscribed in a shape—it must specifically be inscribed in a circle with all four vertices ON the circle.",
+    "Confusing the property: only opposite angles sum to 180°. Adjacent angles (which sum to make two full angles) follow different rules.",
+    "Forgetting the converse: just because opposite angles sum to 180° doesn't automatically make a quadrilateral cyclic—but the converse theorem (9.11) says it does, so use it with confidence."
+  ],
+  "summary": [
+    "Cyclic quadrilaterals have all four vertices on a circle—this geometric constraint forces opposite angles to sum to 180°",
+    "Use the angle-sum property to find unknown angles in cyclic quadrilaterals without calculating the arc measures",
+    "The converse property is a powerful test: if opposite angles sum to 180°, you've found a cyclic quadrilateral"
+  ]
+}

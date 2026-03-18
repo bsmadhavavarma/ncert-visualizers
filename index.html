@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NCERT Learning Hub</title>
+<style>
+  :root {
+    --bg: #0f1117; --surface: #1a1d2e; --surface2: #252840;
+    --accent: #6c63ff; --accent2: #48bb78; --warn: #ed8936;
+    --text: #e2e8f0; --muted: #718096; --border: #2d3748;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Segoe UI', system-ui, sans-serif; background: var(--bg); color: var(--text); min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 40px 20px; }
+  .hero { text-align: center; margin-bottom: 56px; }
+  .hero h1 { font-size: 36px; font-weight: 800; background: linear-gradient(135deg, var(--accent), var(--accent2)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 12px; }
+  .hero p { color: var(--muted); font-size: 16px; max-width: 500px; line-height: 1.6; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; max-width: 900px; width: 100%; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 28px; text-decoration: none; color: var(--text); transition: all 0.2s; display: flex; flex-direction: column; gap: 12px; }
+  .card:hover { background: var(--surface2); border-color: var(--accent); transform: translateY(-3px); box-shadow: 0 8px 32px rgba(108,99,255,0.15); }
+  .card-emoji { font-size: 36px; }
+  .card-class { font-size: 11px; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: 1px; }
+  .card-title { font-size: 20px; font-weight: 700; }
+  .card-desc { font-size: 13px; color: var(--muted); line-height: 1.5; flex: 1; }
+  .card-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+  .tag { font-size: 11px; padding: 3px 8px; border-radius: 20px; background: var(--surface2); color: var(--muted); }
+  .card.math { border-top: 3px solid var(--accent); }
+  .card.sanskrit { border-top: 3px solid var(--warn); }
+  .footer { margin-top: 56px; color: var(--muted); font-size: 13px; text-align: center; }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <h1>📚 NCERT Learning Hub</h1>
+  <p>Interactive visualizers for NCERT curriculum — learn concepts, explore topics, and test yourself with quizzes.</p>
+</div>
+
+<div class="grid">
+
+  <a href="class9_math_visualizer.html" class="card math">
+    <div class="card-emoji">📐</div>
+    <div class="card-class">Class 9</div>
+    <div class="card-title">Mathematics</div>
+    <div class="card-desc">All 12 chapters — Number Systems, Polynomials, Geometry, Mensuration, Statistics, and more. Includes structured lessons, NCERT walkthroughs, and a 3-level quiz.</div>
+    <div class="card-tags">
+      <span class="tag">12 chapters</span>
+      <span class="tag">360 questions</span>
+      <span class="tag">L1 / L2 / L3</span>
+    </div>
+  </a>
+
+  <a href="sanskrit_visualizer.html" class="card sanskrit">
+    <div class="card-emoji">🕉️</div>
+    <div class="card-class">Class 6 → 9</div>
+    <div class="card-title">Sanskrit</div>
+    <div class="card-desc">Zero-to-hero Sanskrit for complete beginners. Covers Class 6–8 foundations first, then all 10 chapters of Class 9 Shemushi. Dyslexia-friendly with Devanagari + Romanization + English.</div>
+    <div class="card-tags">
+      <span class="tag">26 modules</span>
+      <span class="tag">348 vocab items</span>
+      <span class="tag">Triple display</span>
+    </div>
+  </a>
+
+</div>
+
+<div class="footer">
+  Built for Ashvik &amp; Bhavesh · NCERT Class 9 · Powered by Claude
+</div>
+
+</body>
+</html>

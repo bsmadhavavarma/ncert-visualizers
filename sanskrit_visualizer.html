@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sanskrit for Bhavesh — Zero to Class 9</title>
+<style>
+  :root {
+    --bg: #0f1117; --surface: #1a1d2e; --surface2: #252840;
+    --accent: #7c6fff; --green: #48bb78; --orange: #f6ad55;
+    --red: #fc8181; --teal: #4fd1c5; --gold: #f6e05e;
+    --text: #e2e8f0; --muted: #718096; --border: #2d3748;
+    --deva-size: 28px; --roman-size: 16px; --eng-size: 14px;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family: 'Segoe UI', system-ui, sans-serif; background:var(--bg); color:var(--text); height:100vh; display:flex; overflow:hidden; font-size:16px; line-height:1.6; }
+
+  /* SIDEBAR */
+  #sidebar { width:270px; min-width:270px; background:var(--surface); border-right:1px solid var(--border); display:flex; flex-direction:column; overflow:hidden; }
+  #sidebar-top { padding:16px; border-bottom:1px solid var(--border); }
+  #sidebar-top h1 { font-size:15px; font-weight:800; color:var(--accent); }
+  #sidebar-top .subtitle { font-size:12px; color:var(--muted); margin-top:2px; }
+  .progress-wrap { margin-top:10px; }
+  .progress-bar { background:var(--border); border-radius:4px; height:6px; margin-top:4px; }
+  .progress-fill { height:6px; border-radius:4px; background:linear-gradient(90deg,var(--accent),var(--green)); transition:width 0.4s; }
+  .progress-label { font-size:11px; color:var(--muted); margin-top:3px; }
+
+  #stage-list { overflow-y:auto; flex:1; }
+  .stage-group { border-bottom:1px solid var(--border); }
+  .stage-header { padding:10px 14px 8px; font-size:11px; font-weight:800; text-transform:uppercase; letter-spacing:0.07em; color:var(--muted); background:var(--bg); cursor:pointer; display:flex; align-items:center; justify-content:space-between; }
+  .stage-header:hover { color:var(--text); }
+  .stage-badge { font-size:10px; padding:2px 7px; border-radius:10px; }
+  .s1-color { color:#7c6fff; } .s1-bg { background:#1e1a40; color:#7c6fff; }
+  .s2-color { color:#4fd1c5; } .s2-bg { background:#0d2a27; color:#4fd1c5; }
+  .s3-color { color:#f6ad55; } .s3-bg { background:#2a1f0a; color:#f6ad55; }
+  .s4-color { color:#fc8181; } .s4-bg { background:#2a1010; color:#fc8181; }
+
+  .module-item { padding:9px 14px 9px 22px; cursor:pointer; font-size:13px; border-left:3px solid transparent; transition:all 0.15s; display:flex; align-items:center; gap:8px; }
+  .module-item:hover { background:var(--surface2); }
+  .module-item.active { background:var(--surface2); border-left-color:var(--accent); }
+  .module-item.done { border-left-color:var(--green); }
+  .module-item .m-icon { font-size:14px; min-width:18px; }
+  .module-item .m-name { line-height:1.3; flex:1; }
+  .module-item .m-check { font-size:12px; color:var(--green); }
+
+  /* MAIN */
+  #main { flex:1; display:flex; flex-direction:column; overflow:hidden; }
+  #tabs { display:flex; background:var(--surface); border-bottom:1px solid var(--border); padding:0 20px; }
+  .tab { padding:13px 18px; font-size:13px; font-weight:700; cursor:pointer; border-bottom:3px solid transparent; color:var(--muted); transition:all 0.15s; }
+  .tab:hover { color:var(--text); }
+  .tab.active { color:var(--accent); border-bottom-color:var(--accent); }
+  #content { flex:1; overflow-y:auto; padding:24px 28px; }
+
+  /* WELCOME */
+  #welcome { display:flex; flex-direction:column; align-items:center; justify-content:center; min-height:60vh; text-align:center; gap:16px; }
+  #welcome h2 { font-size:26px; font-weight:800; }
+  #welcome p { color:var(--muted); font-size:15px; max-width:480px; line-height:1.7; }
+  .stage-roadmap { display:flex; gap:12px; flex-wrap:wrap; justify-content:center; margin-top:8px; }
+  .roadmap-item { padding:12px 16px; border-radius:10px; border:1px solid var(--border); text-align:center; min-width:130px; cursor:pointer; transition:all 0.15s; }
+  .roadmap-item:hover { border-color:var(--accent); background:var(--surface2); }
+  .roadmap-item .ri-stage { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; }
+  .roadmap-item .ri-name { font-size:13px; font-weight:600; margin-top:4px; }
+  .roadmap-item .ri-class { font-size:11px; color:var(--muted); margin-top:2px; }
+
+  /* LEARN TAB */
+  .module-title { font-size:21px; font-weight:800; margin-bottom:6px; }
+  .module-meta { font-size:13px; color:var(--muted); margin-bottom:20px; }
+
+  /* CARDS */
+  .card { background:var(--surface); border-radius:12px; padding:20px 22px; margin-bottom:16px; border:1px solid var(--border); }
+  .card-label { font-size:11px; font-weight:800; text-transform:uppercase; letter-spacing:0.07em; margin-bottom:10px; }
+  .card p { font-size:14px; color:#cbd5e0; line-height:1.75; }
+  .card-grammar { border-left:4px solid var(--accent); }
+  .card-grammar .card-label { color:var(--accent); }
+  .card-script { border-left:4px solid var(--gold); }
+  .card-script .card-label { color:var(--gold); }
+  .card-vocab { border-left:4px solid var(--teal); }
+  .card-vocab .card-label { color:var(--teal); }
+  .card-sentences { border-left:4px solid var(--green); }
+  .card-sentences .card-label { color:var(--green); }
+  .card-mistakes { border-left:4px solid var(--red); }
+  .card-mistakes .card-label { color:var(--red); }
+
+  /* TRIPLING — the core: Devanagari / Roman / English */
+  .triple { display:flex; align-items:center; gap:18px; background:var(--surface2); border-radius:10px; padding:12px 16px; margin-bottom:8px; flex-wrap:wrap; }
+  .triple-deva { font-size:var(--deva-size); font-weight:700; color:var(--gold); min-width:70px; font-family: 'Noto Sans Devanagari', 'Arial Unicode MS', sans-serif; }
+  .triple-roman { font-size:var(--roman-size); color:var(--teal); font-style:italic; min-width:120px; }
+  .triple-eng { font-size:var(--eng-size); color:var(--text); flex:1; }
+  .triple-hook { font-size:12px; color:var(--muted); margin-top:4px; width:100%; padding-top:6px; border-top:1px solid var(--border); }
+  .triple.highlight { border:1px solid var(--accent); }
+
+  /* VOCAB GRID */
+  .vocab-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:10px; }
+
+  /* SENTENCES */
+  .sentence-block { background:var(--surface2); border-radius:10px; padding:14px 16px; margin-bottom:10px; }
+  .sentence-deva { font-size:20px; font-weight:700; color:var(--gold); margin-bottom:4px; font-family: 'Noto Sans Devanagari', 'Arial Unicode MS', sans-serif; }
+  .sentence-roman { font-size:14px; color:var(--teal); font-style:italic; margin-bottom:4px; }
+  .sentence-eng { font-size:14px; color:var(--text); margin-bottom:8px; }
+  .sentence-note { font-size:12px; color:var(--muted); padding-top:8px; border-top:1px solid var(--border); line-height:1.6; }
+
+  /* MISTAKES */
+  .mistake-item { display:flex; gap:10px; align-items:flex-start; padding:10px 0; border-bottom:1px solid var(--border); }
+  .mistake-item:last-child { border-bottom:none; }
+  .mistake-icon { color:var(--red); font-size:16px; margin-top:1px; }
+  .mistake-text { font-size:14px; color:#cbd5e0; line-height:1.6; }
+
+  /* QUIZ TAB */
+  .quiz-setup { text-align:center; padding:40px 20px; }
+  .quiz-setup h2 { font-size:22px; font-weight:800; margin-bottom:8px; }
+  .quiz-setup p { color:var(--muted); font-size:14px; margin-bottom:28px; }
+  .quiz-btn { padding:12px 28px; background:var(--accent); color:white; border:none; border-radius:10px; font-size:15px; font-weight:700; cursor:pointer; transition:opacity 0.15s; }
+  .quiz-btn:hover { opacity:0.85; }
+
+  .q-progress { display:flex; align-items:center; gap:12px; margin-bottom:20px; }
+  .q-prog-bar { flex:1; background:var(--border); border-radius:4px; height:6px; }
+  .q-prog-fill { height:6px; border-radius:4px; background:var(--accent); transition:width 0.3s; }
+  .q-counter { font-size:13px; color:var(--muted); }
+
+  .question-card { background:var(--surface); border-radius:12px; padding:24px; border:1px solid var(--border); }
+  .q-text { font-size:18px; font-weight:700; line-height:1.6; margin-bottom:6px; }
+  .q-deva { font-size:24px; color:var(--gold); font-family: 'Noto Sans Devanagari', 'Arial Unicode MS', sans-serif; margin-bottom:16px; }
+  .q-hint { font-size:13px; color:var(--muted); margin-bottom:20px; padding:8px 12px; background:var(--surface2); border-radius:6px; border-left:3px solid var(--gold); display:none; }
+  .q-hint.visible { display:block; }
+  .hint-btn { background:none; border:1px dashed var(--muted); color:var(--muted); padding:6px 14px; border-radius:6px; font-size:12px; cursor:pointer; margin-bottom:16px; }
+  .hint-btn:hover { border-color:var(--gold); color:var(--gold); }
+
+  .options { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+  .opt { padding:12px 16px; background:var(--surface2); border:2px solid var(--border); border-radius:10px; cursor:pointer; font-size:14px; line-height:1.5; transition:all 0.15s; text-align:left; }
+  .opt:hover { border-color:var(--accent); }
+  .opt.correct { border-color:var(--green); background:#0d2a20; color:var(--green); }
+  .opt.wrong { border-color:var(--red); background:#2a1010; color:var(--red); }
+  .opt.disabled { cursor:not-allowed; }
+
+  .answer-reveal { margin-top:20px; padding:16px; background:var(--surface2); border-radius:10px; display:none; }
+  .answer-reveal.visible { display:block; }
+  .reveal-label { font-size:11px; font-weight:800; text-transform:uppercase; color:var(--green); margin-bottom:6px; }
+  .reveal-text { font-size:14px; color:#cbd5e0; line-height:1.7; }
+
+  .q-nav { display:flex; gap:10px; margin-top:16px; }
+  .btn { padding:10px 20px; border-radius:8px; font-size:13px; font-weight:700; cursor:pointer; border:none; transition:all 0.15s; }
+  .btn-primary { background:var(--accent); color:white; }
+  .btn-primary:hover { opacity:0.85; }
+  .btn-outline { background:transparent; border:1px solid var(--border); color:var(--text); }
+  .btn-outline:hover { background:var(--surface2); }
+  .btn-success { background:var(--green); color:#0a2a14; }
+
+  /* SCORE */
+  .score-wrap { text-align:center; padding:40px 20px; }
+  .score-ring { width:120px; height:120px; border-radius:50%; border:5px solid var(--accent); display:flex; flex-direction:column; align-items:center; justify-content:center; margin:0 auto 20px; }
+  .score-num { font-size:32px; font-weight:800; color:var(--accent); }
+  .score-pct { font-size:13px; color:var(--muted); }
+
+  /* MODULE ACTIONS */
+  .module-actions { display:flex; gap:10px; margin-top:20px; flex-wrap:wrap; }
+
+  /* SCROLLBAR */
+  ::-webkit-scrollbar { width:5px; }
+  ::-webkit-scrollbar-thumb { background:var(--border); border-radius:3px; }
+
+  .spinner { display:inline-block; width:20px; height:20px; border:2px solid var(--border); border-top-color:var(--accent); border-radius:50%; animation:spin 0.8s linear infinite; }
+  @keyframes spin { to { transform:rotate(360deg); } }
+
+  .chapter-context { background:#1a1a2e; border:1px solid var(--accent); border-radius:10px; padding:14px 16px; margin-bottom:16px; font-size:14px; color:#a0a8d0; line-height:1.7; }
+  .chapter-context strong { color:var(--accent); }
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div id="sidebar">
+  <div id="sidebar-top">
+    <h1>🕉 Sanskrit for Bhavesh</h1>
+    <div class="subtitle">Class 6 → 7 → 8 → 9 · Zero to Shemushi</div>
+    <div class="progress-wrap">
+      <div class="progress-bar"><div class="progress-fill" id="prog-fill" style="width:0%"></div></div>
+      <div class="progress-label" id="prog-label">0 of 21 modules done</div>
+    </div>
+  </div>
+  <div id="stage-list"></div>
+</div>
+
+<div id="main">
+  <div id="tabs">
+    <div class="tab active" id="tab-learn" onclick="switchTab('learn')">📖 Learn</div>
+    <div class="tab" id="tab-quiz" onclick="switchTab('quiz')">🎯 Quiz</div>
+  </div>
+  <div id="content">
+    <div id="welcome">
+      <h2>Namaste, Bhavesh! 🙏</h2>
+      <p>Sanskrit is one of the world's oldest and most beautifully structured languages. You'll start from the very beginning — alphabet, basic words, grammar — and work your way up to reading real Class 9 texts. Everything is in English first.</p>
+      <div class="stage-roadmap" id="roadmap"></div>
+      <p style="color:var(--muted);font-size:13px;margin-top:8px">← Or click any module on the left to jump in</p>
+    </div>
+  </div>
+</div>
+
+<script>
+// ── STATE ──────────────────────────────────────────────────────────────────
+const state = {
+  curriculum: null,
+  activeModule: null,
+  activeTab: 'learn',
+  doneModules: {},
+  quiz: { qs:[], idx:0, answers:{} }
+};
+
+const STAGE_COLORS = ['s1','s2','s3','s4'];
+const STAGE_ICONS = ['🔤','📐','🔗','📜'];
+const MODULE_ICONS = {
+  vowel:'🔊', consonant:'🅰️', noun:'🧱', verb:'⚡', sentence:'💬',
+  case:'🔀', pronoun:'👤', adjective:'🎨', subhashita:'💎',
+  sandhi:'🔗', compound:'🧩', past:'⏮️', prefix:'➕', passage:'📄',
+  poem:'🎵', story:'📖', wisdom:'🌟', bio:'👩', epic:'⚔️'
+};
+
+// ── INIT ──────────────────────────────────────────────────────────────────
+async function init() {
+  try {
+    const r = await fetch('knowledge_base/sanskrit_curriculum.json');
+    state.curriculum = await r.json();
+    buildSidebar();
+    buildRoadmap();
+  } catch(e) {
+    document.getElementById('content').innerHTML = `
+      <div style="padding:40px;color:var(--red);text-align:center">
+        <p style="font-size:18px;margin-bottom:12px">⚠️ Could not load curriculum</p>
+        <p style="color:var(--muted)">Run this from the AITeacherEvaluator directory:</p>
+        <code style="display:block;margin-top:10px;padding:10px;background:var(--surface2);border-radius:8px">python3 -m http.server 8080</code>
+        <p style="margin-top:8px;color:var(--muted)">Then open http://localhost:8080/sanskrit_visualizer.html</p>
+      </div>`;
+  }
+}
+
+function buildSidebar() {
+  const list = document.getElementById('stage-list');
+  const { stages } = state.curriculum;
+  list.innerHTML = stages.map((stage, si) => {
+    const sc = STAGE_COLORS[si];
+    return `
+      <div class="stage-group">
+        <div class="stage-header" onclick="toggleStage(${si})">
+          <span class="${sc}-color">${STAGE_ICONS[si]} Stage ${stage.stage_id} — ${stage.stage_name}</span>
+          <span class="stage-badge ${sc}-bg">Class ${stage.class_level}</span>
+        </div>
+        <div id="stage-modules-${si}">
+          ${stage.modules.map((mod, mi) => {
+            const key = `${si}_${mi}`;
+            const done = state.doneModules[key];
+            return `
+              <div class="module-item ${done?'done':''}" id="mod-item-${si}-${mi}" onclick="selectModule(${si},${mi})">
+                <span class="m-icon">${getModIcon(mod.module_id)}</span>
+                <span class="m-name">${mod.module_name}</span>
+                ${done ? '<span class="m-check">✓</span>' : ''}
+              </div>`;
+          }).join('')}
+        </div>
+      </div>`;
+  }).join('');
+}
+
+function getModIcon(id) {
+  if(id.includes('m1')&&id.startsWith('s1')) return '🔊';
+  if(id.includes('m2')&&id.startsWith('s1')) return '🅰️';
+  if(id.includes('m3')&&id.startsWith('s1')) return '🧱';
+  if(id.includes('m4')&&id.startsWith('s1')) return '🧱';
+  if(id.includes('m5')&&id.startsWith('s1')) return '⚡';
+  if(id.includes('m6')) return '💬';
+  if(id.includes('m1')&&id.startsWith('s2')) return '🔀';
+  if(id.includes('m2')&&id.startsWith('s2')) return '🔀';
+  if(id.includes('m3')&&id.startsWith('s2')) return '👤';
+  if(id.includes('m4')&&id.startsWith('s2')) return '🎨';
+  if(id.includes('m5')&&id.startsWith('s2')) return '💎';
+  if(id.includes('m1')&&id.startsWith('s3')) return '🔗';
+  if(id.includes('m2')&&id.startsWith('s3')) return '🧩';
+  if(id.includes('m3')&&id.startsWith('s3')) return '⏮️';
+  if(id.includes('m4')&&id.startsWith('s3')) return '➕';
+  if(id.includes('m5')&&id.startsWith('s3')) return '📄';
+  if(id.includes('m1')&&id.startsWith('s4')) return '🎵';
+  if(id.includes('m2')&&id.startsWith('s4')) return '📖';
+  if(id.includes('m3')&&id.startsWith('s4')) return '🌟';
+  if(id.includes('m4')&&id.startsWith('s4')) return '👩';
+  if(id.includes('m5')&&id.startsWith('s4')) return '⚔️';
+  return '📚';
+}
+
+function buildRoadmap() {
+  const { stages } = state.curriculum;
+  const roadmap = document.getElementById('roadmap');
+  roadmap.innerHTML = stages.map((s,i) => `
+    <div class="roadmap-item" onclick="selectModule(${i},0)">
+      <div class="ri-stage ${STAGE_COLORS[i]}-color">${STAGE_ICONS[i]} Stage ${s.stage_id}</div>
+      <div class="ri-name">${s.stage_name}</div>
+      <div class="ri-class">${s.book} · ${s.modules.length} modules</div>
+    </div>`).join('');
+}
+
+function toggleStage(si) {
+  const el = document.getElementById(`stage-modules-${si}`);
+  el.style.display = el.style.display === 'none' ? '' : 'none';
+}
+
+function updateProgress() {
+  const total = state.curriculum.stages.reduce((a,s)=>a+s.modules.length,0);
+  const done = Object.keys(state.doneModules).length;
+  document.getElementById('prog-fill').style.width = (done/total*100)+'%';
+  document.getElementById('prog-label').textContent = `${done} of ${total} modules done`;
+}
+
+// ── MODULE SELECT ────────────────────────────────────────────────────────────
+function selectModule(si, mi) {
+  const mod = state.curriculum.stages[si].modules[mi];
+  state.activeModule = { si, mi, mod };
+  document.querySelectorAll('.module-item').forEach(el=>el.classList.remove('active'));
+  const el = document.getElementById(`mod-item-${si}-${mi}`);
+  if(el) el.classList.add('active');
+  switchTab('learn');
+}
+
+// ── TABS ──────────────────────────────────────────────────────────────────
+function switchTab(tab) {
+  state.activeTab = tab;
+  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+  document.getElementById(`tab-${tab}`).classList.add('active');
+  if(!state.activeModule) { renderWelcome(); return; }
+  if(tab==='learn') renderLearn();
+  else renderQuizSetup();
+}
+
+function renderWelcome() {
+  document.getElementById('content').innerHTML = document.getElementById('welcome')?.outerHTML || '<div id="welcome"><h2>Pick a module ←</h2></div>';
+}
+
+// ── LEARN ─────────────────────────────────────────────────────────────────
+function renderLearn() {
+  const { si, mi, mod } = state.activeModule;
+  const stage = state.curriculum.stages[si];
+  const sc = STAGE_COLORS[si];
+  const key = `${si}_${mi}`;
+  const done = state.doneModules[key];
+
+  // Prev/next navigation
+  const allMods = [];
+  state.curriculum.stages.forEach((s,si2)=>s.modules.forEach((_,mi2)=>allMods.push({si:si2,mi:mi2})));
+  const curr = allMods.findIndex(x=>x.si===si&&x.mi===mi);
+  const prev = allMods[curr-1];
+  const next = allMods[curr+1];
+
+  let html = `
+    <div class="module-title">${getModIcon(mod.module_id)} ${mod.module_name}</div>
+    <div class="module-meta ${sc}-color">Stage ${stage.stage_id}: ${stage.stage_name} · ${stage.book}</div>`;
+
+  // Chapter context (Stage 4)
+  if(mod.chapter_context) {
+    html += `<div class="chapter-context"><strong>About this chapter: </strong>${mod.chapter_context}</div>`;
+  }
+
+  // Grammar explanation
+  if(mod.grammar_explanation) {
+    html += `<div class="card card-grammar">
+      <div class="card-label">💡 Grammar Concept: ${mod.grammar_topic||''}</div>
+      <p>${mod.grammar_explanation}</p>
+    </div>`;
+  }
+
+  // Script tip
+  if(mod.script_tip) {
+    html += `<div class="card card-script">
+      <div class="card-label">👁️ Reading Tip for Devanagari</div>
+      <p>${mod.script_tip}</p>
+    </div>`;
+  }
+
+  // Vocabulary
+  if(mod.vocabulary?.length) {
+    html += `<div class="card card-vocab">
+      <div class="card-label">📚 Vocabulary (${mod.vocabulary.length} items)</div>
+      <div class="vocab-grid">
+        ${mod.vocabulary.map(v=>`
+          <div class="triple">
+            <span class="triple-deva">${v.devanagari||''}</span>
+            <span class="triple-roman">${v.roman||v.romanization||''}</span>
+            <span class="triple-eng">${v.english||''}</span>
+            ${v.memory_hook?`<div class="triple-hook">💡 ${v.memory_hook}</div>`:''}
+          </div>`).join('')}
+      </div>
+    </div>`;
+  }
+
+  // Key sentences
+  if(mod.key_sentences?.length) {
+    html += `<div class="card card-sentences">
+      <div class="card-label">🗣️ Key Sentences</div>
+      ${mod.key_sentences.map(s=>`
+        <div class="sentence-block">
+          <div class="sentence-deva">${s.devanagari||''}</div>
+          <div class="sentence-roman">${s.roman||s.romanization||''}</div>
+          <div class="sentence-eng">${s.english||''}</div>
+          ${s.grammar_note?`<div class="sentence-note">${s.grammar_note}</div>`:''}
+        </div>`).join('')}
+    </div>`;
+  }
+
+  // Common mistakes
+  if(mod.common_mistakes?.length) {
+    html += `<div class="card card-mistakes">
+      <div class="card-label">⚠️ Common Mistakes to Avoid</div>
+      ${mod.common_mistakes.map(m=>`
+        <div class="mistake-item">
+          <span class="mistake-icon">✗</span>
+          <span class="mistake-text">${m}</span>
+        </div>`).join('')}
+    </div>`;
+  }
+
+  // Module actions
+  html += `<div class="module-actions">
+    ${prev?`<button class="btn btn-outline" onclick="selectModule(${prev.si},${prev.mi})">← Previous</button>`:''}
+    <button class="btn ${done?'btn-outline':'btn-success'}" onclick="markDone()">
+      ${done?'✓ Completed':'Mark as Done ✓'}
+    </button>
+    <button class="btn btn-primary" onclick="switchTab('quiz')">Take Quiz →</button>
+    ${next?`<button class="btn btn-outline" onclick="selectModule(${next.si},${next.mi})">Next Module →</button>`:''}
+  </div>`;
+
+  document.getElementById('content').innerHTML = html;
+}
+
+function markDone() {
+  const {si,mi} = state.activeModule;
+  const key = `${si}_${mi}`;
+  state.doneModules[key] = true;
+  buildSidebar();
+  updateProgress();
+  document.getElementById(`mod-item-${si}-${mi}`).classList.add('active');
+  renderLearn();
+}
+
+// ── QUIZ ──────────────────────────────────────────────────────────────────
+function renderQuizSetup() {
+  const { mod } = state.activeModule;
+  const qs = mod.questions || [];
+  document.getElementById('content').innerHTML = `
+    <div class="quiz-setup">
+      <h2>Quiz: ${mod.module_name}</h2>
+      <p>${qs.length} questions · Take your time · Hints available</p>
+      <button class="quiz-btn" onclick="startQuiz()">Start Quiz →</button>
+    </div>`;
+}
+
+function startQuiz() {
+  const qs = state.activeModule.mod.questions || [];
+  state.quiz = { qs, idx:0, answers:{} };
+  renderQuestion();
+}
+
+function renderQuestion() {
+  const { qs, idx } = state.quiz;
+  if(idx >= qs.length) { renderScore(); return; }
+  const q = qs[idx];
+  const answered = state.quiz.answers[idx] !== undefined;
+  const pct = Math.round(idx/qs.length*100);
+
+  // Check if question text contains devanagari
+  const hasDeva = /[\u0900-\u097f]/.test(q.question);
+
+  let optsHtml = '';
+  if(q.options?.length) {
+    optsHtml = `<div class="options">
+      ${q.options.map((opt,oi)=>{
+        let cls = 'opt';
+        if(answered) {
+          cls += ' disabled';
+          if(opt===q.answer) cls += ' correct';
+          else if(opt===state.quiz.answers[idx]) cls += ' wrong';
+        }
+        return `<button class="${cls}" onclick="selectAnswer('${opt.replace(/'/g,"\\'")}',${oi})">${opt}</button>`;
+      }).join('')}
+    </div>`;
+  }
+
+  document.getElementById('content').innerHTML = `
+    <div class="q-progress">
+      <div class="q-prog-bar"><div class="q-prog-fill" style="width:${pct}%"></div></div>
+      <span class="q-counter">Q${idx+1} / ${qs.length}</span>
+    </div>
+    <div class="question-card">
+      ${hasDeva?`<div class="q-deva">${q.question}</div>`:
+        `<div class="q-text">${q.question}</div>`}
+      ${q.hint?`<button class="hint-btn" onclick="showHint(this)">💡 Show Hint</button>
+        <div class="q-hint" id="qhint">${q.hint}</div>`:''}
+      ${optsHtml}
+      <div class="answer-reveal ${answered?'visible':''}" id="ans-reveal">
+        <div class="reveal-label">Explanation</div>
+        <div class="reveal-text">${q.explanation||''}</div>
+      </div>
+      ${answered?`
+        <div class="q-nav">
+          ${idx<qs.length-1?
+            `<button class="btn btn-primary" onclick="nextQuestion()">Next →</button>`:
+            `<button class="btn btn-success" onclick="renderScore()">See Score →</button>`}
+        </div>`:''}
+    </div>`;
+}
+
+function showHint(btn) {
+  document.getElementById('qhint').classList.add('visible');
+  btn.style.display='none';
+}
+
+function selectAnswer(chosen, oi) {
+  if(state.quiz.answers[state.quiz.idx] !== undefined) return;
+  state.quiz.answers[state.quiz.idx] = chosen;
+  renderQuestion();
+}
+
+function nextQuestion() {
+  state.quiz.idx++;
+  renderQuestion();
+}
+
+function renderScore() {
+  const { qs, answers } = state.quiz;
+  const correct = qs.filter((q,i)=>answers[i]===q.answer).length;
+  const pct = Math.round(correct/qs.length*100);
+  const grade = pct>=80?{msg:'Excellent! 🎉',col:'var(--green)'}:
+                pct>=60?{msg:'Good work! 👍',col:'var(--orange)'}:
+                        {msg:'Keep practising 💪',col:'var(--red)'};
+
+  const {si,mi} = state.activeModule;
+  const allMods = [];
+  state.curriculum.stages.forEach((s,si2)=>s.modules.forEach((_,mi2)=>allMods.push({si:si2,mi:mi2})));
+  const curr = allMods.findIndex(x=>x.si===si&&x.mi===mi);
+  const next = allMods[curr+1];
+
+  document.getElementById('content').innerHTML = `
+    <div class="score-wrap">
+      <div class="score-ring">
+        <div class="score-num">${correct}/${qs.length}</div>
+        <div class="score-pct">${pct}%</div>
+      </div>
+      <h2 style="font-size:22px;margin-bottom:8px;color:${grade.col}">${grade.msg}</h2>
+      <p style="color:var(--muted);margin-bottom:24px">${correct} correct out of ${qs.length} questions</p>
+      <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
+        <button class="btn btn-outline" onclick="startQuiz()">Try Again</button>
+        <button class="btn btn-success" onclick="markDone()">✓ Mark Module Done</button>
+        ${next?`<button class="btn btn-primary" onclick="selectModule(${next.si},${next.mi})">Next Module →</button>`:''}
+      </div>
+    </div>`;
+}
+
+init();
+</script>
+</body>
+</html>

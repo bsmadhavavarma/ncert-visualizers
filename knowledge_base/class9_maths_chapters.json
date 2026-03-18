@@ -1,0 +1,510 @@
+[
+  {
+    "chapter_number": 1,
+    "chapter_name": "Number Systems",
+    "topics": [
+      "1.1 Introduction",
+      "1.2 Irrational Numbers",
+      "1.3 Real Numbers and their Decimal Expansions",
+      "1.4 Operations on Real Numbers",
+      "1.5 Laws of Exponents for Real Numbers",
+      "1.6 Summary"
+    ],
+    "definitions": [
+      "A number r is called a rational number if it can be written in the form p/q, where p and q are integers and q ≠ 0",
+      "A number s is called irrational if it cannot be written in the form p/q, where p and q are integers and q ≠ 0",
+      "The decimal expansion of a rational number is either terminating or non-terminating recurring",
+      "The decimal expansion of an irrational number is non-terminating non-recurring",
+      "Let a > 0 be a real number and n be a positive integer. Then ⁿ√a = b if bⁿ = a and b > 0",
+      "Let a > 0 be a real number. Let m and n be integers such that m and n have no common factors other than 1 and n > 0. Then aᵐ/ⁿ = ⁿ√(aᵐ) = (ⁿ√a)ᵐ"
+    ],
+    "theorems_and_formulas": [
+      "Corresponding to every real number, there is a point on the real number line, and corresponding to every point on the number line, there exists a unique real number",
+      "The sum or difference of a rational number and an irrational number is irrational",
+      "The product or quotient of a non-zero rational number with an irrational number is irrational",
+      "If we add, subtract, multiply or divide two irrationals, the result may be rational or irrational",
+      "√a × √b = √(ab) for positive real numbers a and b",
+      "√a / √b = √(a/b) for positive real numbers a and b",
+      "(√a + √b)(√a - √b) = a - b",
+      "(a + √b)(a - √b) = a² - b",
+      "(√a + √b)² = a + 2√(ab) + b",
+      "Laws of exponents: aᵖ · aᵍ = aᵖ⁺ᵍ, (aᵖ)ᵍ = aᵖᵍ, aᵖ/aᵍ = aᵖ⁻ᵍ, aᵖbᵖ = (ab)ᵖ"
+    ],
+    "worked_examples": [
+      { "example_number": 1, "description": "Check if statements about natural numbers, integers and rational numbers are true or false" },
+      { "example_number": 2, "description": "Find five rational numbers between 1 and 2" },
+      { "example_number": 3, "description": "Locate √2 on the number line" },
+      { "example_number": 4, "description": "Locate √3 on the number line" },
+      { "example_number": 5, "description": "Find the decimal expansions of 10/3, 7/8 and 1/7" },
+      { "example_number": 6, "description": "Show that 3.142678 is a rational number" },
+      { "example_number": 7, "description": "Show that 0.3̄ can be expressed in the form p/q" },
+      { "example_number": 8, "description": "Show that 1.2̄7̄ can be expressed in the form p/q" },
+      { "example_number": 9, "description": "Show that 0.23̄5̄ can be expressed in the form p/q" },
+      { "example_number": 10, "description": "Find an irrational number between 1/7 and 2/7" },
+      { "example_number": 11, "description": "Check whether 7√5, 7/√5, √2 + √21 and π - √2 are irrational numbers" },
+      { "example_number": 12, "description": "Add 2√2 + 5√3 and √2 - 3√3" },
+      { "example_number": 13, "description": "Multiply 6√5 by 2√5" },
+      { "example_number": 14, "description": "Divide 8√15 by 2√3" },
+      { "example_number": 15, "description": "Simplify expressions involving radicals using identities" },
+      { "example_number": 16, "description": "Rationalise the denominator of 1/√2" },
+      { "example_number": 17, "description": "Rationalise the denominator of 1/(√2 + √3)" },
+      { "example_number": 18, "description": "Rationalise the denominator of 5/(√3 - √5)" },
+      { "example_number": 19, "description": "Rationalise the denominator of 1/(√7 + 3√2)" },
+      { "example_number": 20, "description": "Simplify expressions with rational exponents" }
+    ],
+    "exercises": [
+      { "exercise_id": "1.1", "question_count": 4 },
+      { "exercise_id": "1.2", "question_count": 4 },
+      { "exercise_id": "1.3", "question_count": 9 },
+      { "exercise_id": "1.4", "question_count": 5 },
+      { "exercise_id": "1.5", "question_count": 3 }
+    ]
+  },
+  {
+    "chapter_number": 2,
+    "chapter_name": "Polynomials",
+    "topics": [
+      "2.1 Introduction",
+      "2.2 Polynomials in One Variable",
+      "2.3 Zeroes of a Polynomial",
+      "2.4 Factorisation of Polynomials",
+      "2.5 Algebraic Identities",
+      "2.6 Summary"
+    ],
+    "definitions": [
+      "A polynomial p(x) in one variable x is an algebraic expression of the form aₙxⁿ + aₙ₋₁xⁿ⁻¹ + ... + a₁x + a₀, where a₀, a₁, ..., aₙ are constants and aₙ ≠ 0",
+      "A polynomial of one term is called a monomial",
+      "A polynomial of two terms is called a binomial",
+      "A polynomial of three terms is called a trinomial",
+      "A polynomial of degree one is called a linear polynomial",
+      "A polynomial of degree two is called a quadratic polynomial",
+      "A polynomial of degree three is called a cubic polynomial",
+      "A real number a is a zero of a polynomial p(x) if p(a) = 0"
+    ],
+    "theorems_and_formulas": [
+      "Factor Theorem: x - a is a factor of p(x) if and only if p(a) = 0",
+      "Identity I: (x + y)² = x² + 2xy + y²",
+      "Identity II: (x - y)² = x² - 2xy + y²",
+      "Identity III: x² - y² = (x + y)(x - y)",
+      "Identity IV: (x + a)(x + b) = x² + (a + b)x + ab",
+      "Identity V: (x + y + z)² = x² + y² + z² + 2xy + 2yz + 2zx",
+      "Identity VI: (x + y)³ = x³ + y³ + 3xy(x + y)",
+      "Identity VII: (x - y)³ = x³ - y³ - 3xy(x - y)",
+      "Identity VIII: x³ + y³ + z³ - 3xyz = (x + y + z)(x² + y² + z² - xy - yz - zx)"
+    ],
+    "worked_examples": [
+      { "example_number": 1, "description": "Find the degree of each given polynomial" },
+      { "example_number": 2, "description": "Find the value of each polynomial at the indicated value of variables" },
+      { "example_number": 3, "description": "Check whether -2 and 2 are zeroes of the polynomial x + 2" },
+      { "example_number": 4, "description": "Find a zero of the polynomial p(x) = 2x + 1" },
+      { "example_number": 5, "description": "Verify whether 2 and 0 are zeroes of the polynomial x² - 2x" },
+      { "example_number": 6, "description": "Examine whether x + 2 is a factor of x³ + 3x² + 5x + 6 and 2x + 4" },
+      { "example_number": 7, "description": "Find the value of k if x - 1 is a factor of 4x³ + 3x² - 4x + k" },
+      { "example_number": 8, "description": "Factorise 6x² + 17x + 5 by splitting the middle term and using Factor Theorem" },
+      { "example_number": 9, "description": "Factorise y² - 5y + 6 using the Factor Theorem" },
+      { "example_number": 10, "description": "Factorise x³ - 23x² + 142x - 120" },
+      { "example_number": 11, "description": "Find products using appropriate identities" },
+      { "example_number": 12, "description": "Evaluate 105 × 106 without multiplying directly" },
+      { "example_number": 13, "description": "Factorise 49a² + 70ab + 25b²" },
+      { "example_number": 14, "description": "Write (3a + 4b + 5c)² in expanded form" },
+      { "example_number": 15, "description": "Expand (4a - 2b - 3c)²" },
+      { "example_number": 16, "description": "Factorise 4x² + y² + z² - 4xy - 2yz + 4xz" },
+      { "example_number": 17, "description": "Write the cubes in expanded form for (3a + 4b)³ and (5p - 3q)³" },
+      { "example_number": 18, "description": "Evaluate (104)³ and (999)³ using suitable identities" },
+      { "example_number": 19, "description": "Factorise 8x³ + 27y³ + 36x²y + 54xy²" },
+      { "example_number": 20, "description": "Factorise 8x³ + y³ + 27z³ - 18xyz" }
+    ],
+    "exercises": [
+      { "exercise_id": "2.1", "question_count": 5 },
+      { "exercise_id": "2.2", "question_count": 4 },
+      { "exercise_id": "2.3", "question_count": 5 },
+      { "exercise_id": "2.4", "question_count": 16 }
+    ]
+  },
+  {
+    "chapter_number": 3,
+    "chapter_name": "Coordinate Geometry",
+    "topics": [
+      "3.1 Introduction",
+      "3.2 Cartesian System",
+      "3.3 Summary"
+    ],
+    "definitions": [
+      "The x-coordinate of a point is its perpendicular distance from the y-axis measured along the x-axis (also called the abscissa)",
+      "The y-coordinate of a point is its perpendicular distance from the x-axis measured along the y-axis (also called the ordinate)",
+      "A plane with two perpendicular lines (coordinate axes) is called the Cartesian plane or coordinate plane or xy-plane",
+      "The axes divide the plane into four parts called quadrants",
+      "The point where the axes intersect is called the origin with coordinates (0, 0)"
+    ],
+    "theorems_and_formulas": [
+      "The coordinates of any point on the x-axis are of the form (x, 0)",
+      "The coordinates of any point on the y-axis are of the form (0, y)",
+      "Quadrant I: coordinates are of the form (+, +)",
+      "Quadrant II: coordinates are of the form (-, +)",
+      "Quadrant III: coordinates are of the form (-, -)",
+      "Quadrant IV: coordinates are of the form (+, -)",
+      "If x ≠ y, then (x, y) ≠ (y, x); the order of coordinates matters"
+    ],
+    "worked_examples": [
+      { "example_number": 1, "description": "Complete statements about coordinates of points in a Cartesian plane" },
+      { "example_number": 2, "description": "Write the coordinates of points marked on the axes" }
+    ],
+    "exercises": [
+      { "exercise_id": "3.1", "question_count": 3 },
+      { "exercise_id": "3.2", "question_count": 8 }
+    ]
+  },
+  {
+    "chapter_number": 4,
+    "chapter_name": "Linear Equations in Two Variables",
+    "topics": [
+      "4.1 Introduction",
+      "4.2 Linear Equations",
+      "4.3 Solution of a Linear Equation",
+      "4.4 Summary"
+    ],
+    "definitions": [
+      "Any equation which can be put in the form ax + by + c = 0, where a, b and c are real numbers and a and b are not both zero, is called a linear equation in two variables",
+      "A solution of a linear equation in two variables is a pair of values, one for x and one for y, which satisfies the given equation"
+    ],
+    "theorems_and_formulas": [
+      "A linear equation in two variables has infinitely many solutions",
+      "Every point on the graph of a linear equation in two variables is a solution of the linear equation",
+      "Every solution of a linear equation in two variables is a point on the graph of the linear equation",
+      "The graph of every linear equation in two variables is a straight line"
+    ],
+    "worked_examples": [
+      { "example_number": 1, "description": "Write each equation in the form ax + by + c = 0 and indicate values of a, b and c" },
+      { "example_number": 2, "description": "Write each equation as an equation in two variables" },
+      { "example_number": 3, "description": "Find four different solutions of the equation x + 2y = 6" },
+      { "example_number": 4, "description": "Find two solutions for each of the equations 4x + 3y = 12, 2x + 5y = 0, 3y + 4 = 0" }
+    ],
+    "exercises": [
+      { "exercise_id": "4.1", "question_count": 8 },
+      { "exercise_id": "4.2", "question_count": 4 }
+    ]
+  },
+  {
+    "chapter_number": 5,
+    "chapter_name": "Introduction to Euclid's Geometry",
+    "topics": [
+      "5.1 Introduction",
+      "5.2 Euclid's Definitions, Axioms and Postulates",
+      "5.3 Summary"
+    ],
+    "definitions": [
+      "A point is that which has no part",
+      "A line is breadthless length",
+      "The ends of a line are points",
+      "A straight line is a line which lies evenly with the points on itself",
+      "A surface is that which has length and breadth only",
+      "The edges of a surface are lines",
+      "A plane surface is a surface which lies evenly with the straight lines on itself"
+    ],
+    "theorems_and_formulas": [
+      "Axiom: Things which are equal to the same thing are equal to one another",
+      "Axiom: If equals are added to equals, the wholes are equal",
+      "Axiom: If equals are subtracted from equals, the remainders are equal",
+      "Axiom: Things which coincide with one another are equal to one another",
+      "Axiom: The whole is greater than the part",
+      "Postulate 1: A straight line may be drawn from any one point to any other point",
+      "Postulate 2: A terminated line can be produced indefinitely",
+      "Postulate 3: A circle can be drawn with any centre and any radius",
+      "Postulate 4: All right angles are equal to one another",
+      "Postulate 5 (Parallel Postulate): If a straight line falling on two straight lines makes the interior angles on the same side less than two right angles, then the two lines meet on that side",
+      "Theorem 5.1: Two distinct lines cannot have more than one point in common",
+      "Axiom 5.1: Given two distinct points, there is a unique line that passes through them"
+    ],
+    "worked_examples": [
+      { "example_number": 1, "description": "If A, B and C are three points on a line with B between A and C, prove that AB + BC = AC" },
+      { "example_number": 2, "description": "Prove that an equilateral triangle can be constructed on any given line segment" }
+    ],
+    "exercises": [
+      { "exercise_id": "5.1", "question_count": 7 }
+    ]
+  },
+  {
+    "chapter_number": 6,
+    "chapter_name": "Lines and Angles",
+    "topics": [
+      "6.1 Introduction",
+      "6.2 Basic Terms and Definitions",
+      "6.3 Intersecting Lines and Non-intersecting Lines",
+      "6.4 Pairs of Angles",
+      "6.5 Lines Parallel to the Same Line",
+      "6.6 Summary"
+    ],
+    "definitions": [
+      "A line-segment is a part of a line with two end points",
+      "A ray is a part of a line with one end point",
+      "If three or more points lie on the same line, they are called collinear points",
+      "If points do not lie on the same line, they are called non-collinear points",
+      "An acute angle measures between 0° and 90°",
+      "A right angle is exactly equal to 90°",
+      "An obtuse angle is greater than 90° but less than 180°",
+      "A straight angle is equal to 180°",
+      "A reflex angle is greater than 180° but less than 360°",
+      "Two angles whose sum is 90° are called complementary angles",
+      "Two angles whose sum is 180° are called supplementary angles",
+      "Two angles are adjacent if they have a common vertex, a common arm and their non-common arms are on different sides of the common arm",
+      "A linear pair of angles are adjacent angles whose non-common arms form a straight line"
+    ],
+    "theorems_and_formulas": [
+      "Axiom 6.1 (Linear Pair Axiom): If a ray stands on a line, then the sum of two adjacent angles so formed is 180°",
+      "Axiom 6.2: If the sum of two adjacent angles is 180°, then the non-common arms of the angles form a line",
+      "Theorem 6.1: If two lines intersect each other, then the vertically opposite angles are equal",
+      "Theorem 6.2: If a transversal intersects two parallel lines, then each pair of alternate interior angles is equal",
+      "Theorem 6.3: If a transversal intersects two lines such that a pair of alternate interior angles is equal, then the two lines are parallel",
+      "Theorem 6.4: If a transversal intersects two parallel lines, then each pair of co-interior angles is supplementary",
+      "Theorem 6.5: If a transversal intersects two lines such that a pair of co-interior angles is supplementary, then the two lines are parallel",
+      "Theorem 6.6: Lines which are parallel to the same line are parallel to each other"
+    ],
+    "worked_examples": [
+      { "example_number": 1, "description": "Find all angles where lines PQ and RS intersect at O with angle ratio POR:ROQ = 5:7" },
+      { "example_number": 2, "description": "Find angle ROT where ray OS stands on line POQ and OR, OT bisect angles POS and SOQ" },
+      { "example_number": 3, "description": "Prove that angle POQ + angle QOR + angle SOR + angle POS = 360°" },
+      { "example_number": 4, "description": "Find angle XMY where PQ || RS with given angles MXQ = 135° and MYR = 40°" },
+      { "example_number": 5, "description": "Prove that if bisectors of corresponding angles are parallel, then the two lines are parallel" },
+      { "example_number": 6, "description": "Find values of x, y and z where AB || CD, CD || EF, EA ⊥ AB and angle BEF = 55°" }
+    ],
+    "exercises": [
+      { "exercise_id": "6.1", "question_count": 6 },
+      { "exercise_id": "6.2", "question_count": 5 }
+    ]
+  },
+  {
+    "chapter_number": 7,
+    "chapter_name": "Triangles",
+    "topics": [
+      "7.1 Introduction",
+      "7.2 Congruence of Triangles",
+      "7.3 Criteria for Congruence of Triangles",
+      "7.4 Some Properties of a Triangle",
+      "7.5 Some More Criteria for Congruence of Triangles",
+      "7.6 Summary"
+    ],
+    "definitions": [
+      "A triangle is a closed figure formed by three intersecting lines with three sides, three angles and three vertices",
+      "Congruent figures are equal in all respects — figures whose shapes and sizes are both the same",
+      "An isosceles triangle is a triangle in which two sides are equal",
+      "An equilateral triangle has all three sides equal",
+      "CPCT stands for Corresponding Parts of Congruent Triangles are equal"
+    ],
+    "theorems_and_formulas": [
+      "Axiom 7.1 (SAS Congruence Rule): Two triangles are congruent if two sides and the included angle of one triangle are equal to the two sides and the included angle of the other triangle",
+      "Theorem 7.1 (ASA Congruence Rule): Two triangles are congruent if two angles and the included side of one triangle are equal to two angles and the included side of the other triangle",
+      "AAS Congruence Rule: Two triangles are congruent if any two pairs of angles and one pair of corresponding sides are equal",
+      "Theorem 7.2: Angles opposite to equal sides of an isosceles triangle are equal",
+      "Theorem 7.3: The sides opposite to equal angles of a triangle are equal",
+      "Theorem 7.4 (SSS Congruence Rule): If three sides of one triangle are equal to the three sides of another triangle, then the two triangles are congruent",
+      "Theorem 7.5 (RHS Congruence Rule): If in two right triangles the hypotenuse and one side of one triangle are equal to the hypotenuse and one side of the other triangle, then the two triangles are congruent",
+      "Each angle of an equilateral triangle is 60°"
+    ],
+    "worked_examples": [
+      { "example_number": 1, "description": "In Fig. 7.8, OA = OB and OD = OC. Show that (i) △AOD ≅ △BOC and (ii) AD || BC" },
+      { "example_number": 2, "description": "AB is a line segment and line l is its perpendicular bisector. If a point P lies on l, show that P is equidistant from A and B" },
+      { "example_number": 3, "description": "Line-segment AB is parallel to CD. O is the mid-point of AD. Show △AOB ≅ △DOC and O is also the mid-point of BC" },
+      { "example_number": 4, "description": "In △ABC, the bisector AD of ∠A is perpendicular to side BC. Show that AB = AC and △ABC is isosceles" },
+      { "example_number": 5, "description": "E and F are respectively the mid-points of equal sides AB and AC of △ABC. Show that BF = CE" },
+      { "example_number": 6, "description": "In an isosceles triangle ABC with AB = AC, D and E are points on BC such that BE = CD. Show that AD = AE" },
+      { "example_number": 7, "description": "AB is a line-segment. P and Q are equidistant from A and B on opposite sides. Show PQ is the perpendicular bisector of AB" },
+      { "example_number": 8, "description": "P is a point equidistant from two lines l and m intersecting at A. Show that AP bisects the angle between them" }
+    ],
+    "exercises": [
+      { "exercise_id": "7.1", "question_count": 8 },
+      { "exercise_id": "7.2", "question_count": 8 },
+      { "exercise_id": "7.3", "question_count": 5 }
+    ]
+  },
+  {
+    "chapter_number": 8,
+    "chapter_name": "Quadrilaterals",
+    "topics": [
+      "8.1 Properties of a Parallelogram",
+      "8.2 The Mid-point Theorem",
+      "8.3 Summary"
+    ],
+    "definitions": [
+      "A parallelogram is a quadrilateral in which both pairs of opposite sides are parallel",
+      "A rectangle is a parallelogram in which one angle is a right angle",
+      "A rhombus is a parallelogram with all sides equal",
+      "A square is a parallelogram with all sides equal and all angles right angles",
+      "A trapezium is a quadrilateral in which one pair of opposite sides is parallel"
+    ],
+    "theorems_and_formulas": [
+      "Theorem 8.1: A diagonal of a parallelogram divides it into two congruent triangles",
+      "Theorem 8.2: In a parallelogram, opposite sides are equal",
+      "Theorem 8.3: If each pair of opposite sides of a quadrilateral is equal, then it is a parallelogram",
+      "Theorem 8.4: In a parallelogram, opposite angles are equal",
+      "Theorem 8.5: If in a quadrilateral, each pair of opposite angles is equal, then it is a parallelogram",
+      "Theorem 8.6: The diagonals of a parallelogram bisect each other",
+      "Theorem 8.7: If the diagonals of a quadrilateral bisect each other, then it is a parallelogram",
+      "Theorem 8.8 (Mid-point Theorem): The line segment joining the mid-points of two sides of a triangle is parallel to the third side and is half of it",
+      "Theorem 8.9: The line drawn through the mid-point of one side of a triangle, parallel to another side, bisects the third side"
+    ],
+    "worked_examples": [
+      { "example_number": 1, "description": "Show that each angle of a rectangle is a right angle" },
+      { "example_number": 2, "description": "Show that the diagonals of a rhombus are perpendicular to each other" },
+      { "example_number": 3, "description": "ABC is an isosceles triangle with AB = AC. AD bisects exterior angle PAC and CD || AB. Show ∠DAC = ∠BCA and ABCD is a parallelogram" },
+      { "example_number": 4, "description": "Two parallel lines l and m are intersected by transversal p. Show that the quadrilateral formed by the bisectors of interior angles is a rectangle" },
+      { "example_number": 5, "description": "Show that the bisectors of angles of a parallelogram form a rectangle" },
+      { "example_number": 6, "description": "In △ABC, D, E and F are mid-points of sides AB, BC and CA. Show △ABC is divided into four congruent triangles by joining D, E and F" },
+      { "example_number": 7, "description": "l, m and n are three parallel lines intersected by transversals p and q cutting equal intercepts on p. Show equal intercepts on q also" }
+    ],
+    "exercises": [
+      { "exercise_id": "8.1", "question_count": 7 },
+      { "exercise_id": "8.2", "question_count": 6 }
+    ]
+  },
+  {
+    "chapter_number": 9,
+    "chapter_name": "Circles",
+    "topics": [
+      "9.1 Angle Subtended by a Chord at a Point",
+      "9.2 Perpendicular from the Centre to a Chord",
+      "9.3 Equal Chords and their Distances from the Centre",
+      "9.4 Angle Subtended by an Arc of a Circle",
+      "9.5 Cyclic Quadrilaterals",
+      "9.6 Summary"
+    ],
+    "definitions": [
+      "The angle subtended by a line segment at a point is the angle formed at that point by joining it to the endpoints of the segment",
+      "A cyclic quadrilateral is a quadrilateral whose all four vertices lie on a circle",
+      "The distance from the centre to a chord is the length of the perpendicular from the centre to the chord",
+      "Congruent arcs are arcs that superimpose each other completely when one is placed on the other"
+    ],
+    "theorems_and_formulas": [
+      "Theorem 9.1: Equal chords of a circle subtend equal angles at the centre",
+      "Theorem 9.2: If the angles subtended by the chords of a circle at the centre are equal, then the chords are equal",
+      "Theorem 9.3: The perpendicular from the centre of a circle to a chord bisects the chord",
+      "Theorem 9.4: The line drawn through the centre of a circle to bisect a chord is perpendicular to the chord",
+      "Theorem 9.5: Equal chords of a circle are equidistant from the centre",
+      "Theorem 9.6: Chords equidistant from the centre of a circle are equal in length",
+      "Theorem 9.7: The angle subtended by an arc at the centre is double the angle subtended by it at any point on the remaining part of the circle",
+      "Theorem 9.8: Angles in the same segment of a circle are equal",
+      "Corollary: The angle in a semicircle is a right angle",
+      "Theorem 9.9: If a line segment joining two points subtends equal angles at two other points on the same side, the four points are concyclic",
+      "Theorem 9.10: The sum of either pair of opposite angles of a cyclic quadrilateral is 180°",
+      "Theorem 9.11: If the sum of a pair of opposite angles of a quadrilateral is 180°, the quadrilateral is cyclic"
+    ],
+    "worked_examples": [
+      { "example_number": 1, "description": "If two intersecting chords of a circle make equal angles with the diameter through their intersection, prove the chords are equal" },
+      { "example_number": 2, "description": "AB is a diameter; CD is a chord equal to the radius. AC and BD extended intersect at E. Prove ∠AEB = 60°" },
+      { "example_number": 3, "description": "ABCD is a cyclic quadrilateral. If ∠DBC = 55° and ∠BAC = 45°, find ∠BCD" },
+      { "example_number": 4, "description": "Two circles intersect at A and B. AD and AC are diameters. Prove B lies on line segment DC" },
+      { "example_number": 5, "description": "Prove that the quadrilateral formed by the internal angle bisectors of any quadrilateral is cyclic" }
+    ],
+    "exercises": [
+      { "exercise_id": "9.1", "question_count": 2 },
+      { "exercise_id": "9.2", "question_count": 6 },
+      { "exercise_id": "9.3", "question_count": 12 }
+    ]
+  },
+  {
+    "chapter_number": 10,
+    "chapter_name": "Heron's Formula",
+    "topics": [
+      "10.1 Area of a Triangle — by Heron's Formula",
+      "10.2 Summary"
+    ],
+    "definitions": [
+      "The semi-perimeter (s) of a triangle is half its perimeter: s = (a + b + c)/2, where a, b, c are the side lengths",
+      "A scalene triangle is a triangle with all three sides of different lengths"
+    ],
+    "theorems_and_formulas": [
+      "Heron's Formula: Area of triangle = √[s(s−a)(s−b)(s−c)], where a, b, c are the side lengths and s = (a+b+c)/2 is the semi-perimeter"
+    ],
+    "worked_examples": [
+      { "example_number": 1, "description": "Find the area of a triangle with two sides 8 cm and 11 cm and perimeter 32 cm" },
+      { "example_number": 2, "description": "A triangular park ABC has sides 120m, 80m and 50m. Find area and cost of fencing at ₹20 per metre leaving a 3m gate space" },
+      { "example_number": 3, "description": "The sides of a triangular plot are in ratio 3:5:7 and its perimeter is 300 m. Find its area" }
+    ],
+    "exercises": [
+      { "exercise_id": "10.1", "question_count": 6 }
+    ]
+  },
+  {
+    "chapter_number": 11,
+    "chapter_name": "Surface Areas and Volumes",
+    "topics": [
+      "11.1 Surface Area of a Right Circular Cone",
+      "11.2 Surface Area of a Sphere",
+      "11.3 Volume of a Right Circular Cone",
+      "11.4 Volume of a Sphere",
+      "11.5 Summary"
+    ],
+    "definitions": [
+      "A right circular cone is a solid formed by rotating a right-angled triangle about one of its perpendicular sides",
+      "The vertex of a cone is the apex point at the top",
+      "The height (h) of a cone is the perpendicular distance from the vertex to the base",
+      "The radius (r) of a cone is the radius of its circular base",
+      "The slant height (l) of a cone is the length from the vertex to any point on the circumference of the base",
+      "A sphere is a three-dimensional figure made up of all points at a fixed distance (radius) from a fixed centre point",
+      "A hemisphere is half of a sphere obtained by cutting it along a plane through its centre"
+    ],
+    "theorems_and_formulas": [
+      "Slant height of cone: l² = r² + h² (by Pythagoras Theorem)",
+      "Curved Surface Area of a Cone = πrl",
+      "Total Surface Area of a Cone = πrl + πr² = πr(l + r)",
+      "Surface Area of a Sphere = 4πr²",
+      "Curved Surface Area of a Hemisphere = 2πr²",
+      "Total Surface Area of a Hemisphere = 3πr²",
+      "Volume of a Cone = (1/3)πr²h",
+      "Volume of a Sphere = (4/3)πr³",
+      "Volume of a Hemisphere = (2/3)πr³"
+    ],
+    "worked_examples": [
+      { "example_number": 1, "description": "Find curved surface area of a cone with slant height 10 cm and base radius 7 cm" },
+      { "example_number": 2, "description": "Cone with height 16 cm and base radius 12 cm — find curved and total surface area" },
+      { "example_number": 3, "description": "A corn cob (cone shape) with radius 2.1 cm and height 20 cm carries 4 grains per cm². Find total grains" },
+      { "example_number": 4, "description": "Find the surface area of a sphere of radius 7 cm" },
+      { "example_number": 5, "description": "Find curved and total surface area of a hemisphere of radius 21 cm" },
+      { "example_number": 6, "description": "A hollow sphere for a motorcycle circus act has diameter 7 m. Find the riding area" },
+      { "example_number": 7, "description": "A hemispherical dome with base circumference 17.6 m needs painting at ₹5 per 100 cm². Find cost" },
+      { "example_number": 8, "description": "Height and slant height of a cone are 21 cm and 28 cm. Find its volume" },
+      { "example_number": 9, "description": "Monica has 551 m² of canvas for a conical tent with base radius 7 m (1 m² wastage). Find volume of tent" },
+      { "example_number": 10, "description": "Find volume of a sphere of radius 11.2 cm" },
+      { "example_number": 11, "description": "A shot-putt (metallic sphere, radius 4.9 cm) has density 7.8 g/cm³. Find its mass" },
+      { "example_number": 12, "description": "A hemispherical bowl has radius 3.5 cm. Find the volume of water it can contain" }
+    ],
+    "exercises": [
+      { "exercise_id": "11.1", "question_count": 8 },
+      { "exercise_id": "11.2", "question_count": 9 },
+      { "exercise_id": "11.3", "question_count": 9 },
+      { "exercise_id": "11.4", "question_count": 10 }
+    ]
+  },
+  {
+    "chapter_number": 12,
+    "chapter_name": "Statistics",
+    "topics": [
+      "12.1 Graphical Representation of Data",
+      "12.1.A Bar Graphs",
+      "12.1.B Histograms",
+      "12.1.C Frequency Polygons",
+      "12.2 Summary"
+    ],
+    "definitions": [
+      "A bar graph is a pictorial representation of data in which bars of uniform width are drawn with equal spacing between them on one axis and the frequency or value on the other",
+      "A histogram is a graphical representation of a grouped frequency distribution with continuous classes, where the area of each rectangle is proportional to the frequency of its class",
+      "A frequency polygon is a graph obtained by joining the mid-points of the upper sides of the rectangles in a histogram",
+      "Class-mark is the mid-point of a class interval, calculated as (Upper limit + Lower limit) / 2",
+      "A frequency distribution is a table showing the distribution of data values across different class intervals"
+    ],
+    "theorems_and_formulas": [
+      "In a histogram, area of each rectangle is proportional to the frequency of that class",
+      "For unequal class widths in a histogram, adjusted frequency density = Frequency / Class width",
+      "Class-mark = (Upper class limit + Lower class limit) / 2"
+    ],
+    "worked_examples": [
+      { "example_number": 1, "description": "Analyse bar graph of 40 students' birth months to find number born in November and month with maximum births" },
+      { "example_number": 2, "description": "Family with monthly income ₹20,000 has expenditure under various heads — draw a bar graph" },
+      { "example_number": 3, "description": "Analyse performance of two sections in maths test using varying-width histogram with class intervals 0-20, 20-30, ..., 70-100" },
+      { "example_number": 4, "description": "Draw a frequency polygon for marks obtained by 51 students using class intervals 0-10, 10-20, ..., 90-100" },
+      { "example_number": 5, "description": "Draw a frequency polygon without constructing histogram for weekly cost of living index data" }
+    ],
+    "exercises": [
+      { "exercise_id": "12.1", "question_count": 9 }
+    ]
+  }
+]

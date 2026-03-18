@@ -1,0 +1,40 @@
+{
+  "chapter_number": 1,
+  "chapter_name": "Number Systems",
+  "topic_section": "1.2",
+  "topic_name": "Irrational Numbers",
+  "hook": {
+    "type": "puzzle",
+    "content": "Can you find a fraction that equals √2? No matter how hard you try, you'll never write √2 as a simple p/q with whole numbers. These 'impossible-to-express' numbers are called irrational numbers, and they're hiding everywhere in mathematics—from the diagonal of a square to the ratio of a circle's circumference to its diameter (π)."
+  },
+  "concept_explanation": {
+    "plain_english": "We've learned that rational numbers can be written as p/q where p and q are integers and q ≠ 0. But not every number fits this pattern. Irrational numbers are numbers that cannot be written in the form p/q—no matter how hard you try. When you write an irrational number as a decimal, something special happens: the digits go on forever, AND the pattern never repeats. For example, √2 ≈ 1.414213562373... has non-terminating, non-repeating digits. Similarly, π ≈ 3.14159265358979... continues without repetition forever. In contrast, a rational number like 1/3 = 0.333... repeats the digit 3, and 1/4 = 0.25 terminates. The key insight is that irrational numbers fill the 'gaps' on the number line that rational numbers leave. Together, rational and irrational numbers form the complete set of real numbers.",
+    "key_points": [
+      "Irrational numbers cannot be expressed as p/q (where p, q are integers and q ≠ 0)",
+      "Irrational numbers have non-terminating, non-repeating decimal expansions",
+      "Common examples: √2, √3, √5, π, e; these appear naturally in geometry and science",
+      "√n is irrational if n is not a perfect square (e.g., √4 = 2 is rational; √5 is irrational)",
+      "Irrational numbers, combined with rationals, form the complete real number system"
+    ]
+  },
+  "ncert_example_walkthrough": {
+    "example_reference": "NCERT Example 3: Locate √2 on the number line",
+    "problem_statement": "Show that √2 is irrational and locate it on a number line.",
+    "solution_steps": [
+      "First, prove √2 is irrational by contradiction: Assume √2 = p/q where p and q have no common factors. Squaring: 2 = p²/q², so p² = 2q². This means p² is even, so p is even. Let p = 2m. Then (2m)² = 2q², giving 4m² = 2q², so q² = 2m². This means q² is even, so q is even. But if both p and q are even, they share a common factor 2—contradiction! Therefore, √2 cannot be rational.",
+      "To locate √2 on a number line: Construct a right triangle with legs of length 1 unit each. By the Pythagorean theorem, the hypotenuse has length √(1² + 1²) = √2 ≈ 1.414.",
+      "Mark the starting point 0 on the number line. Draw a perpendicular of length 1 from 0. Using a compass, measure the hypotenuse (length √2) and arc it onto the number line. The arc intersects at √2, between 1 and 2."
+    ],
+    "final_answer": "√2 is irrational and is located at approximately 1.414 on the number line, between 1 and 1.5."
+  },
+  "common_mistakes": [
+    "Thinking √2 is approximately 1.4 or 1.41, which are rational. Mistake: these are approximations only. √2 itself is exact but irrational—no finite decimal or fraction equals it exactly. Correction: understand that √2 is an exact number that cannot be fully written in decimal form; decimals are only approximations.",
+    "Assuming all surds are irrational (e.g., √4 is surd but equals 2, which is rational). Mistake: √n is irrational only if n is not a perfect square. Correction: check whether the number under the radical is a perfect square (4, 9, 16, 25...). If yes, the result is rational.",
+    "Confusing 'irrational' with 'incorrect' or 'unreasonable.' Mistake: the word 'irrational' in mathematics has a precise definition (cannot be p/q), not the everyday meaning. Correction: irrational numbers are perfectly valid, real, and useful in geometry and physics."
+  ],
+  "summary": [
+    "Irrational numbers cannot be written as fractions p/q with integers p and q.",
+    "They have non-terminating, non-repeating decimal expansions (e.g., √2 = 1.414213562..., π = 3.141592653...).",
+    "Common irrational numbers include square roots of non-perfect-squares (√2, √3, √5) and special constants like π and e."
+  ]
+}

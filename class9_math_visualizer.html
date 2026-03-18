@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Class 9 Maths — Ashvik's Learning Hub</title>
+<style>
+  :root {
+    --bg: #0f1117; --surface: #1a1d2e; --surface2: #252840;
+    --accent: #6c63ff; --accent2: #48bb78; --warn: #ed8936; --danger: #fc8181;
+    --text: #e2e8f0; --muted: #718096; --border: #2d3748;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Segoe UI', system-ui, sans-serif; background: var(--bg); color: var(--text); height: 100vh; display: flex; overflow: hidden; }
+
+  /* SIDEBAR */
+  #sidebar { width: 280px; min-width: 280px; background: var(--surface); border-right: 1px solid var(--border); display: flex; flex-direction: column; overflow: hidden; }
+  #sidebar-header { padding: 20px 16px 12px; border-bottom: 1px solid var(--border); }
+  #sidebar-header h1 { font-size: 16px; font-weight: 700; color: var(--accent); }
+  #sidebar-header p { font-size: 12px; color: var(--muted); margin-top: 2px; }
+  #progress-bar-wrap { margin-top: 10px; background: var(--border); border-radius: 4px; height: 6px; }
+  #progress-bar { height: 6px; border-radius: 4px; background: linear-gradient(90deg, var(--accent), var(--accent2)); width: 0%; transition: width 0.4s; }
+  #progress-label { font-size: 11px; color: var(--muted); margin-top: 4px; }
+  #chapter-list { overflow-y: auto; flex: 1; padding: 8px 0; }
+  .ch-item { padding: 10px 16px; cursor: pointer; border-left: 3px solid transparent; transition: all 0.15s; display: flex; align-items: center; gap: 10px; }
+  .ch-item:hover { background: var(--surface2); }
+  .ch-item.active { border-left-color: var(--accent); background: var(--surface2); }
+  .ch-item.done { border-left-color: var(--accent2); }
+  .ch-num { font-size: 11px; font-weight: 700; color: var(--muted); min-width: 22px; }
+  .ch-name { font-size: 13px; line-height: 1.3; }
+  .ch-badge { margin-left: auto; font-size: 10px; padding: 2px 6px; border-radius: 10px; white-space: nowrap; }
+  .badge-done { background: #1a4a2e; color: var(--accent2); }
+  .badge-active { background: #2d2b5a; color: var(--accent); }
+
+  /* MAIN */
+  #main { flex: 1; display: flex; flex-direction: column; overflow: hidden; }
+  #tabs { display: flex; background: var(--surface); border-bottom: 1px solid var(--border); padding: 0 24px; gap: 4px; }
+  .tab { padding: 14px 20px; font-size: 13px; font-weight: 600; cursor: pointer; border-bottom: 3px solid transparent; color: var(--muted); transition: all 0.15s; white-space: nowrap; }
+  .tab:hover { color: var(--text); }
+  .tab.active { color: var(--accent); border-bottom-color: var(--accent); }
+  .tab.locked { opacity: 0.4; cursor: not-allowed; }
+  #content { flex: 1; overflow-y: auto; padding: 28px 32px; }
+
+  /* WELCOME */
+  #welcome { display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%; text-align: center; }
+  #welcome h2 { font-size: 28px; font-weight: 700; margin-bottom: 12px; }
+  #welcome p { color: var(--muted); font-size: 15px; max-width: 460px; line-height: 1.6; }
+  .start-hint { margin-top: 24px; padding: 12px 20px; background: var(--surface2); border-radius: 8px; font-size: 13px; color: var(--muted); }
+
+  /* PREREQUISITES */
+  .prereq-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 20px; }
+  .prereq-header h2 { font-size: 20px; font-weight: 700; }
+  .btn { padding: 9px 18px; border-radius: 8px; font-size: 13px; font-weight: 600; cursor: pointer; border: none; transition: all 0.15s; }
+  .btn-primary { background: var(--accent); color: white; }
+  .btn-primary:hover { opacity: 0.85; }
+  .btn-outline { background: transparent; color: var(--text); border: 1px solid var(--border); }
+  .btn-outline:hover { background: var(--surface2); }
+  .btn-success { background: var(--accent2); color: #0a2016; }
+  .btn-success:hover { opacity: 0.85; }
+  .prereq-skip-banner { background: #1a2a1a; border: 1px solid #2d5a2d; border-radius: 10px; padding: 14px 18px; margin-bottom: 20px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  .prereq-skip-banner p { font-size: 13px; color: #a0c4a0; line-height: 1.5; }
+  .prereq-section { margin-bottom: 24px; }
+  .prereq-section h3 { font-size: 14px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 12px; }
+  .prereq-card { background: var(--surface2); border-radius: 10px; padding: 14px 16px; margin-bottom: 10px; border-left: 3px solid var(--warn); }
+  .prereq-card.ch9 { border-left-color: var(--accent); }
+  .prereq-card-title { font-size: 14px; font-weight: 600; margin-bottom: 4px; }
+  .prereq-card-reason { font-size: 13px; color: var(--muted); }
+  .prereq-card-class { font-size: 11px; padding: 2px 8px; border-radius: 10px; background: #2d2010; color: var(--warn); margin-bottom: 6px; display: inline-block; }
+  .prereq-card-class.ch9-tag { background: #1e1a40; color: var(--accent); }
+  .key-concepts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+  .concept-tag { background: var(--surface2); border: 1px solid var(--border); border-radius: 6px; padding: 5px 10px; font-size: 12px; color: var(--muted); }
+
+  /* LESSONS */
+  .lesson-nav { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 24px; }
+  .topic-pill { padding: 7px 14px; border-radius: 20px; font-size: 13px; cursor: pointer; border: 1px solid var(--border); color: var(--muted); transition: all 0.15s; }
+  .topic-pill:hover { border-color: var(--accent); color: var(--text); }
+  .topic-pill.active { background: var(--accent); border-color: var(--accent); color: white; }
+  .topic-pill.done { background: #1a3a20; border-color: var(--accent2); color: var(--accent2); }
+  .lesson-card { background: var(--surface); border-radius: 12px; padding: 24px; margin-bottom: 18px; border: 1px solid var(--border); }
+  .lesson-card-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 8px; }
+  .lesson-card h3 { font-size: 17px; font-weight: 700; margin-bottom: 12px; }
+  .lesson-card p, .lesson-card li { font-size: 14px; color: #cbd5e0; line-height: 1.7; }
+  .lesson-card ul, .lesson-card ol { padding-left: 20px; }
+  .lesson-card ul li, .lesson-card ol li { margin-bottom: 6px; }
+  .hook-card { border-left: 4px solid #f6ad55; }
+  .hook-card .lesson-card-label { color: #f6ad55; }
+  .concept-card { border-left: 4px solid var(--accent); }
+  .concept-card .lesson-card-label { color: var(--accent); }
+  .example-card { border-left: 4px solid #4fd1c5; }
+  .example-card .lesson-card-label { color: #4fd1c5; }
+  .mistakes-card { border-left: 4px solid var(--danger); }
+  .mistakes-card .lesson-card-label { color: var(--danger); }
+  .summary-card { border-left: 4px solid var(--accent2); }
+  .summary-card .lesson-card-label { color: var(--accent2); }
+  .step { display: flex; gap: 12px; margin-bottom: 10px; align-items: flex-start; }
+  .step-num { background: var(--accent); color: white; min-width: 24px; height: 24px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700; margin-top: 1px; }
+  .step-text { font-size: 14px; color: #cbd5e0; line-height: 1.6; }
+  .lesson-actions { display: flex; gap: 10px; margin-top: 12px; }
+  #loading-lesson { text-align: center; padding: 60px; color: var(--muted); }
+
+  /* QUIZ */
+  .quiz-setup { text-align: center; padding: 40px 20px; }
+  .quiz-setup h2 { font-size: 22px; font-weight: 700; margin-bottom: 10px; }
+  .quiz-setup p { color: var(--muted); font-size: 14px; margin-bottom: 30px; }
+  .level-selector { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-bottom: 28px; }
+  .level-btn { padding: 14px 22px; border-radius: 10px; cursor: pointer; border: 2px solid var(--border); background: var(--surface2); text-align: center; transition: all 0.15s; min-width: 140px; }
+  .level-btn:hover { border-color: var(--accent); }
+  .level-btn.selected { border-color: var(--accent); background: #1a1740; }
+  .level-btn h4 { font-size: 14px; font-weight: 700; margin-bottom: 4px; }
+  .level-btn p { font-size: 12px; color: var(--muted); }
+  .level-1 h4 { color: var(--accent2); }
+  .level-2 h4 { color: var(--warn); }
+  .level-3 h4 { color: var(--danger); }
+  .mixed h4 { color: var(--accent); }
+  .q-progress { display: flex; align-items: center; gap: 12px; margin-bottom: 24px; }
+  .q-progress-bar { flex: 1; background: var(--border); border-radius: 4px; height: 6px; }
+  .q-progress-fill { height: 6px; border-radius: 4px; background: var(--accent); transition: width 0.3s; }
+  .q-counter { font-size: 13px; color: var(--muted); white-space: nowrap; }
+  .question-card { background: var(--surface); border-radius: 12px; padding: 28px; margin-bottom: 16px; border: 1px solid var(--border); }
+  .q-level-tag { font-size: 11px; font-weight: 700; text-transform: uppercase; margin-bottom: 10px; }
+  .q-level-1 { color: var(--accent2); }
+  .q-level-2 { color: var(--warn); }
+  .q-level-3 { color: var(--danger); }
+  .q-text { font-size: 16px; font-weight: 600; line-height: 1.6; margin-bottom: 20px; }
+  .q-concept { font-size: 12px; color: var(--muted); margin-bottom: 16px; }
+  .reveal-btn { padding: 10px 22px; border-radius: 8px; background: var(--surface2); border: 1px solid var(--border); color: var(--text); cursor: pointer; font-size: 14px; font-weight: 600; transition: all 0.15s; }
+  .reveal-btn:hover { background: var(--accent); border-color: var(--accent); }
+  .answer-reveal { margin-top: 20px; padding-top: 20px; border-top: 1px solid var(--border); display: none; }
+  .answer-reveal.visible { display: block; }
+  .answer-label { font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--accent2); margin-bottom: 8px; }
+  .answer-text { font-size: 15px; font-weight: 600; color: var(--accent2); margin-bottom: 16px; }
+  .solution-steps h4 { font-size: 13px; font-weight: 700; color: var(--muted); margin-bottom: 10px; }
+  .wrong-answers { margin-top: 14px; }
+  .wrong-answers h4 { font-size: 13px; font-weight: 700; color: var(--danger); margin-bottom: 8px; }
+  .wrong-item { background: #2a1010; border-radius: 6px; padding: 10px 12px; margin-bottom: 6px; font-size: 13px; }
+  .wrong-item strong { color: var(--danger); }
+  .quiz-score { text-align: center; padding: 40px 20px; }
+  .score-circle { width: 120px; height: 120px; border-radius: 50%; background: var(--surface2); border: 4px solid var(--accent); display: flex; flex-direction: column; align-items: center; justify-content: center; margin: 0 auto 24px; }
+  .score-num { font-size: 32px; font-weight: 800; color: var(--accent); }
+  .score-total { font-size: 13px; color: var(--muted); }
+  .self-check { display: flex; gap: 10px; margin-top: 16px; justify-content: center; }
+  .check-btn { padding: 8px 16px; border-radius: 8px; cursor: pointer; font-size: 13px; font-weight: 600; border: none; }
+  .check-yes { background: #1a4a2e; color: var(--accent2); }
+  .check-no { background: #4a1a1a; color: var(--danger); }
+
+  /* SCROLLBAR */
+  ::-webkit-scrollbar { width: 6px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+
+  /* SPINNER */
+  .spinner { display: inline-block; width: 20px; height: 20px; border: 2px solid var(--border); border-top-color: var(--accent); border-radius: 50%; animation: spin 0.8s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+</style>
+</head>
+<body>
+
+<!-- SIDEBAR -->
+<div id="sidebar">
+  <div id="sidebar-header">
+    <h1>📐 Class 9 Maths</h1>
+    <p>NCERT | Learn → Test</p>
+    <div id="progress-bar-wrap"><div id="progress-bar"></div></div>
+    <div id="progress-label">0 of 12 chapters done</div>
+  </div>
+  <div id="chapter-list"></div>
+</div>
+
+<!-- MAIN -->
+<div id="main">
+  <div id="tabs">
+    <div class="tab active" id="tab-prereq" onclick="switchTab('prereq')">📋 Prerequisites</div>
+    <div class="tab" id="tab-learn" onclick="switchTab('learn')">📖 Learn</div>
+    <div class="tab" id="tab-test" onclick="switchTab('test')">🎯 Test</div>
+  </div>
+  <div id="content">
+    <div id="welcome">
+      <h2>Welcome, Ashvik! 👋</h2>
+      <p>Pick a chapter from the left to start. Each chapter walks you through prerequisites → lessons → a quiz.</p>
+      <div class="start-hint">← Click any chapter to begin</div>
+    </div>
+  </div>
+</div>
+
+<script>
+// ─── DATA CONFIG ────────────────────────────────────────────────────────────
+const CHAPTERS = [
+  { num: 1,  name: "Number Systems",                  folder: "chapter_01_number_systems",               topics: ["1.2_irrational_numbers","1.3_real_numbers_decimal_expansions","1.4_operations_on_real_numbers","1.5_laws_of_exponents"] },
+  { num: 2,  name: "Polynomials",                     folder: "chapter_02_polynomials",                  topics: ["2.2_polynomials_in_one_variable","2.3_zeroes_of_polynomial","2.4_factorisation_of_polynomials","2.5_algebraic_identities"] },
+  { num: 3,  name: "Coordinate Geometry",             folder: "chapter_03_coordinate_geometry",          topics: ["3.2_cartesian_system"] },
+  { num: 4,  name: "Linear Equations in Two Vars",    folder: "chapter_04_linear_equations_two_variables",topics: ["4.2_linear_equations","4.3_solution_of_linear_equation"] },
+  { num: 5,  name: "Introduction to Euclid's Geometry",folder: "chapter_05_euclids_geometry",            topics: ["5.2_euclids_definitions_axioms_postulates"] },
+  { num: 6,  name: "Lines and Angles",                folder: "chapter_06_lines_and_angles",             topics: ["6.2_basic_terms_and_definitions","6.3_intersecting_and_non_intersecting_lines","6.4_pairs_of_angles","6.5_lines_parallel_to_same_line"] },
+  { num: 7,  name: "Triangles",                       folder: "chapter_07_triangles",                    topics: ["7.2_congruence_of_triangles","7.3_criteria_for_congruence","7.4_properties_of_triangle","7.5_more_criteria_for_congruence"] },
+  { num: 8,  name: "Quadrilaterals",                  folder: "chapter_08_quadrilaterals",               topics: ["8.1_properties_of_parallelogram","8.2_midpoint_theorem"] },
+  { num: 9,  name: "Circles",                         folder: "chapter_09_circles",                      topics: ["9.1_angle_subtended_by_chord","9.2_perpendicular_from_centre_to_chord","9.3_equal_chords_distances","9.4_angle_subtended_by_arc","9.5_cyclic_quadrilaterals"] },
+  { num: 10, name: "Heron's Formula",                 folder: "chapter_10_herons_formula",               topics: ["10.1_herons_formula"] },
+  { num: 11, name: "Surface Areas and Volumes",       folder: "chapter_11_surface_areas_and_volumes",    topics: ["11.1_surface_area_cone","11.2_surface_area_sphere","11.3_volume_cone","11.4_volume_sphere"] },
+  { num: 12, name: "Statistics",                      folder: "chapter_12_statistics",                   topics: ["12.1.A_bar_graphs","12.1.B_histograms","12.1.C_frequency_polygons"] }
+];
+
+// ─── STATE ──────────────────────────────────────────────────────────────────
+const state = {
+  activeChapter: null,
+  activeTab: 'prereq',
+  prereqSkipped: {},
+  lessonData: {},        // cache: "ch_folder/topic" → JSON
+  prereqData: null,      // prerequisite graph JSON
+  questionData: {},      // cache: ch_folder → questions array
+  doneLessons: {},       // "folder/topic" → true
+  doneChapters: {},      // folder → true
+  quiz: { questions: [], idx: 0, scores: {}, level: null, revealed: {} }
+};
+
+// ─── INIT ────────────────────────────────────────────────────────────────────
+buildSidebar();
+
+function buildSidebar() {
+  const list = document.getElementById('chapter-list');
+  list.innerHTML = CHAPTERS.map(ch => `
+    <div class="ch-item ${state.doneChapters[ch.folder] ? 'done' : ''}" id="ch-item-${ch.num}" onclick="selectChapter(${ch.num})">
+      <span class="ch-num">${String(ch.num).padStart(2,'0')}</span>
+      <span class="ch-name">${ch.name}</span>
+      ${state.doneChapters[ch.folder] ? '<span class="ch-badge badge-done">Done</span>' : ''}
+    </div>
+  `).join('');
+}
+
+function updateProgress() {
+  const done = Object.keys(state.doneChapters).length;
+  document.getElementById('progress-bar').style.width = (done/12*100)+'%';
+  document.getElementById('progress-label').textContent = `${done} of 12 chapters done`;
+}
+
+// ─── CHAPTER SELECT ──────────────────────────────────────────────────────────
+function selectChapter(num) {
+  state.activeChapter = CHAPTERS.find(c => c.num === num);
+  document.querySelectorAll('.ch-item').forEach(el => el.classList.remove('active'));
+  document.getElementById(`ch-item-${num}`).classList.add('active');
+  switchTab('prereq');
+}
+
+// ─── TABS ────────────────────────────────────────────────────────────────────
+function switchTab(tab) {
+  if (!state.activeChapter && tab !== 'prereq') return;
+  state.activeTab = tab;
+  document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+  document.getElementById(`tab-${tab}`).classList.add('active');
+
+  if (!state.activeChapter) {
+    document.getElementById('content').innerHTML = `
+      <div id="welcome">
+        <h2>Welcome, Ashvik! 👋</h2>
+        <p>Pick a chapter from the left to start. Each chapter walks you through prerequisites → lessons → a quiz.</p>
+        <div class="start-hint">← Click any chapter to begin</div>
+      </div>`;
+    return;
+  }
+
+  if (tab === 'prereq') renderPrereq();
+  else if (tab === 'learn') renderLearn();
+  else if (tab === 'test') renderTestSetup();
+}
+
+// ─── PREREQUISITES ───────────────────────────────────────────────────────────
+async function renderPrereq() {
+  const ch = state.activeChapter;
+  const content = document.getElementById('content');
+  content.innerHTML = `<div style="text-align:center;padding:60px"><div class="spinner"></div><p style="margin-top:12px;color:var(--muted)">Loading prerequisites…</p></div>`;
+
+  if (!state.prereqData) {
+    try {
+      const r = await fetch('knowledge_base/class9_maths_prerequisite_graph.json');
+      state.prereqData = await r.json();
+    } catch(e) {
+      content.innerHTML = `<div style="padding:40px;color:var(--danger)">⚠️ Could not load prerequisite data. Make sure you're running a local server from the AITeacherEvaluator directory.<br><br><code>cd /path/to/AITeacherEvaluator && python3 -m http.server 8080</code></div>`;
+      return;
+    }
+  }
+
+  const graph = state.prereqData.prerequisite_graph.find(g => g.chapter_number === ch.num);
+  if (!graph) { content.innerHTML = `<p style="color:var(--muted)">No prerequisite data found.</p>`; return; }
+
+  const skipped = state.prereqSkipped[ch.folder];
+  content.innerHTML = `
+    <div class="prereq-header">
+      <div>
+        <h2>Chapter ${ch.num}: ${ch.name}</h2>
+        <p style="color:var(--muted);font-size:13px;margin-top:4px">Review these before diving in — or skip if you're confident</p>
+      </div>
+      <button class="btn btn-primary" onclick="switchTab('learn')">Start Lessons →</button>
+    </div>
+
+    ${!skipped ? `
+    <div class="prereq-skip-banner">
+      <p>Already know the basics? <strong style="color:var(--accent2)">Skip prerequisites</strong> and jump straight to the lessons.</p>
+      <button class="btn btn-outline" onclick="skipPrereq()">Skip All</button>
+    </div>` : `
+    <div class="prereq-skip-banner" style="background:#1a1a2a;border-color:#2d2b5a">
+      <p style="color:var(--muted)">✓ Prerequisites skipped — you chose to go straight to lessons.</p>
+      <button class="btn btn-outline" onclick="unskipPrereq()">Show anyway</button>
+    </div>`}
+
+    ${!skipped ? `
+    <div class="prereq-section">
+      <h3>From Classes 6, 7 &amp; 8</h3>
+      ${graph.prior_class_prerequisites.length ? graph.prior_class_prerequisites.map(p => `
+        <div class="prereq-card">
+          <span class="prereq-card-class">Class ${p.class}</span>
+          <div class="prereq-card-title">${p.chapter_name}</div>
+          <div class="prereq-card-reason">${p.reason}</div>
+        </div>`).join('') : '<p style="color:var(--muted);font-size:13px">No prior-class prerequisites.</p>'}
+    </div>
+
+    ${graph.class9_prerequisites.length ? `
+    <div class="prereq-section">
+      <h3>From Earlier Class 9 Chapters</h3>
+      ${graph.class9_prerequisites.map(p => `
+        <div class="prereq-card ch9">
+          <span class="prereq-card-class ch9-tag">Chapter ${p.chapter_number}</span>
+          <div class="prereq-card-title">${p.chapter_name}</div>
+          <div class="prereq-card-reason">${p.reason}</div>
+        </div>`).join('')}
+    </div>` : ''}
+
+    <div class="prereq-section">
+      <h3>Key Concepts You Need</h3>
+      <div class="key-concepts">
+        ${graph.key_concepts_needed.map(c => `<span class="concept-tag">${c}</span>`).join('')}
+      </div>
+    </div>
+
+    <div style="margin-top:24px">
+      <button class="btn btn-success" onclick="switchTab('learn')">✓ Got it — Start Lessons</button>
+    </div>
+    ` : ''}
+  `;
+}
+
+function skipPrereq() {
+  state.prereqSkipped[state.activeChapter.folder] = true;
+  renderPrereq();
+}
+function unskipPrereq() {
+  delete state.prereqSkipped[state.activeChapter.folder];
+  renderPrereq();
+}
+
+// ─── LESSONS ─────────────────────────────────────────────────────────────────
+async function renderLearn(topicIdx = 0) {
+  const ch = state.activeChapter;
+  const topics = ch.topics;
+  const content = document.getElementById('content');
+
+  content.innerHTML = `
+    <div style="margin-bottom:20px">
+      <h2 style="font-size:20px;font-weight:700;margin-bottom:6px">Chapter ${ch.num}: ${ch.name}</h2>
+      <div class="lesson-nav">
+        ${topics.map((t,i) => {
+          const key = `${ch.folder}/${t}`;
+          const done = state.doneLessons[key];
+          const label = t.split('_').slice(0,2).join(' ').replace(/_/g,' ');
+          return `<div class="topic-pill ${done?'done':''} ${i===topicIdx?'active':''}" onclick="renderLearn(${i})">${label}</div>`;
+        }).join('')}
+      </div>
+    </div>
+    <div id="lesson-body"><div class="spinner" style="margin:60px auto;display:block"></div></div>
+  `;
+
+  const topic = topics[topicIdx];
+  const cacheKey = `${ch.folder}/${topic}`;
+
+  let data = state.lessonData[cacheKey];
+  if (!data) {
+    try {
+      const r = await fetch(`lessons/class9/mathematics/${ch.folder}/${topic}.json`);
+      data = await r.json();
+      state.lessonData[cacheKey] = data;
+    } catch(e) {
+      document.getElementById('lesson-body').innerHTML = `<p style="color:var(--danger)">⚠️ Could not load lesson: ${topic}.json</p>`;
+      return;
+    }
+  }
+
+  const topicName = data.topic_name || topic.replace(/_/g,' ');
+  const isLast = topicIdx === topics.length - 1;
+
+  document.getElementById('lesson-body').innerHTML = `
+    <h3 style="font-size:18px;font-weight:700;margin-bottom:20px">${data.topic_section || ''} ${topicName}</h3>
+
+    <div class="lesson-card hook-card">
+      <div class="lesson-card-label">🎯 Hook</div>
+      <p>${data.hook?.content || ''}</p>
+    </div>
+
+    <div class="lesson-card concept-card">
+      <div class="lesson-card-label">💡 Concept Explanation</div>
+      <p style="margin-bottom:12px">${data.concept_explanation?.plain_english || ''}</p>
+      ${data.concept_explanation?.key_points?.length ? `<ul>${data.concept_explanation.key_points.map(k=>`<li>${k}</li>`).join('')}</ul>` : ''}
+    </div>
+
+    <div class="lesson-card example-card">
+      <div class="lesson-card-label">📝 NCERT Example Walkthrough</div>
+      <div style="margin-bottom:10px"><strong style="font-size:13px;color:#4fd1c5">${data.ncert_example_walkthrough?.example_reference || 'Example'}</strong></div>
+      <p style="margin-bottom:14px">${data.ncert_example_walkthrough?.problem_statement || ''}</p>
+      <div>
+        ${(data.ncert_example_walkthrough?.solution_steps || []).map((s,i)=>`
+          <div class="step">
+            <span class="step-num">${i+1}</span>
+            <span class="step-text">${s}</span>
+          </div>`).join('')}
+      </div>
+      ${data.ncert_example_walkthrough?.final_answer ? `<div style="margin-top:12px;padding:10px 14px;background:#0a2a2a;border-radius:8px;border-left:3px solid #4fd1c5"><strong style="color:#4fd1c5">Answer: </strong><span>${data.ncert_example_walkthrough.final_answer}</span></div>` : ''}
+    </div>
+
+    <div class="lesson-card mistakes-card">
+      <div class="lesson-card-label">⚠️ Common Mistakes</div>
+      <ul>
+        ${(data.common_mistakes || []).map(m=>`<li style="margin-bottom:8px">${m}</li>`).join('')}
+      </ul>
+    </div>
+
+    <div class="lesson-card summary-card">
+      <div class="lesson-card-label">✅ Summary</div>
+      <ul>
+        ${(data.summary || []).map(s=>`<li style="margin-bottom:6px">${s}</li>`).join('')}
+      </ul>
+    </div>
+
+    <div class="lesson-actions">
+      ${topicIdx > 0 ? `<button class="btn btn-outline" onclick="renderLearn(${topicIdx-1})">← Previous</button>` : ''}
+      <button class="btn btn-success" onclick="markTopicDone(${topicIdx})">${state.doneLessons[cacheKey] ? '✓ Done' : 'Mark as Done'}</button>
+      ${!isLast ? `<button class="btn btn-primary" onclick="renderLearn(${topicIdx+1})">Next Topic →</button>` :
+                  `<button class="btn btn-primary" onclick="switchTab('test')">Take the Test →</button>`}
+    </div>
+  `;
+}
+
+function markTopicDone(topicIdx) {
+  const ch = state.activeChapter;
+  const key = `${ch.folder}/${ch.topics[topicIdx]}`;
+  state.doneLessons[key] = true;
+  // Mark chapter done if all topics done
+  if (ch.topics.every(t => state.doneLessons[`${ch.folder}/${t}`])) {
+    state.doneChapters[ch.folder] = true;
+    buildSidebar();
+    updateProgress();
+    document.getElementById(`ch-item-${ch.num}`).classList.add('active');
+  }
+  renderLearn(topicIdx);
+}
+
+// ─── TEST ────────────────────────────────────────────────────────────────────
+function renderTestSetup() {
+  const ch = state.activeChapter;
+  document.getElementById('content').innerHTML = `
+    <div class="quiz-setup">
+      <h2>Test: ${ch.name}</h2>
+      <p>Choose a difficulty level. You'll get 10 questions and see the solution after each.</p>
+      <div class="level-selector">
+        <div class="level-btn level-1" onclick="selectLevel(1)">
+          <h4>Level 1 — Recall</h4>
+          <p>Definitions &amp; formulas</p>
+        </div>
+        <div class="level-btn level-2" onclick="selectLevel(2)">
+          <h4>Level 2 — Application</h4>
+          <p>Multi-step NCERT problems</p>
+        </div>
+        <div class="level-btn level-3" onclick="selectLevel(3)">
+          <h4>Level 3 — Challenge</h4>
+          <p>Proofs &amp; unfamiliar contexts</p>
+        </div>
+        <div class="level-btn mixed" onclick="selectLevel(0)">
+          <h4>Mixed</h4>
+          <p>3+4+3 from all levels</p>
+        </div>
+      </div>
+      <p style="color:var(--muted);font-size:13px">Select a level above to begin</p>
+    </div>
+  `;
+}
+
+async function selectLevel(level) {
+  const ch = state.activeChapter;
+  document.querySelectorAll('.level-btn').forEach(b => b.classList.remove('selected'));
+  event.currentTarget.classList.add('selected');
+
+  // Load questions
+  let qs = state.questionData[ch.folder];
+  if (!qs) {
+    try {
+      const r = await fetch(`question_bank/class9/maths/${ch.folder}/questions.json`);
+      const d = await r.json();
+      qs = d.questions;
+      state.questionData[ch.folder] = qs;
+    } catch(e) {
+      document.getElementById('content').innerHTML = `<p style="color:var(--danger);padding:40px">⚠️ Could not load question bank for this chapter.</p>`;
+      return;
+    }
+  }
+
+  let selected;
+  if (level === 0) {
+    // Mixed: 3 from L1, 4 from L2, 3 from L3
+    const pick = (lvl, n) => shuffle(qs.filter(q => q.level === lvl)).slice(0, n);
+    selected = [...pick(1,3), ...pick(2,4), ...pick(3,3)];
+  } else {
+    selected = shuffle(qs.filter(q => q.level === level)).slice(0, 10);
+  }
+
+  state.quiz = { questions: selected, idx: 0, scores: {}, level, revealed: {} };
+  renderQuestion();
+}
+
+function shuffle(arr) {
+  const a = [...arr];
+  for (let i = a.length-1; i > 0; i--) {
+    const j = Math.floor(Math.random()*(i+1));
+    [a[i],a[j]] = [a[j],a[i]];
+  }
+  return a;
+}
+
+function renderQuestion() {
+  const { questions, idx } = state.quiz;
+  if (idx >= questions.length) { renderScore(); return; }
+
+  const q = questions[idx];
+  const levelColors = { 1: 'q-level-1', 2: 'q-level-2', 3: 'q-level-3' };
+  const levelNames = { 1: 'Level 1 — Recall', 2: 'Level 2 — Application', 3: 'Level 3 — Challenge' };
+  const revealed = state.quiz.revealed[idx];
+  const pct = Math.round((idx / questions.length) * 100);
+
+  document.getElementById('content').innerHTML = `
+    <div class="q-progress">
+      <div class="q-progress-bar"><div class="q-progress-fill" style="width:${pct}%"></div></div>
+      <span class="q-counter">Q${idx+1} / ${questions.length}</span>
+    </div>
+
+    <div class="question-card">
+      <div class="q-level-tag ${levelColors[q.level]}">${levelNames[q.level]}</div>
+      <div class="q-text">${q.question_text}</div>
+      <div class="q-concept">Tests: ${q.concept_tested} &nbsp;|&nbsp; ${q.ncert_exercise_alignment}</div>
+
+      ${!revealed ? `<button class="reveal-btn" onclick="revealAnswer()">Reveal Answer & Solution</button>` : ''}
+
+      <div class="answer-reveal ${revealed ? 'visible' : ''}">
+        <div class="answer-label">Answer</div>
+        <div class="answer-text">${q.answer}</div>
+
+        <div class="solution-steps">
+          <h4>Step-by-step Solution</h4>
+          ${(q.step_by_step_solution || []).map((s,i)=>`
+            <div class="step">
+              <span class="step-num">${i+1}</span>
+              <span class="step-text">${s}</span>
+            </div>`).join('')}
+        </div>
+
+        ${(q.common_wrong_answers?.length) ? `
+        <div class="wrong-answers">
+          <h4>Common Wrong Answers</h4>
+          ${q.common_wrong_answers.map(w=>`
+            <div class="wrong-item">
+              <strong>✗ ${w.wrong_answer}</strong><br>
+              <span style="color:var(--muted);font-size:12px">Why students pick this: ${w.reason}</span>
+            </div>`).join('')}
+        </div>` : ''}
+
+        <div style="margin-top:20px">
+          <p style="color:var(--muted);font-size:13px;margin-bottom:8px">Did you get it right?</p>
+          <div class="self-check">
+            <button class="check-btn check-yes" onclick="markAnswer(true)">✓ Got it right</button>
+            <button class="check-btn check-no" onclick="markAnswer(false)">✗ Got it wrong</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  `;
+}
+
+function revealAnswer() {
+  state.quiz.revealed[state.quiz.idx] = true;
+  renderQuestion();
+}
+
+function markAnswer(correct) {
+  state.quiz.scores[state.quiz.idx] = correct;
+  state.quiz.idx++;
+  renderQuestion();
+}
+
+function renderScore() {
+  const { questions, scores } = state.quiz;
+  const correct = Object.values(scores).filter(Boolean).length;
+  const pct = Math.round(correct / questions.length * 100);
+  const grade = pct >= 80 ? { label: 'Excellent!', color: 'var(--accent2)' } :
+                pct >= 60 ? { label: 'Good Job!', color: 'var(--warn)' } :
+                            { label: 'Keep Practising', color: 'var(--danger)' };
+
+  document.getElementById('content').innerHTML = `
+    <div class="quiz-score">
+      <div class="score-circle">
+        <div class="score-num">${correct}/${questions.length}</div>
+        <div class="score-total">${pct}%</div>
+      </div>
+      <h2 style="font-size:22px;margin-bottom:8px;color:${grade.color}">${grade.label}</h2>
+      <p style="color:var(--muted);margin-bottom:28px">${correct} correct out of ${questions.length} questions</p>
+      <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+        <button class="btn btn-outline" onclick="renderTestSetup()">Try Again</button>
+        <button class="btn btn-primary" onclick="nextChapter()">Next Chapter →</button>
+      </div>
+    </div>
+  `;
+}
+
+function nextChapter() {
+  const curr = state.activeChapter.num;
+  if (curr < 12) selectChapter(curr + 1);
+}
+</script>
+</body>
+</html>

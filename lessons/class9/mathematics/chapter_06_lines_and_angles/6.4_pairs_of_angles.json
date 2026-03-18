@@ -1,0 +1,44 @@
+{
+  "chapter_number": 6,
+  "chapter_name": "Lines and Angles",
+  "topic_section": "6.4",
+  "topic_name": "Pairs of Angles",
+  "hook": {
+    "type": "puzzle",
+    "content": "Imagine two lines crossing like an 'X'. The angles across from each other (opposite corners) look equal—but are they? And the angles next to each other (adjacent) sum to how much? These patterns aren't accidental; they're guaranteed by the rules of geometry. Let's uncover them."
+  },
+  "concept_explanation": {
+    "plain_english": "When two lines intersect, they create four angles. These angles have special relationships. Adjacent angles (those next to each other) always sum to 180°—this is because together they form a straight line. This rule is formalized as the Linear Pair Axiom: if a ray sits on a line, the two angles on either side of the ray sum to 180°.\n\nThe angles that are across from each other—called vertically opposite angles—are always equal. Why? Because both pairs of adjacent angles sum to 180°, and simple algebra tells us the opposite angles must be equal. This relationship is so important it's called Theorem 6.1: Vertically Opposite Angles are Equal.\n\nThese two rules—adjacent angles sum to 180°, opposite angles are equal—unlock the ability to find unknown angles. If you know one angle where two lines cross, you can find all four. If two lines are cut by a third line (called a transversal), even more angle relationships appear, but they all flow from these fundamental principles.",
+    "key_points": [
+      "Linear Pair Axiom (6.1): When a ray lies on a line, the adjacent angles on either side sum to 180° (supplementary)",
+      "Two adjacent angles with a common vertex and whose other sides form a straight line are called a linear pair",
+      "Theorem 6.1: Vertically opposite angles are equal (when two lines intersect, opposite angles have the same measure)",
+      "These relationships allow us to find all four angles at an intersection if we know just one angle",
+      "The converse of the Linear Pair Axiom (6.2) is also true: if two adjacent angles sum to 180°, their outer sides form a straight line"
+    ]
+  },
+  "ncert_example_walkthrough": {
+    "example_reference": "NCERT Example 1 (Modified)",
+    "problem_statement": "Lines PQ and RS intersect at point O. The ratio ∠POR : ∠ROQ = 5 : 7. Find all four angles.",
+    "solution_steps": [
+      "Let ∠POR = 5x and ∠ROQ = 7x (using the given ratio)",
+      "Since ∠POR and ∠ROQ form a linear pair (they're adjacent and their non-common sides form line PQ), they sum to 180°",
+      "Set up the equation: 5x + 7x = 180°, which gives 12x = 180°, so x = 15°",
+      "Therefore ∠POR = 5(15°) = 75° and ∠ROQ = 7(15°) = 105°",
+      "Using vertically opposite angles: ∠QOS = ∠POR = 75° and ∠SOP = ∠ROQ = 105°",
+      "Verify: 75° + 105° = 180° ✓ and opposite angles are equal ✓"
+    ],
+    "final_answer": "∠POR = 75°, ∠ROQ = 105°, ∠QOS = 75°, ∠SOP = 105°"
+  },
+  "common_mistakes": [
+    "Confusing adjacent angles with vertically opposite: adjacent angles sum to 180°, while opposite angles are equal. If you add opposite angles, you get 180° only because each is supplementary to its adjacent angle.",
+    "Forgetting that a linear pair must be adjacent AND supplementary: two angles that sum to 180° aren't a linear pair unless they also share a vertex and one side, with their other sides forming a line.",
+    "Assuming all angle pairs at an intersection have a special relationship: only adjacent (linear pair) and opposite angles have guaranteed relationships. Unrelated angle pairs have no fixed relationship."
+  ],
+  "summary": [
+    "The Linear Pair Axiom: adjacent angles on a straight line sum to 180° (supplementary)",
+    "Theorem 6.1: vertically opposite angles (formed when two lines intersect) are equal in measure",
+    "These two facts together mean that at any intersection, knowing one angle lets you find all others",
+    "The converse axiom confirms that if two adjacent angles sum to 180°, their outer sides must form a straight line"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "chapter_number": 7,
+  "chapter_name": "Triangles",
+  "topic_section": "7.5",
+  "topic_name": "Some More Criteria for Congruence",
+  "hook": {
+    "type": "real_world_example",
+    "content": "In construction, when workers align two structures from opposite sides of a line (like a fence or boundary), they often place equal markers at equal distances. By the symmetry of the situation, they know the two structures are congruent—aligned perfectly—without checking every dimension. This is the power of SSS and RHS criteria: sometimes, checking just sides (not angles) is enough."
+  },
+  "concept_explanation": {
+    "plain_english": "Theorem 7.4 (SSS congruence) states that if all three sides of one triangle equal the corresponding sides of another, the triangles are congruent. This might seem obvious, but it's actually profound: you don't need to measure any angles. The sides alone determine the shape. Imagine three rigid rods joined at the ends—once you fix the three lengths, the triangle is rigid and fully determined. No other triangle with those three side lengths can have a different shape or size.\n\nTheorem 7.5 introduces RHS (Right angle-Hypotenuse-Side) congruence, specific to right triangles. In a right triangle, the longest side is the hypotenuse (opposite the right angle). If two right triangles have the same hypotenuse and one other corresponding side equal, they're congruent. This is special because in right triangles, the Pythagorean theorem links the sides so strongly that two sides determine the third. Thus, RHS is a powerful shortcut for right triangles.\n\nThese criteria expand our toolkit: SAS, ASA, AAS work with angle information; SSS uses only sides; RHS combines the right angle's special property with side information. Together, they cover virtually every triangle scenario.",
+    "key_points": [
+      "Theorem 7.4 (SSS): If all three sides of one triangle equal the corresponding sides of another, the triangles are congruent",
+      "Theorem 7.5 (RHS): For right triangles, if the hypotenuse and one other side of one right triangle equal the corresponding parts of another, the triangles are congruent",
+      "SSS proves congruence using only side lengths; no angle measurement needed. The sides alone determine the shape.",
+      "RHS applies only to right triangles; the right angle is essential. It uses hypotenuse + one leg as the criteria.",
+      "Combined with SAS, ASA, and AAS, these five criteria cover all practical triangle congruence problems"
+    ]
+  },
+  "ncert_example_walkthrough": {
+    "example_reference": "NCERT Example 7 (Representative)",
+    "problem_statement": "Points P and Q are equidistant from points A and B on opposite sides of line AB. Prove that line PQ is the perpendicular bisector of AB.",
+    "solution_steps": [
+      "Let M be the intersection point of line PQ and segment AB",
+      "Given: PA = PB (P is equidistant from A and B) and QA = QB (Q is equidistant from A and B)",
+      "In triangle PAQ and triangle PBQ: PA = PB (given), PQ = PQ (common side), QA = QB (given)",
+      "By SSS congruence: △PAQ ≅ △PBQ",
+      "By CPCT: ∠APQ = ∠BPQ and ∠AQP = ∠BQP, which means PQ bisects angles ∠APB and ∠AQB",
+      "In triangle PAM and triangle PBM: PA = PB (given), ∠APM = ∠BPM (from CPCT above), and PM = PM (common)",
+      "By SAS: △PAM ≅ △PBM, so AM = BM and ∠PMA = ∠PMB",
+      "Since ∠PMA + ∠PMB = 180° and they're equal, each is 90°. Thus PQ ⊥ AB and bisects it.",
+      "Therefore, PQ is the perpendicular bisector of AB"
+    ],
+    "final_answer": "PQ is the perpendicular bisector of AB, proven using SSS congruence to establish equidistance properties, then SAS to confirm perpendicularity and bisection"
+  },
+  "common_mistakes": [
+    "Thinking RHS applies to all triangles: RHS is only for right triangles. For acute or obtuse triangles, use SSS, SAS, ASA, or AAS instead. The right angle is essential to RHS.",
+    "Assuming SSS requires checking all combinations of sides: SSS simply means all three sides of one triangle equal the corresponding three sides of the other. Order matters only in specifying correspondence, but once you've identified which sides correspond, checking these three pairs is sufficient.",
+    "Forgetting that hypotenuse is the longest side in RHS: in RHS, the hypotenuse is the side opposite the right angle (the longest side). Make sure you're using the correct side, not just any long side."
+  ],
+  "summary": [
+    "Theorem 7.4 (SSS): Three matching side lengths guarantee congruence; no angles need to be equal",
+    "Theorem 7.5 (RHS): For right triangles, matching hypotenuse and one other leg guarantee congruence",
+    "SSS is powerful because sides alone determine shape; RHS is powerful because the right angle constrains the triangle so much that two sides suffice",
+    "Five congruence criteria total: SAS, ASA, AAS, SSS, and RHS. Combined, they solve virtually all triangle congruence problems"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "chapter_number": 2,
+  "chapter_name": "Polynomials",
+  "topic_section": "2.2",
+  "topic_name": "Polynomials in One Variable",
+  "hook": {
+    "type": "real_world_example",
+    "content": "When an engineer designs a bridge, they use formulas like h(t) = -5t² + 20t + 10 to describe how the bridge moves under load over time t. When a biologist models population growth, they use equations like P(n) = 100 + 50n. These mathematical expressions—built from powers of a single variable—are polynomials. They're the building blocks of algebra, and mastering them unlocks the ability to model real-world phenomena."
+  },
+  "concept_explanation": {
+    "plain_english": "A polynomial in one variable is an algebraic expression built from a variable (usually x) using only addition, subtraction, and multiplication by constants. The standard form is: aₙxⁿ + aₙ₋₁xⁿ⁻¹ + ... + a₁x + a₀, where aᵢ are real numbers (called coefficients) and n is a non-negative integer. The degree of a polynomial is the highest power of the variable that appears with a non-zero coefficient. For example, 3x² + 2x + 5 has degree 2 (a quadratic), and 2x has degree 1 (linear). A polynomial with just one term, like 4x³, is a monomial; two terms like x² + 1 form a binomial; three terms like x³ + 2x + 1 form a trinomial. Special cases include: a constant like 7 (degree 0, a zero-degree polynomial) and the zero polynomial (all coefficients are 0). When we 'evaluate' a polynomial at a specific value, we substitute that value for x and calculate the result. For instance, if p(x) = x² + 3x + 2, then p(2) = 2² + 3(2) + 2 = 4 + 6 + 2 = 12.",
+    "key_points": [
+      "A polynomial in x is a sum of terms of the form aₖxᵏ, where aₖ is a real coefficient and k is a non-negative integer",
+      "Degree of a polynomial: the highest power of x with a non-zero coefficient (e.g., degree of x³ + 2x + 1 is 3)",
+      "Classification: monomial (1 term), binomial (2 terms), trinomial (3 terms)",
+      "Linear polynomial: degree 1 (e.g., 2x + 3)",
+      "Quadratic polynomial: degree 2 (e.g., x² + 4x + 4)",
+      "Cubic polynomial: degree 3 (e.g., x³ - 1)",
+      "p(a) denotes evaluating polynomial p at x = a; substitute a for x and calculate the numerical result"
+    ]
+  },
+  "ncert_example_walkthrough": {
+    "example_reference": "NCERT Example 1 & 2: Identify polynomial degree and evaluate at given values",
+    "problem_statement": "Find the degree of each polynomial: (i) 5x³ + 4x² - 3x + 7, (ii) 4 - y², (iii) 5t - √3. Then evaluate p(x) = 3x² + 2x + 1 at x = 2 and x = -1.",
+    "solution_steps": [
+      "For (i) 5x³ + 4x² - 3x + 7: The highest power of x is 3 (from the term 5x³), so the degree is 3. This is a cubic polynomial.",
+      "For (ii) 4 - y²: Rewrite as -y² + 4. The highest power of y is 2 (from -y²), so the degree is 2. This is a quadratic polynomial.",
+      "For (iii) 5t - √3: The highest power of t is 1 (from 5t), so the degree is 1. This is a linear polynomial.",
+      "Evaluate p(x) = 3x² + 2x + 1 at x = 2: Substitute x = 2 into the expression:\np(2) = 3(2)² + 2(2) + 1 = 3(4) + 4 + 1 = 12 + 4 + 1 = 17",
+      "Evaluate p(x) = 3x² + 2x + 1 at x = -1: Substitute x = -1:\np(-1) = 3(-1)² + 2(-1) + 1 = 3(1) - 2 + 1 = 3 - 2 + 1 = 2"
+    ],
+    "final_answer": "(i) Degree 3, cubic. (ii) Degree 2, quadratic. (iii) Degree 1, linear. p(2) = 17, p(-1) = 2."
+  },
+  "common_mistakes": [
+    "Counting terms instead of identifying the highest power. Mistake: saying the degree of x³ + 2x + 1 is 3 because there are 3 terms. Correction: degree is determined by the highest exponent, not the number of terms. This polynomial has degree 3 (and 3 terms, but that's coincidental). The polynomial x + 2 has degree 1 but 2 terms.",
+    "Forgetting the leading coefficient affects classification, not degree. Mistake: saying -x² + 5 is not a quadratic because the leading coefficient is negative. Correction: the degree is still 2 regardless of the sign. -x² + 5 is a quadratic polynomial.",
+    "Errors in substitution when evaluating. Mistake: when finding p(-2) for p(x) = x² + 3x, writing -2² + 3(-2) = -4 - 6 = -10. Correction: (-2)² = 4, not -4. The correct calculation is p(-2) = (-2)² + 3(-2) = 4 - 6 = -2."
+  ],
+  "summary": [
+    "A polynomial is a sum of terms, each with a variable raised to a non-negative integer power and multiplied by a coefficient.",
+    "The degree of a polynomial is the highest exponent of the variable (with a non-zero coefficient).",
+    "Use p(a) notation to evaluate a polynomial: substitute the value for the variable and calculate.",
+    "Classify polynomials by degree (linear, quadratic, cubic, etc.) or by the number of terms (monomial, binomial, trinomial)."
+  ]
+}

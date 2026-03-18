@@ -1,0 +1,44 @@
+{
+  "chapter_number": 7,
+  "chapter_name": "Triangles",
+  "topic_section": "7.2",
+  "topic_name": "Congruence of Triangles",
+  "hook": {
+    "type": "real_world_example",
+    "content": "When a manufacturer stamps out metal parts, each piece should be identical—same size, same shape. Two triangles that match perfectly in every way are called congruent. If we know two triangles are congruent, we automatically know all their sides and angles are equal. This concept is crucial in manufacturing, construction, and design: it lets us verify that parts fit together correctly."
+  },
+  "concept_explanation": {
+    "plain_english": "Two figures are congruent if they have the same shape and the same size. For triangles, this means all corresponding sides are equal in length and all corresponding angles are equal in measure. When we say triangle ABC is congruent to triangle DEF, we write △ABC ≅ △DEF, and the order of the letters matters—it tells us which vertices correspond.\n\nThe key principle is CPCT: Corresponding Parts of Congruent Triangles are equal. Once we prove two triangles are congruent, we immediately know all six pieces (three sides and three angles) match between them. This is powerful because we don't have to measure or prove each part individually—congruence does it all at once.\n\nSpecial triangles have extra properties. An isosceles triangle has at least two equal sides, and the angles opposite those equal sides are also equal. An equilateral triangle has all three sides equal, and all three angles equal (each is 60°). These special triangles appear often in geometry problems because their symmetry makes calculations simpler.",
+    "key_points": [
+      "Two figures are congruent if they have identical shape and size; for triangles, all six parts (sides and angles) must match",
+      "Congruent triangles are denoted with the ≅ symbol; order of vertices matters: △ABC ≅ △DEF means A↔D, B↔E, C↔F",
+      "CPCT (Corresponding Parts of Congruent Triangles are equal): once congruence is proven, all corresponding sides and angles are equal",
+      "Isosceles triangle: two equal sides (legs) and the angles opposite them are equal; the third side is the base",
+      "Equilateral triangle: all three sides equal and all three angles equal (each angle = 60°)"
+    ]
+  },
+  "ncert_example_walkthrough": {
+    "example_reference": "NCERT Concept Example",
+    "problem_statement": "Triangle ABC is isosceles with AB = AC. If ∠A = 50°, find ∠B and ∠C.",
+    "solution_steps": [
+      "Since △ABC is isosceles with AB = AC, the sides opposite these equal sides must have equal angles",
+      "The angle opposite AB is ∠C, and the angle opposite AC is ∠B",
+      "By the isosceles triangle property: ∠B = ∠C",
+      "The sum of angles in any triangle is 180°: ∠A + ∠B + ∠C = 180°",
+      "Substitute: 50° + ∠B + ∠B = 180°, which gives 50° + 2∠B = 180°",
+      "Solve: 2∠B = 130°, so ∠B = 65° and ∠C = 65°"
+    ],
+    "final_answer": "∠B = ∠C = 65°"
+  },
+  "common_mistakes": [
+    "Assuming congruence without proof: two triangles that look similar aren't necessarily congruent. You must use one of the standard congruence criteria (SAS, ASA, SSS, RHS, AAS) to prove congruence before applying CPCT.",
+    "Mixing up which angles are equal in an isosceles triangle: only the angles opposite the equal sides are equal. In △ABC with AB = AC, angles ∠B and ∠C are equal, not ∠A.",
+    "Forgetting that order matters in congruence notation: △ABC ≅ △DEF means A→D, B→E, C→F. Writing △ABC ≅ △DFE would mean different correspondences and is incorrect if it doesn't match the actual matching."
+  ],
+  "summary": [
+    "Congruent triangles have identical shape and size; congruence is denoted △ABC ≅ △DEF with vertex order indicating correspondence",
+    "CPCT principle: once two triangles are proven congruent, all six corresponding parts (sides and angles) are equal",
+    "Isosceles triangles have two equal sides and equal angles opposite those sides; equilateral triangles have all sides equal and all angles equal to 60°",
+    "Special triangle properties (isosceles and equilateral) simplify calculations and angle finding in many geometry problems"
+  ]
+}

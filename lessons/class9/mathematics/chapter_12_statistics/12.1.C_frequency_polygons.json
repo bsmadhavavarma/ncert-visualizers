@@ -1,0 +1,48 @@
+{
+  "chapter_number": 12,
+  "chapter_name": "Statistics",
+  "topic_section": "12.1.C",
+  "topic_name": "Frequency Polygons",
+  "hook": {
+    "type": "puzzle",
+    "content": "Imagine connecting the midpoints of the tops of histogram bars with straight lines. As the class width shrinks smaller and smaller, what shape do these lines approach? Eventually, they trace out a smooth curve showing the overall trend of the data. That's the essence of a frequency polygon—a line graph that smooths the histogram's blocky picture into a continuous view."
+  },
+  "concept_explanation": {
+    "plain_english": "A frequency polygon is a line graph used to display the distribution of grouped continuous data. It's created by plotting the frequency of each class against the class-mark (the midpoint of the class interval) and joining these points with straight lines.\n\nThe class-mark formula is simple: Class-mark = (Lower limit + Upper limit) / 2. For example, the class 0–10 has class-mark 5, and the class 20–30 has class-mark 25.\n\nThere are two ways to draw a frequency polygon. First method: Draw a histogram, then mark the midpoint of the top of each rectangle, and join these midpoints with straight lines. This creates a polygon that 'sits on top' of the histogram. Second method (faster): Skip the histogram—plot class-marks on the horizontal axis and frequencies on the vertical axis, then join the points directly with lines. Both methods give the same result.\n\nA key feature: extend the frequency polygon to meet the horizontal axis by including class-marks of empty classes before the first and after the last data class. This 'closes' the polygon aesthetically and emphasizes that frequencies are zero outside the data range.",
+    "key_points": [
+      "Class-mark = (Lower limit + Upper limit) / 2",
+      "Plot points using (class-mark, frequency) coordinates",
+      "Join points with straight lines to form the polygon",
+      "Extend to the horizontal axis using empty class intervals before the first and after the last data class"
+    ]
+  },
+  "ncert_example_walkthrough": {
+    "example_reference": "NCERT Example — Frequency Polygon from Histogram",
+    "problem_statement": "51 students' marks in intervals: 0–10 (2 students), 10–20 (3 students), 20–30 (8 students), 30–40 (14 students), 40–50 (16 students), 50–60 (4 students), 60–70 (4 students). Draw a frequency polygon.",
+    "solution_steps": [
+      "Step 1: Calculate class-marks.",
+      "  - 0–10: (0+10)/2 = 5",
+      "  - 10–20: (10+20)/2 = 15",
+      "  - 20–30: (20+30)/2 = 25",
+      "  - 30–40: (30+40)/2 = 35",
+      "  - 40–50: (40+50)/2 = 45",
+      "  - 50–60: (50+60)/2 = 55",
+      "  - 60–70: (60+70)/2 = 65",
+      "Step 2: List (class-mark, frequency) pairs: (5, 2), (15, 3), (25, 8), (35, 14), (45, 16), (55, 4), (65, 4).",
+      "Step 3: To extend the polygon, add empty classes: −10 to 0 (class-mark −5, frequency 0) and 70–80 (class-mark 75, frequency 0).",
+      "Step 4: Plot all points including the extensions: (−5, 0), (5, 2), (15, 3), (25, 8), (35, 14), (45, 16), (55, 4), (65, 4), (75, 0).",
+      "Step 5: Join all points with straight lines to form the frequency polygon."
+    ],
+    "final_answer": "Frequency polygon connecting 9 points, starting at (−5, 0) and ending at (75, 0), passing through all data points."
+  },
+  "common_mistakes": [
+    "Forgetting to extend the polygon to the horizontal axis—use empty class intervals before and after the data range. This is not optional; it completes the picture and shows where frequency drops to zero.",
+    "Using class limits instead of class-marks—the x-coordinate must be the class-mark (the midpoint), not the lower or upper limit. Mistakes here shift the entire polygon left or right.",
+    "Drawing curved lines between points instead of straight lines—frequency polygons use straight line segments, not curves. Curves are used for other graphs like smooth distributions."
+  ],
+  "summary": [
+    "Class-mark = (Lower limit + Upper limit) / 2—this is the x-coordinate for each point on the polygon",
+    "Plot (class-mark, frequency) points and join them with straight lines",
+    "Always extend the polygon to the horizontal axis using empty classes before the first and after the last data intervals"
+  ]
+}

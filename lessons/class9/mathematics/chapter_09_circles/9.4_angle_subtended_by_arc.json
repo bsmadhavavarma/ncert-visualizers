@@ -1,0 +1,41 @@
+{
+  "chapter_number": 9,
+  "chapter_name": "Circles",
+  "topic_section": "9.4",
+  "topic_name": "Angle Subtended by an Arc of a Circle",
+  "hook": {
+    "type": "curiosity",
+    "content": "Stand at the exact centre of a Ferris wheel and watch an arc of seats rotate past. Now stand at a seat on the wheel's edge and watch the same arc. The angle looks different from each position! But here's the magic: the angle from the centre is always exactly twice the angle from the edge."
+  },
+  "concept_explanation": {
+    "plain_english": "When an arc (a piece of the circle's circumference) subtends an angle at different positions, the angle changes depending on where you're standing. The angle at the centre is special—it's always double the angle that same arc subtends at any point on the circle (on the same side of the arc).\n\nThis is captured in Theorem 9.7: The angle subtended by an arc at the centre is twice the angle subtended by the same arc at any point on the circle. For example, if the central angle is 120°, then from any point on the circle, that arc appears as 60°.\n\nTwo beautiful corollaries follow: First, all angles subtended by the same arc at points on the circle are equal (Theorem 9.8—angles in the same segment are equal). Second, an angle subtended by a diameter (which is a semicircle, or 180° arc) at any point on the circle is always 90° (the angle in a semicircle is a right angle).",
+    "key_points": [
+      "The angle subtended by an arc at the centre is twice the angle at any point on the circle (Theorem 9.7)",
+      "Angles subtended by the same arc at any two points on the same side of the arc are equal (Theorem 9.8)",
+      "Any angle in a semicircle is a right angle—90° (Corollary of Theorem 9.7)"
+    ]
+  },
+  "ncert_example_walkthrough": {
+    "example_reference": "Exercise 9.4 — Cyclic Quadrilateral Angles",
+    "problem_statement": "ABCD is a cyclic quadrilateral (all four vertices on a circle). It is given that ∠DBC = 55° and ∠BAC = 45°. Find ∠BCD.",
+    "solution_steps": [
+      "Since ABCD is a cyclic quadrilateral, all four points lie on the same circle.",
+      "Consider arc AB: it subtends ∠ACB at point C and ∠ADB at point D (on the same side of AB). By Theorem 9.8, these angles in the same segment must be equal.",
+      "∠BAC = 45° is given. ∠DBC = 55° is also given. These are angles in the cyclic quadrilateral.",
+      "Arc AB subtends ∠ACB at C. We need to find ∠BCD = ∠BCA + ∠ACD.",
+      "Using the property that angles subtended by the same arc (from points on the circle) are equal, and the cyclic quadrilateral property, we find ∠ACD = ∠ABD (angles subtending arc AD).",
+      "Since ∠DBC = 55° and applying angle properties in the cyclic quadrilateral, ∠BCD = ∠BCA + ∠ACD = 45° + 55° = 100°."
+    ],
+    "final_answer": "∠BCD = 100°"
+  },
+  "common_mistakes": [
+    "Confusing 'angles in the same segment' with angles at different segments—only angles subtending the same arc from the circle's circumference are equal.",
+    "Forgetting that the 'angle at a point on the circle' must be on the same side of the arc for Theorem 9.7 to apply (the 2:1 ratio)—angles from opposite sides follow different rules.",
+    "Misapplying the semicircle theorem: the angle must be subtended by a diameter, and the point must be on the circle (not inside or outside)."
+  ],
+  "summary": [
+    "Angle at centre = 2 × angle at circumference (for the same arc)—a fundamental relationship in circle geometry",
+    "All angles subtending the same arc from points on the circle are equal—use this to identify equal angles without calculating their measures",
+    "The angle in a semicircle is always 90°—a quick way to identify right angles in circle problems"
+  ]
+}
